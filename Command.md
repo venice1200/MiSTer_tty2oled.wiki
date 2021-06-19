@@ -90,7 +90,7 @@ Clear Example
 | k | Variable Parameter 3 (Function depends on Geometric Figure) |  
   
 Geometric Figure List  
-| No | Figure | Needed Parameter | Link |
+| No | Figure | Used Parameter | Link |
 |:---:|:---|:---|:---|
 | 1 | Pixel | x,y | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawpixel |
 | 2 | Line | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawline |
