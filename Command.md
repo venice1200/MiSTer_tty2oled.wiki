@@ -82,7 +82,7 @@ Clear Example
 | Parameter | Function |  
 |:---:|:---|  
 | g | Geometric Figure 1..10, see Geometric Figure List |  
-| c | Clear Flag, 0=Draw, 1=Clear |  
+| c | Clear Flag, 0=Draw, 1=Clear (Draw with Background Color) |  
 | x | X-Position 0..255 |  
 | y | Y-Position 0..63 |  
 | i | Variable Parameter 1 (Function depends on Geometric Figure) |  
