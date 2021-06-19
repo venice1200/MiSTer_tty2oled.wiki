@@ -108,7 +108,7 @@ x,y = Position of the Dot
 **Line**  
 x,y = x0,y0 = Line Startpoint, i,j = x1,y1 = Line Endpoint  
 **Frames and Boxs**  
-x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric 9/10  
+x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric Figure 9&10  
 **Circle and Disc**  
 x,y = Center of Circle/Disc, i = Radius  
 **Ellipses**  
