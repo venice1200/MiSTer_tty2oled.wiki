@@ -38,7 +38,7 @@ Change it to the Project Sketch folder `C:\Users\testuser\Desktop\tty2oled\sketc
   
 Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`  
 to **"Additional Boards Manager URL's"**.  
-If you like to use an ESP8266 (NodeMCU), add ` https://arduino.esp8266.com/stable/package_esp8266com_index.json`
+If you like to use an ESP8266 (NodeMCU), add ` https://arduino.esp8266.com/stable/package_esp8266com_index.json`  
 to **"Additional Boards Manager URL's"**.  
   
 Enable at **"Show verbose output during:"** the options **"compilation"** and **"upload"**.  
