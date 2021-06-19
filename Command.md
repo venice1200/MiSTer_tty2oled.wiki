@@ -95,9 +95,9 @@ Geometric Figure List
 | 1 | Pixel | x,y | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawpixel |
 | 2 | Line | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawline |
 | 3 | Frame | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawframe |
-| 4 | Box | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawbox |
+| 4 | Box (Filled Frame) | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawbox |
 | 5 | Circle | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawcircle |
-| 6 | Disc | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawdisc |
+| 6 | Disc (Filled Circle) | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawdisc |
 | 7 | Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawellipse |
 | 8 | Filled Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawfilledellipse |
 | 9 | Rounded Frame | x,y,i,j,k | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrframe |
