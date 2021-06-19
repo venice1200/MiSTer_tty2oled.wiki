@@ -1,10 +1,11 @@
 ## The Command Mode  
-If a value is normally sent from the MiSTer to the Display it's the **Corename**.  
+If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
 To send "other Data" to the Display we added the "Command Mode".  
-The "Command Mode" Commands can be used outside the tty2oled script as well.  
+The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
+  
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
-The "Command Mode" starts by sending **"att"** (Step 1) to the Display,  
+The "Command Mode" starts by sending **"att"** (Step 1) to the Display  
 followed by the **"Command"** (Step 2) and the **"Command-Parameter"** (Step 3) if needed.  
   
 It's assumed the MiSTer's tty2oled Interface is **/dev/ttyUSB0**. 
@@ -105,12 +106,12 @@ Geometric Figure List
 **Pixel**  
 x,y = Position of the Dot  
 **Line**  
-x,y = Line Startpoint, i,j = x1,y1 = Line Endpoint  
+x,y = x0,y0 = Line Startpoint, i,j = x1,y1 = Line Endpoint  
 **Frames and Boxs**  
-x,y = Left upper Edge of Frame/Box, i,j = Frame/Box width & height, k = Edge Radius for Geometric 9/10  
+x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric 9/10  
 **Circle and Disc**  
 x,y = Center of Circle/Disc, i = Radius  
 **Ellipses**  
-x,y = Center of  Ellipse, i,j = Radius in x,y direction  
+x,y = Center of Ellipse, i,j = Radius in x,y direction  
   
 ...work in Progress  
