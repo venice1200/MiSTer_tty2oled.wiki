@@ -111,6 +111,6 @@ x,y = Left upper Edge of Frame/Box, i,j = Frame/Box width & height, k = Edge Rad
 **Circle and Disc**  
 x,y = Center of Circle/Disc, i = Radius  
 **Ellipses**  
-x,y = Center of  Ellipse, i,j = x,y Radius  
+x,y = Center of  Ellipse, i,j = Radius in x,y direction  
   
 ...work in Progress  
