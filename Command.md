@@ -69,14 +69,14 @@ Draw Example
 |:---:|:---|:---|  
 | 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
 | 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
-| 3 | `echo "3,0,20,10,30,20,0" > /dev/ttyUSB0` | Draw Frame starting at x=20, y=10 with width 30 and height=20 |  
+| 3 | `echo "3,0,20,10,40,10,0" > /dev/ttyUSB0` | Draw Frame starting at x=20, y=10 with width=40 and height=10 |  
   
 Clear Example  
 | Step | Linux Command | Function |  
 |:---:|:---|:---|  
 | 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
 | 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
-| 3 | `echo "4,1,20,10,30,20,0" > /dev/ttyUSB0` | Clear Box starting at x=20, y=10 with width 30 and height=20 |  
+| 3 | `echo "4,1,20,10,30,20,0" > /dev/ttyUSB0` | Clear Box starting at x=20, y=10 with width=30 and height=20 |  
   
 ***Command-Parameter Format is "g,c,x,y,i,j,k"***  
 | Parameter | Function |  
