@@ -36,9 +36,9 @@ Open Arduino-IDE Menu **"File->Preferences"**
 The default Sketchbook Folder is `C:\Users\testuser\Documents\Arduino` for my **"testuser"**.  
 Change it to the Project Sketch folder `C:\Users\testuser\Desktop\tty2oled\sketch`.  
   
-For ESP32 add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`  
+Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`  
 to **"Additional Boards Manager URL's"**.  
-For ESP8266 , add ` https://arduino.esp8266.com/stable/package_esp8266com_index.json`  
+If you like to use an ESP8266 (NodeMCU), add ` https://arduino.esp8266.com/stable/package_esp8266com_index.json`
 to **"Additional Boards Manager URL's"**.  
   
 Enable at **"Show verbose output during:"** the options **"compilation"** and **"upload"**.  
