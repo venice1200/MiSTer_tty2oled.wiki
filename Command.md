@@ -81,13 +81,13 @@ Clear Example
 ***Command-Parameter Format is "g,c,x,y,i,j,k"***  
 | Parameter | Function |  
 |:---:|:---|  
-| g | Geometric Type 1..10 see Geometric Type list |  
-| c | Clear Flag (0=Draw, 1= Clear) |  
+| g | Geometric Figure 1..10, see Geometric Figure List |  
+| c | Clear Flag, 0=Draw, 1=Clear |  
 | x | X-Position 0..255 |  
 | y | Y-Position 0..63 |  
-| i | Variable Parameter 1 (Function depends on Geometric) |  
-| j | Variable Parameter 2 (Function depends on Geometric) |  
-| k | Variable Parameter 3 (Function depends on Geometric) |  
+| i | Variable Parameter 1 (Function depends on Geometric Figure) |  
+| j | Variable Parameter 2 (Function depends on Geometric Figure) |  
+| k | Variable Parameter 3 (Function depends on Geometric Figure) |  
   
 Geometric Figure List  
 | No | Figure | Needed Parameter | Link |
