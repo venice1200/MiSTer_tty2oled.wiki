@@ -9,6 +9,7 @@
 |XBM/CoreName|System|  
 |:---|:---|  
 | 1941.xbm | 1941 Counter Attack (World) |
+| 1942.xbm | 1942 |
 | 4dwarrio.xbm | 4D Warrior |
 | A.ARKANOID.xbm | Arkanoid (UnlimitedLives) |
 | a.astdelux.xbm | Asteroids Deluxe |
@@ -47,6 +48,8 @@
 | contrae.xbm | Contra |
 | crbaloon.xbm | Crazy Balloon |
 | defender.xbm | Defender |
+| digdug.xbm | Dig Dug |
+| digdug2.xbm | Dig Dug 2 |
 | dino.xbm | Cadillacs and Dinosaurs |
 | dkong.xbm | Donkey Kong |
 | dkong3.xbm | Donkey Kong 3 |
@@ -60,6 +63,7 @@
 | flicky.xbm | Flicky |
 | frenzy.xbm | Frenzy |
 | frogger.xbm | Frogger |
+| galagamw.xbm | Galaga |
 | galxwars.xbm | Galaxy Wars |
 | gaplus.xbm | Gaplus |
 | gaunt2.xbm | Gauntlet2 |
@@ -72,6 +76,8 @@
 | higemaru.xbm | Pirate Ship Higemaru |
 | higemaru_alt.xbm | Pirate Ship Higemaru (Alternative) |
 | imsorry.xbm | I'am Sorry |
+| invaders.xbm | Space Invaders |
+| invadpt2.xbm | Space Invaders Part II |
 | journey.xbm | Journey |
 | joust.xbm | Joust |
 | jumpshot.xbm | Jump Shot |
@@ -104,6 +110,7 @@
 | pengo.xbm | Pengo |
 | pickin.xbm | Pickin' |
 | pitfall2.xbm | Pitfall II |
+| pkunwar.xbm | Penguin-Kun Wars |
 | pleiadce.xbm | Pleiads (Centuri) |
 | pleiads.xbm | Pleiads |
 | Poly.xbm | PolyPlay |
@@ -117,6 +124,7 @@
 | puckman.xbm | Puck Man |
 | punisher.xbm | The Punisher |
 | qbert.xbm | Q-Bert |
+| rallyx.xbm | Rally-X |
 | sbagman.xbm | Super Bagman |
 | sbrkout.xbm | Super Breakout |
 | seawolf2.xbm | Sea Wolf II |
@@ -184,7 +192,6 @@
 | ddragon2.xbm | Double Dragon II |
 | demoderm.xbm | Demolition Derby |
 | devilfsg.xbm | Devil Fish |
-| digdug.xbm | Dig Dug |
 | digdug2.xbm | Dig Dug II |
 | dominos.xbm | Dominos |
 | dorodon.xbm | Dorodon |
@@ -195,14 +202,12 @@
 | foodf.xbm | Food Fight |
 | futurespy.xbm | Future Spy |
 | galaga3.xbm | Galaga 3 |
-| galagamw.xbm | Galaga |
 | galaxian.xbm | Galaxian |
 | gorf.xbm | Gorf |
 | gorkans.xbm | Gorkans |
 | Gorodki.xbm | Gorodki |
 | horizon.xbm | Horizon |
 | invad2ct.xbm | Space Invaders II |
-| invadpt2.xbm | Space Invaders Part II |
 | jin.xbm | Jin |
 | kick.xbm | Kick |
 | kickman.xbm | Kick-Man |
@@ -327,5 +332,7 @@
 |:---|:---| 
 | Arduboy.xbm | Great DIY Console |
 | Chess.xbm | Chess Game |
+| GameOfLife.xbm | Game of Life |
 | MEMTEST.xbm | SD Ram Test |
 | MENU.xbm | Picture for the Menu Core |
+
