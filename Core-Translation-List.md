@@ -10,12 +10,14 @@
 |:---|:---|  
 | 1941.xbm | 1941 Counter Attack (World) |
 | 1942.xbm | 1942 |
+| 280zzzap.xbm | 280-ZZZZAP |
 | 4dwarrio.xbm | 4D Warrior |
 | A.ARKANOID.xbm | Arkanoid (UnlimitedLives) |
 | a.astdelux.xbm | Asteroids Deluxe |
 | a.pacman.xbm | Pac Manic Miner Man |
 | alibaba.xbm | Alibaba 40 Thieves |
 | alienaru.xbm | Alien Arena |
+| amidars.xbm | Amidar |
 | anteater.xbm | Anteater |
 | arkanoid.xbm | Arkanoid (World) |
 | arkanoidj.xbm | Arkanoid (Japan) |
@@ -25,6 +27,7 @@
 | attackfc.xbm | Attack Force |
 | azurian.xbm | Azurian Attack |
 | bagman.xbm | Bagman |
+| ballbomb.xbm | Ballon Bomber |
 | battroad.xbm | The Battle Road |
 | bionicc.xbm | Bionic Commando |
 | blktiger.xbm | Black Tiger |
@@ -156,15 +159,12 @@
 ### Arcades (Text-Based)  
 |XBM/CoreName|System|  
 |:---|:---|  
-| 280zzzap.xbm | 280-ZZZZAP |
 | A.ASTROCADE.xbm | GORF ? |
 | A.CCLIMB.xbm | Crazy Climber |
 | A.COMSPC.xbm | Computer Space |
 | A.GALAXN.xbm | Mr.Do's Nightmare ? |
-| amidars.xbm | Amidar |
 | armorcar.xbm | Arcmored Car |
 | atlantis2.xbm | Battle of Atlantis |
-| ballbomb.xbm | Ballon Bomber |
 | beastfp.xbm | Beastie Feastie |
 | berzerk.xbm | Berzerk |
 | bigkong.xbm | Big Kong |
