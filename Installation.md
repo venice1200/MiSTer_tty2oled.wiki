@@ -31,11 +31,11 @@ Update your Installer by **re-downloading** the Main updater (see Installation).
 The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
   
 INI File User Options:  
-* Option `OVERWRITE`  
+* Option `OVERWRITE_PICTURE`  
   Set to `yes` and old pictures will be overwritten with new ones  
   Set to `no` and old pictures will not be overwritten **<= default**  
   
-* Option `USETEXTPICTURE`(INI v1.1)  
+* Option `USE_TEXT_PICTURE`(INI v1.1)  
   Set to `yes` for downloading Text-Based Pictures  
   Set to `no` for skipping the download of Text-Based Pictures **<= default**  
  
