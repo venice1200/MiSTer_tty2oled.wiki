@@ -139,6 +139,7 @@
 | solomon.xbm | Solomons Key |
 | solomonj.xbm | Solomons Key (Japan) |
 | spcenctr.xbm | Space Encounters |
+| spyhunt.xbm | Spy Hunter |
 | squaitsa.xbm | Squash |
 | ssf2t.xbm | Super Street Fighter 2 Turbo |
 | tapper.xbm | Tapper |
