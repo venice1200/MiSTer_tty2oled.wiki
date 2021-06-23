@@ -16,7 +16,7 @@ Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` 
 
 ### What is needed beside the MiSTer Hardware  
 * An Arduino Microcontroller with enough I/O's, enough speed for the project and an usable USB-Serial Interface.  
-  If you connect the Controller to the MiSTer it should generate an ttyusb [1] device on the MiSTer.  
+  If you connect the Controller to the MiSTer it should generate an ttyUSBx [1] device on the MiSTer.  
   I recommend an ESP32 with CP210x USB-Serial Chip.  
   If you want to use the SD Card Version I recommend the TTGO T8 v1.7.1 because of the On-Board SD-Slot.  
 * An SSD1322 Display with an **SPI** Interface.  
