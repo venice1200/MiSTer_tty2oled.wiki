@@ -11,7 +11,6 @@
 | Pictures | Just Pictures :smiley: |
 | Pictures/BMP | Template-Pictures |
 | Pictures/XBM | XBM Logos/Pictures (Foldername changed from XBM_SD) |  
-| Pictures/XBM_Alternative | Some Alternative XBM Logos/Pictures |  
 | Pictures/XBM_Text | XBM Logos/Pictures Text-Based |  
 | Pictures/XBM_US | XBM Logos/Pictures US-Versions |  
 | Pictures/XBM_ZIPs | XBM Logos/Pictures Alternative Versions/Special Editions |  
