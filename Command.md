@@ -122,6 +122,49 @@ The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as
   
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
+Command "CMCOR"  
+Command to announce new Core Picture will be send as next  
+Example: echo "CMCOR,[Corename]" > /dev/ttyUSB0  
+  
+Command "CMDSORG"  
+Show Startup Text on Display  
+Example: echo "CMDSORG" > /dev/ttyUSB0  
 
-
+Command "CMDCLS"  
+Clear the Display  
+Example: echo "CMDCLS" > /dev/ttyUSB0  
+  
+Command "CMDBYE"  
+Show Sorgelig's Cat Icon 😄  
+Example: echo "CMDBYE" > /dev/ttyUSB0  
+  
+Command "CMDCON"  
+Set Display Contrast  
+Example: echo "CMDCON,[Contrast]" > /dev/ttyUSB0  
+  
+Command "CMDRESET"  
+Reboot/Reset ESP32  
+Example: echo "CMDRESET" > /dev/ttyUSB0  
+  
+Command "CMDENOTA"  
+Enable Over The Air (OTA) Update on ESP32  
+Example: echo "CMDENOTA" > /dev/ttyUSB0  
+  
+Command "CMDTXT,[Parameter]"   
+Send Text to show on Display  
+Example: echo "CMDTXT,[Parameter]" > /dev/ttyUSB0  
+Parameter-Format = "f,c,x,y,[Text]  
+  
+Command "CMDGEO,[Parmeter]"  
+Send Geomettric Data to show onm Display  
+Example: echo "CMDGEO,[Parmeter]" > /dev/ttyUSB0  
+Parameter Format = "g,c,x,y,i,j,k"  
+  
+Command "CMDOFF"  
+Set Power Save Mode/Switch Display On/Off  
+Example: echo "CMDOFF,[Parameter]  
+Parameter-Format: "p"  
+0 =Disabled/Display ON (default)  
+1 =Enabled/Display OFF  
+    
 ...work in Progress  
