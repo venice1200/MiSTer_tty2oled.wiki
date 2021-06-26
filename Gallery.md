@@ -5,8 +5,7 @@ The Display Connection Mode (SPI/Parallel) can be changed via Display Pins inste
 See [[Electrical|Electrical]] for his connection Scheme.  
 ![Mellified](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/stefer09_small.jpg)  
   
-Mellified's Devkitc V4 solderless & breakout solution. His MiSTer_SAM Tool supports tty2oled.  
-See https://github.com/mrchrisster/MiSTer_SAM for Details.  
+Mellified's Devkitc V4 solderless & breakout solution. His [MiSTer_SAM](https://github.com/mrchrisster/MiSTer_SAM#installation) Tool supports tty2oled.  
 ![Mellified](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Mellified_small.jpg)  
   
 Reg's Checkmate 1500 build  
