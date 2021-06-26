@@ -121,6 +121,8 @@ To send "other Data" to the Display we added the "Command Mode".
 The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
   
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
+  
+It's assumed the MiSTer's tty2oled Interface is /dev/ttyUSB0.
  
 ### Command "CMCOR"  
 Command to announce new Core Picture will be send as next  
