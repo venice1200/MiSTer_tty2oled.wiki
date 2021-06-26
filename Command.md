@@ -117,47 +117,35 @@ x,y = Center of Ellipse, i,j = Radius in x,y direction
 ## New Command Mode  
 If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
 To send "other Data" to the Display we added the "Command Mode".  
-The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
+The "Command Mode" Command's can be used outside the tty2oled script as well (ssh,cli).  
   
-The new Command Mode don't need an leading "att" to be sent.  Everything is included with the command.  
+The new Command Mode **don't need an leading "att"** to be sent. Everything is included with the command.  
 The only Command which needs additional Data sent after the Command is the Command for **Corechange**.  
   
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
 It's assumed the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
- 
+  
 ### Command "CMCOR"  
-Command to announce new Core Picture will be send as next  
+Command to announce Corechange. New Picture Data will be send after this Command.  
 Command: echo "CMCOR,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMCOR,llander" > /dev/ttyUSB0  
-After this command was send from the tty2oled Daemon Picture Data are sent  
-using the command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` .
+After this command was send from the tty2oled Daemon, Picture Data will be sent  
+using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
   
-### Command "CMDSORG"  
-Show Startup Text on Display  
-Command: echo "CMDSORG" > /dev/ttyUSB[x]  
-Example: echo "CMDSORG" > /dev/ttyUSB0  
-
 ### Command "CMDCLS"  
 Clear the Display  
 Command: echo "CMDCLS" > /dev/ttyUSB[x]  
 Example: echo "CMDCLS" > /dev/ttyUSB0  
-  
-### Command "CMDBYE"  
-Show Sorgelig's Cat Icon 😄  
-Command: echo "CMDBYE" > /dev/ttyUSB[x]  
-Example: echo "CMDBYE" > /dev/ttyUSB0  
   
 ### Command "CMDCON"  
 Set Display Contrast  
 Command: echo "CMDCON,[Contrast]" > /dev/ttyUSB[x]  
 Parameter-Format: "c"  
 Example: echo "CMDCON,200" > /dev/ttyUSB0  
-
 | Parameter | Function |  
 |:---:|:---|  
 | c | Contrast Value 0..255 |  
-
   
 ### Command "CMDRESET"  
 Reboot/Reset ESP32  
@@ -173,7 +161,6 @@ Send Text to be shown on Display
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,x,y,[Text]  
 Example: echo "CMDTXT,1,1,50,30,Hello World" > /dev/ttyUSB0  
-  
 | Parameter | Function |  
 |:---:|:---|  
 | f | Text-Output Font Type,  see Font list |
@@ -204,8 +191,6 @@ Send Data to show Geometric Figures on Display
 Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
 Parameter Format = "g,c,x,y,i,j,k"  
 Example: echo "CMDGEO,3,1,10,20,100,20,0" > /dev/ttyUSB0  
-  
-***Command-Parameter Format is "g,c,x,y,i,j,k"***  
 | Parameter | Function |  
 |:---:|:---|  
 | g | Geometric Figure 1..10, see Geometric Figure List |  
@@ -246,9 +231,18 @@ Set Power Save Mode/Switch Display On/Off
 Command: echo "CMDOFF,[Parameter]  
 Parameter-Format: "p"  
 Example: echo "CMDOFF,1"  
-  
 | Parameter | Function |  
 |:---:|:---|  
 | p | Power Save Mode, 0 =Disabled/Display ON (default), 1 =Enabled/Display OFF |  
+  
+### Command "CMDSORG"  
+Show Startup Text on Display  
+Command: echo "CMDSORG" > /dev/ttyUSB[x]  
+Example: echo "CMDSORG" > /dev/ttyUSB0  
+
+### Command "CMDBYE"  
+Show Sorgelig's Cat Icon 😄  
+Command: echo "CMDBYE" > /dev/ttyUSB[x]  
+Example: echo "CMDBYE" > /dev/ttyUSB0  
   
 ...work in Progress  
