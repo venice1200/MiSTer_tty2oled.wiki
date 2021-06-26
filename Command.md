@@ -155,10 +155,71 @@ Send Text to show on Display
 Example: echo "CMDTXT,[Parameter]" > /dev/ttyUSB0  
 Parameter-Format = "f,c,x,y,[Text]  
   
+| Parameter | Function |  
+|:---:|:---|  
+| f | Text-Output Font Type,  see Font list |
+| c | Draw Color 0=Clear, 1=Draw, 2=XOR/Invert Pixel |  
+| x | Text-Output X-Position 0..255 (SSD1322 Display) |  
+| y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
+| [Text] | Text to write on tty2oled |  
+  
+❗ The text starts at the bottom left of the pixel grid coordinates.  
+  
+**Font list**  
+| Font Type No | Font Type | Font Size Width x Height, Size for Character A |
+|:---:|:---|:---|  
+| 0 | u8g2_font_luBS08_tf | 11x12, 8 Pixel A, Transparent |
+| 1 | u8g2_font_luBS10_tf | 13x15, 10 Pixel A, Transparent |
+| 2 | u8g2_font_luBS14_tf | 20x22, 14 Pixel A, Transparent |
+| 3 | u8g2_font_luBS18_tf | 26x28, 18 Pixel A, Transparent |
+| 4 | u8g2_font_luBS24_tf | 34x36, 24 Pixel A, Transparent |
+| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, **Non-Transparent** |
+| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, **Non-Transparent** |
+| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, **Non-Transparent** |
+| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, **Non-Transparent** |
+| 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
+| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
+  
 Command "CMDGEO,[Parmeter]"  
-Send Geomettric Data to show onm Display  
+Send Data to show Geometric Figures on Display  
 Example: echo "CMDGEO,[Parmeter]" > /dev/ttyUSB0  
 Parameter Format = "g,c,x,y,i,j,k"  
+  
+***Command-Parameter Format is "g,c,x,y,i,j,k"***  
+| Parameter | Function |  
+|:---:|:---|  
+| g | Geometric Figure 1..10, see Geometric Figure List |  
+| c | Draw Color 0=Clear, 1=Draw, 2=XOR/Invert Pixel |  
+| x | X-Position 0..255 |  
+| y | Y-Position 0..63 |  
+| i | Variable Parameter 1 (Function depends on Geometric Figure) |  
+| j | Variable Parameter 2 (Function depends on Geometric Figure) |  
+| k | Variable Parameter 3 (Function depends on Geometric Figure) |  
+  
+Geometric Figure List  
+| No | Figure | Used Parameter | Link |
+|:---:|:---|:---|:---|
+| 1 | Pixel | x,y | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawpixel |
+| 2 | Line | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawline |
+| 3 | Frame | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawframe |
+| 4 | Box (Filled Frame) | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawbox |
+| 5 | Circle | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawcircle |
+| 6 | Disc (Filled Circle) | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawdisc |
+| 7 | Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawellipse |
+| 8 | Filled Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawfilledellipse |
+| 9 | Rounded Frame | x,y,i,j,k | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrframe |
+| 10 | Rounded Box | x,y,i,j,k | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrbox |
+  
+**Pixel**  
+x,y = Position of the Dot  
+**Line**  
+x,y = x0,y0 = Line Startpoint, i,j = x1,y1 = Line Endpoint  
+**Frames and Boxs**  
+x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric Figure 9&10  
+**Circle and Disc**  
+x,y = Center of Circle/Disc, i = Radius  
+**Ellipses**  
+x,y = Center of Ellipse, i,j = Radius in x,y direction  
   
 Command "CMDOFF"  
 Set Power Save Mode/Switch Display On/Off  
