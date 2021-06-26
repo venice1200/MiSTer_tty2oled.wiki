@@ -1,7 +1,7 @@
 ## 💥 MiSTer Install & Update Script for the USB-Version 💥  
   
 🤘  ojaksch created Scripts for Installation and Updating of the tty2oled files and pictures 🤘  
-➡️ With the new INI File (see below) you can use the Installer for all Versions (USB, SD/Standard).   
+ℹ️ With the new INI File (see below) you can use the Installer for all Versions (USB, SD/Standard).   
      
 ## Installation  
 1. At first run the command  
