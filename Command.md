@@ -115,14 +115,16 @@ x,y = Center of Circle/Disc, i = Radius
 x,y = Center of Ellipse, i,j = Radius in x,y direction  
   
 ## New Command Mode  
-  
 If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
 To send "other Data" to the Display we added the "Command Mode".  
 The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
   
+The new Command Mode don't need an leading "att" to be sent.  Everything is included with the command.  
+The only Command which needs additional Data sent after the Command is the Command for **Corechange**.  
+  
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
-It's assumed the MiSTer's tty2oled Interface is /dev/ttyUSB0.
+It's assumed the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
  
 ### Command "CMCOR"  
 Command to announce new Core Picture will be send as next  
