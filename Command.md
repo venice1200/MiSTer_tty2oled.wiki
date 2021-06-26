@@ -121,39 +121,54 @@ To send "other Data" to the Display we added the "Command Mode".
 The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
   
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
-  
-Command "CMCOR"  
+ 
+### Command "CMCOR"  
 Command to announce new Core Picture will be send as next  
-Example: echo "CMCOR,[Corename]" > /dev/ttyUSB0  
+Command: echo "CMCOR,[Corename]" > /dev/ttyUSB[x]  
+Example: echo "CMCOR,llander" > /dev/ttyUSB0  
+After this command was send from the tty2oled Daemon Picture Data are sent  
+using the command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` .
   
-Command "CMDSORG"  
+### Command "CMDSORG"  
 Show Startup Text on Display  
+Command: echo "CMDSORG" > /dev/ttyUSB[x]  
 Example: echo "CMDSORG" > /dev/ttyUSB0  
 
-Command "CMDCLS"  
+### Command "CMDCLS"  
 Clear the Display  
+Command: echo "CMDCLS" > /dev/ttyUSB[x]  
 Example: echo "CMDCLS" > /dev/ttyUSB0  
   
-Command "CMDBYE"  
+### Command "CMDBYE"  
 Show Sorgelig's Cat Icon 😄  
+Command: echo "CMDBYE" > /dev/ttyUSB[x]  
 Example: echo "CMDBYE" > /dev/ttyUSB0  
   
-Command "CMDCON"  
+### Command "CMDCON"  
 Set Display Contrast  
-Example: echo "CMDCON,[Contrast]" > /dev/ttyUSB0  
+Command: echo "CMDCON,[Contrast]" > /dev/ttyUSB[x]  
+Parameter-Format: "c"  
+Example: echo "CMDCON,200" > /dev/ttyUSB0  
+
+| Parameter | Function |  
+|:---:|:---|  
+| c | Contrast Value 0..255 |  
+
   
-Command "CMDRESET"  
+### Command "CMDRESET"  
 Reboot/Reset ESP32  
+Command: echo "CMDRESET" > /dev/ttyUSB[x]  
 Example: echo "CMDRESET" > /dev/ttyUSB0  
   
-Command "CMDENOTA"  
-Enable Over The Air (OTA) Update on ESP32  
+### Command "CMDENOTA"  
+Enable Over The Air (OTA) Update on ESP32 for the Upload of an new Arduinio Program  
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
   
-Command "CMDTXT,[Parameter]"   
-Send Text to show on Display  
-Example: echo "CMDTXT,[Parameter]" > /dev/ttyUSB0  
+### Command "CMDTXT,[Parameter]"   
+Send Text to be shown on Display  
+Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,x,y,[Text]  
+Example: echo "CMDTXT,1,1,50,30,Hello World" > /dev/ttyUSB0  
   
 | Parameter | Function |  
 |:---:|:---|  
@@ -180,10 +195,11 @@ Parameter-Format = "f,c,x,y,[Text]
 | 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
 | 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
   
-Command "CMDGEO,[Parmeter]"  
+### Command "CMDGEO,[Parmeter]"  
 Send Data to show Geometric Figures on Display  
-Example: echo "CMDGEO,[Parmeter]" > /dev/ttyUSB0  
+Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
 Parameter Format = "g,c,x,y,i,j,k"  
+Example: echo "CMDGEO,3,1,10,20,100,20,0" > /dev/ttyUSB0  
   
 ***Command-Parameter Format is "g,c,x,y,i,j,k"***  
 | Parameter | Function |  
@@ -221,11 +237,14 @@ x,y = Center of Circle/Disc, i = Radius
 **Ellipses**  
 x,y = Center of Ellipse, i,j = Radius in x,y direction  
   
-Command "CMDOFF"  
+### Command "CMDOFF"  
 Set Power Save Mode/Switch Display On/Off  
-Example: echo "CMDOFF,[Parameter]  
+Command: echo "CMDOFF,[Parameter]  
 Parameter-Format: "p"  
-0 =Disabled/Display ON (default)  
-1 =Enabled/Display OFF  
-    
+Example: echo "CMDOFF,1"  
+  
+| Parameter | Function |  
+|:---:|:---|  
+| p | Power Save Mode, 0 =Disabled/Display ON (default), 1 =Enabled/Display OFF |  
+  
 ...work in Progress  
