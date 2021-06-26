@@ -153,7 +153,8 @@ Command: echo "CMDRESET" > /dev/ttyUSB[x]
 Example: echo "CMDRESET" > /dev/ttyUSB0  
   
 ### Command "CMDENOTA"  
-Enable Over The Air (OTA) Update on ESP32 for the Upload of an new Arduinio Program  
+Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino Program via Wireless Network.  
+Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
   
 ### Command "CMDTXT,[Parameter]"   
