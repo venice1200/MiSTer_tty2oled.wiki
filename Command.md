@@ -1,4 +1,4 @@
-## The Command Mode  
+## Command Mode  
 If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
 To send "other Data" to the Display we added the "Command Mode".  
 The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
@@ -114,4 +114,14 @@ x,y = Center of Circle/Disc, i = Radius
 **Ellipses**  
 x,y = Center of Ellipse, i,j = Radius in x,y direction  
   
+## New Command Mode  
+  
+If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
+To send "other Data" to the Display we added the "Command Mode".  
+The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
+  
+❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
+  
+
+
 ...work in Progress  
