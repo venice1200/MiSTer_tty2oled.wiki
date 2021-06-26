@@ -95,9 +95,9 @@ To use this new feature you need to modify the file "cred.h" within the Arduino 
 The OTA Procedure will we described separatly.  
   
 ### Uncomment Board settings in Sketch (no longer needed)
-Starting with the USB-Version of 2021-05-27 you only need to choose the correct Target Device/Board in the Arduino IDE.  
+ℹ️ Starting with the USB-Version of 2021-05-27 you only need to choose the correct Target Device/Board in the Arduino IDE.  
 The Arduino IDE and the Sketch should detect the chosen Board and enable the needed settings automatically.  
-Functionality tested with Arduino IDE 1.8.13, ESP32 Package 1.0.6, ESP8266 Package 3.0.0.  
+Functionality tested with Arduino IDE 1.8.13/1.8.15, ESP32 Package 1.0.6 and ESP8266 Package 3.0.0.  
 
 ### Choose Target Device/Board in Arduino  
 Open Arduino-IDE Menu **"Tools -> Board -> ESP32** and choose **ESP32 Dev Module"** if you use an **TTGO T8**.  
