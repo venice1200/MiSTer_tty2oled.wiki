@@ -157,7 +157,7 @@ Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino P
 Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
   
-### Command "CMDTXT,[Parameter]"   
+### Command "CMDTXT"   
 Send Text to be shown on Display  
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,x,y,[Text]  
@@ -187,7 +187,7 @@ Example: echo "CMDTXT,1,1,50,30,Hello World" > /dev/ttyUSB0
 | 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
 | 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
   
-### Command "CMDGEO,[Parmeter]"  
+### Command "CMDGEO"  
 Send Data to show Geometric Figures on Display  
 Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
 Parameter Format = "g,c,x,y,i,j,k"  
