@@ -140,7 +140,7 @@ Example: echo "CMDCLS" > /dev/ttyUSB0
   
 ### Command "CMDCON"  
 Set Display Contrast  
-Command: echo "CMDCON,[Contrast]" > /dev/ttyUSB[x]  
+Command: echo "CMDCON,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format: "c"  
 Example: echo "CMDCON,200" > /dev/ttyUSB0  
 | Parameter | Function |  
