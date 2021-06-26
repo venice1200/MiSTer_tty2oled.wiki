@@ -191,7 +191,8 @@ Example: echo "CMDTXT,1,1,50,30,Hello World" > /dev/ttyUSB0
 Send Data to show Geometric Figures on Display  
 Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
 Parameter Format = "g,c,x,y,i,j,k"  
-Example: echo "CMDGEO,3,1,10,20,100,20,0" > /dev/ttyUSB0  
+Example (Draw):  echo "CMDGEO,3,1,10,20,100,20,0" > /dev/ttyUSB0  
+Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
 | g | Geometric Figure 1..10, see Geometric Figure List |  
@@ -234,7 +235,7 @@ Parameter-Format: "p"
 Example: echo "CMDOFF,1"  
 | Parameter | Function |  
 |:---:|:---|  
-| p | Power Save Mode, 0 =Disabled/Display ON (default), 1 =Enabled/Display OFF |  
+| p | Power Save Mode: 0 =Disabled/Display ON (default), 1 =Enabled/Display OFF |  
   
 ### Command "CMDSORG"  
 Show Startup Text on Display  
