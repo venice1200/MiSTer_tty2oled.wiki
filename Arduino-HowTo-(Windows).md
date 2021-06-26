@@ -88,9 +88,14 @@ Extract your preferred Sketch folder to `C:\Users\testuser\Desktop\tty2oled\sket
 ![Extract Sketch](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_05_sketch_01_extract.png)  
   
 Start or Restart Arduino again.  
-
+  
+ℹ️ Starting with the **OTA-USB-Version** we add code for Over The Air (Wireless) Update.  
+Means, you can update the Program on the ESP32 via Wireless Network from the Arduino IDE.  
+To use this new feature you need to modify the file "cred.h" within the Arduino Code Folder with valid Wireless Credentials.  
+The OTA Procedure will we described separatly.  
+  
 ### Uncomment Board settings in Sketch (no longer needed)
-ℹ️ Starting with the USB-Version of 2021-05-27 you only need to choose the correct Target Device/Board in the Arduino IDE.  
+Starting with the USB-Version of 2021-05-27 you only need to choose the correct Target Device/Board in the Arduino IDE.  
 The Arduino IDE and the Sketch should detect the chosen Board and enable the needed settings automatically.  
 Functionality tested with Arduino IDE 1.8.13, ESP32 Package 1.0.6, ESP8266 Package 3.0.0.  
 
