@@ -22,7 +22,7 @@
 | arkanoid.xbm | Arkanoid (World) |
 | arkanoidj.xbm | Arkanoid (Japan) |
 | arkanoiduo.xbm | Arkanoid (US) |
-| armorcar.xbm | Arcmored Car |
+| armorcar.xbm | Armored Car |
 | asteroid.xbm | Asteroids |
 | atetris.xbm | AtariTetris |
 | atlantis2.xbm | Battle of Atlantis |
