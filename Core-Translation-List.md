@@ -10,6 +10,10 @@
 |:---|:---|  
 | 1941.xbm | 1941 Counter Attack (World) |
 | 1942.xbm | 1942 |
+| 1943j.xbm | 1943 JPN |
+| 1943kai.xbm | 1943 Kai |
+| 1943mii.xbm | 1943 Mark II |
+| 1943u.xbm | 1943 The Battle of Midway |
 | 280zzzap.xbm | 280-ZZZZAP |
 | 4dwarrio.xbm | 4D Warrior |
 | A.ARKANOID.xbm | Arkanoid (UnlimitedLives) |
@@ -32,6 +36,8 @@
 | ballbomb.xbm | Ballon Bomber |
 | battroad.xbm | The Battle Road |
 | beastfp.xbm | Beastie Feastie |
+| berzerk.xbm | Berzerk |
+| bigkong.xbm | Big Kong |
 | bionicc.xbm | Bionic Commando |
 | blktiger.xbm | Black Tiger |
 | blockgal.xbm | Block Gal |
@@ -167,8 +173,6 @@
 | A.CCLIMB.xbm | Crazy Climber |
 | A.COMSPC.xbm | Computer Space |
 | A.GALAXN.xbm | Mr.Do's Nightmare ? |
-| berzerk.xbm | Berzerk |
-| bigkong.xbm | Big Kong |
 | Billiard.xbm | Billiard |
 | birdiy.xbm | Birdiy |
 | blkhole.xbm | Black Hole |
