@@ -10,8 +10,8 @@
 |:---|:---|  
 | 1941.xbm | 1941 Counter Attack (World) |
 | 1942.xbm | 1942 |
-| 1943j.xbm | 1943 JPN |
-| 1943kai.xbm | 1943 Kai |
+| 1943j.xbm | 1943 (Japan) |
+| 1943kai.xbm | 1943 (Kai) |
 | 1943mii.xbm | 1943 Mark II |
 | 1943u.xbm | 1943 The Battle of Midway |
 | 280zzzap.xbm | 280-ZZZZAP |
