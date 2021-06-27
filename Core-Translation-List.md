@@ -22,13 +22,16 @@
 | arkanoid.xbm | Arkanoid (World) |
 | arkanoidj.xbm | Arkanoid (Japan) |
 | arkanoiduo.xbm | Arkanoid (US) |
+| armorcar.xbm | Arcmored Car |
 | asteroid.xbm | Asteroids |
 | atetris.xbm | AtariTetris |
+| atlantis2.xbm | Battle of Atlantis |
 | attackfc.xbm | Attack Force |
 | azurian.xbm | Azurian Attack |
 | bagman.xbm | Bagman |
 | ballbomb.xbm | Ballon Bomber |
 | battroad.xbm | The Battle Road |
+| beastfp.xbm | Beastie Feastie |
 | bionicc.xbm | Bionic Commando |
 | blktiger.xbm | Black Tiger |
 | blockgal.xbm | Block Gal |
@@ -164,9 +167,6 @@
 | A.CCLIMB.xbm | Crazy Climber |
 | A.COMSPC.xbm | Computer Space |
 | A.GALAXN.xbm | Mr.Do's Nightmare ? |
-| armorcar.xbm | Arcmored Car |
-| atlantis2.xbm | Battle of Atlantis |
-| beastfp.xbm | Beastie Feastie |
 | berzerk.xbm | Berzerk |
 | bigkong.xbm | Big Kong |
 | Billiard.xbm | Billiard |
