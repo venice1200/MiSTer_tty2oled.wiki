@@ -8,7 +8,7 @@ Once you programmed the tty2oled's ESP32 with OTA enabled Code you can program y
   
 To enable the OTA Mode you need to send the Command `"CMDENOTA"` to the ESP32.  
 Run `echo "CMDENOTA" > /dev/ttyUSB0` via SSH or CLI for this.  
-❗ If you like to stop OTA Reset your ESP or run `echo "CMDRESET" > /dev/ttyUSB0` ❗  
+❗ If you like to stop OTA, Reset your ESP or run `echo "CMDRESET" > /dev/ttyUSB0` ❗  
   
 After you send the command you should see...  
 ![OTA02](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_02.jpg)  
