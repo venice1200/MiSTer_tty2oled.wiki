@@ -1,5 +1,9 @@
 OTA = Over the Air = Programming your ESP32 via Wireless.  
-
+  
+If you like to use OTA you need to add valid Wireless Credentials to your the Arduino File `cred.h`  
+before you upload the program to your tty2oled's ESP32.  
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/MiSTer_SSD1322_USB_Testing/cred.h#L6  
+    
 Once you programmed the tty2oled's ESP32 with OTA enabled Code you can program your ESP Over the Air.  
 You only need to send the Command `"CMDENOTA"` to the ESP32.  
 Run `echo "CMDENOTA" > /dev/ttyUSB0` via SSH or CLI.  
