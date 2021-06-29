@@ -12,7 +12,7 @@ connected via SPI to the TTGO-T8 v1.7.1 ESP32 MCU.
 ### Arduino 
 For the Arduino Code you need to add this Library https://github.com/olikraus/u8g2 to your Arduino System.  
 This Library needs the pictures in [XBM](https://en.wikipedia.org/wiki/X_BitMap) Format.  
-I use [Krita](https://krita.org/), [Gimp](https://www.gimp.org/) or [ImageMagick](https://imagemagick.org/index.php) `magick convert <source> <target.xbm>` for converting.  
+I use [Krita](https://krita.org/), [Gimp](https://www.gimp.org/) or [ImageMagick](https://imagemagick.org/index.php) `magick convert <source.ext> <target.xbm>` for converting.  
 Just open your **B/W Picture** file and save it as XBM. See the Arduino Code [`logo.h`](https://github.com/venice1200/MiSTer_tty2oled/blob/main/MiSTer_SSD1322/logo.h) file for details.  
 The included XBM Pictures are converted to the size of 256x64 Pixel.  
 The Arduino Code can be easily adapted to other Displays, Display-Libraries or Arduino's.  
