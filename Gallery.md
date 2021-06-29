@@ -1,9 +1,12 @@
 You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
+d.ti uses his own [Case and PCB](https://misterfpga.org/viewtopic.php?p=28773#p28773)  
+![d.ti](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_small.jpg)  
+  
 stefer09 uses an 20 Pin OLED from Newhaven with an ESP8266.  
 The Display Connection Mode (SPI/Parallel) can be changed via Display Pins instead of re-solder tiny resistors.  
 See [[Electrical|Electrical]] for his connection Scheme.  
-![Mellified](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/stefer09_small.jpg)  
+![stefer09](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/stefer09_small.jpg)  
   
 Mellified's Devkitc V4 solderless & breakout solution.  
 His [MiSTer_SAM](https://github.com/mrchrisster/MiSTer_SAM#installation) Tool supports tty2oled.  
