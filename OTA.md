@@ -13,20 +13,20 @@ Run `echo "CMDENOTA" > /dev/ttyUSB0` via SSH or CLI for this.
 After you sent the `"CMDENOTA"` command you should see...  
 ![OTA02](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_02.jpg)  
   
-...and after your ESP ist connected to your Wireless Network the Display should show the connection.  
+...and after your ESP ist connected to your Wireless Network, the Display should show the connection.  
 ![OTA03](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_03.jpg)  
   
-If OTA is enabled you should see an new connection Port within the Arduino IDE.  
+If the ESP is in OTA Mode you should see an new connection Port within the Arduino IDE.  
 Choose this Port and start the transfer.  
 ![OTA01](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_01.jpg)  
   
 If you transfer the program you should see a lot of red "Uploading" dots...  
 ![OTA06](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_06.jpg)  
   
-The Display should show the Progress...  
+The tty2oled Display should show the Progress...  
 ![OTA04](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_04.jpg)  
   
-...and reboot after it's finished.  
+...and the ESP reboots after the transfer is finished.  
 ![OTA05](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_05.jpg)  
   
 Done 😃  
