@@ -14,7 +14,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 
 **2021-06-16**  
 ▶️ USB-Version Update, adding independent Text-Output Function to the Arduino Program.  
-Documentation will follow.  
+See "Command Mode"  
 ▶️ „Electrical“ Fixes
   
 **2021-05-27**  
