@@ -16,7 +16,7 @@ After you sent the `"CMDENOTA"` command you should see...
 ...and after your ESP ist connected to your Wireless Network the Display should show the connection.  
 ![OTA03](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_03.jpg)  
   
-After you enabled OTA on the ESP you should see an new connection Port within the Arduino IDE.  
+If OTA is enabled you should see an new connection Port within the Arduino IDE.  
 ![OTA01](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_01.jpg)  
   
 If you transfer the program you should see a lot of red dots...  
