@@ -23,3 +23,5 @@ The first script `/etc/init.d/S60tty2oled` is an starter script for the second s
 which handles the communication to the Arduino via the USB-Serial tty device.  
 After copying the two scripts to the MiSTer make them executable using **chmod +x [scriptname]**.  
 The ini file must be copied to `/media/fat/Scripts`.  
+  
+The very easiest way to do the MiSTer setup is to use the **"Updater"**.  
