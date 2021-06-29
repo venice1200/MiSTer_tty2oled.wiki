@@ -31,25 +31,26 @@ Update your Installer by **re-downloading** the Main updater (see Installation).
 The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
   
 INI File User Options:  
-* Option `USE_US_PICTURE` (INI v1.3)  
-  Set to `yes` for downloading US Pictures  
-  Set to `no` for skipping the download of US Pictures **<= default**  
-  
-* Option `CONTRAST` (INI v1.2)  
-  Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 200**  
-  
-* Option `USE_TEXT_PICTURE` (INI v1.1)  
-  Set to `yes` for downloading Text-Based Pictures  
-  Set to `no` for skipping the download of Text-Based Pictures **<= default**  
- 
-* Option `OVERWRITE_PICTURE` (renamed from "OVERWRITE")  
-  Set to `yes` and old pictures will be overwritten with new ones  
-  Set to `no` and old pictures will not be overwritten **<= default**  
-  
 * Option `USBMODE`  
   Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer)  
   Set to `no` for all other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default**  
   
+* Option `OVERWRITE_PICTURE` (renamed from "OVERWRITE")  
+  Set to `yes` and old pictures will be overwritten with new ones  
+  Set to `no` and old pictures will not be overwritten **<= default**  
+  
+* Option `USE_TEXT_PICTURE` (INI v1.1)  
+  Set to `yes` for downloading Text-Based Pictures  
+  Set to `no` for skipping the download of Text-Based Pictures **<= default**  
+  
+* Option `CONTRAST` (INI v1.2)  
+  Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 200**  
+  
+* Option `USE_US_PICTURE` (INI v1.3)  
+  Set to `yes` for downloading US Pictures  
+  Set to `no` for skipping the download of US Pictures **<= default**  
+  
+ 
   
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
