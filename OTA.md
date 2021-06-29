@@ -29,6 +29,5 @@ The Display should show the Progress...
 ...and reboot after it's finished.  
 ![OTA05](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_05.jpg)  
   
-Done!  
-
+Done 😃  
 
