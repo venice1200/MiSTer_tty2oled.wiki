@@ -17,6 +17,7 @@ After you sent the `"CMDENOTA"` command you should see...
 ![OTA03](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_03.jpg)  
   
 If OTA is enabled you should see an new connection Port within the Arduino IDE.  
+Choose this Port and start the transfer.  
 ![OTA01](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_14_BasicOTA_01.jpg)  
   
 If you transfer the program you should see a lot of red dots...  
