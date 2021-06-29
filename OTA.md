@@ -1,6 +1,6 @@
-OTA = Over The Air = Programming your ESP32 via Wireless.  
+OTA = Over the Air = Programming your ESP32 via Wireless.  
 
-Once you programmed your ESP32 with OTA enabled Code you can program your ESP Over the Air.  
+Once you programmed the tty2oled's ESP32 with OTA enabled Code you can program your ESP Over the Air.  
 You only need to send the Command `"CMDENOTA"` to the ESP32.  
 Run `echo "CMDENOTA" > /dev/ttyUSB0` via SSH or CLI.  
   
