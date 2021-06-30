@@ -6,6 +6,7 @@
 🔧 [[Realizing|Realizing]] / [[How does it work|How-does-it-work]]  
 🔌 [[Electrical|Electrical]] / [[PCB's|PCB's]] / [[Tested Hardware|Tested-Hardware]]  
 ✏️ [[Arduino HowTo for Windows|Arduino HowTo (Windows)]]  
+📡 [[OTA Arduino Update|OTA]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
 💬 [[Command Mode|Command]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
