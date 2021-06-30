@@ -1,6 +1,6 @@
 OTA = Over the Air = Programming your ESP32 via Wireless.  
 
-This feature isn't available for ESP8266 at the time of writing becaue it lacks of free remaining memory.   
+This feature isn't available for ESP8266 at the time of writing because it lacks of free remaining memory.   
   
 If you like to use OTA, you need to add valid Wireless Credentials to your Arduino File `cred.h` before  
 you can upload the OTA enabled program to your tty2oled's ESP32.  
