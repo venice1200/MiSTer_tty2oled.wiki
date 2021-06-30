@@ -1,4 +1,4 @@
-OTA = Over the Air = Programming your ESP32 via Wireless.  
+📡 OTA = Over the Air = Programming your ESP32 via Wireless 📡  
 
 This feature isn't available for ESP8266 at the time of writing because it lacks of free remaining memory.   
   
