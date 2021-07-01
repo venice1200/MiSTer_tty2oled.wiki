@@ -51,9 +51,8 @@ INI File User Options:
   Set to `no` for skipping the download of US Pictures **<= default**  
   
 * Option `ROTATE` (INI v1.4)  
-  Set to `yes` Display Rotation by 180 degress  
+  Set to `yes` for Display Rotation by 180 degress  
   Set to `no` for no Rotation **<= default**  
- 
   
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
