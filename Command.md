@@ -237,6 +237,15 @@ Example: echo "CMDOFF,1"
 |:---:|:---|  
 | p | Power Save Mode: 0 =Disabled/Display ON (default), 1 =Enabled/Display OFF |  
   
+### Command "CMDROT"  
+Set Display Rotation  
+Command: echo "CMDROT,[Parameter]  
+Parameter-Format: "r"  
+Example: echo "CMDOFF,1"  
+| Parameter | Function |  
+|:---:|:---|  
+| r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
+  
 ### Command "CMDSORG"  
 Show Startup Text on Display  
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
