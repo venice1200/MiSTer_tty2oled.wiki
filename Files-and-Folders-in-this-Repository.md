@@ -4,7 +4,7 @@
 |update_tty2oled_script.sh||Second-Phase Install/Update Script, is downloaded just in time|
 |tty2oled.ini|/media/fat/Scripts|INI File with variables and options|
 |S60tty2oled [1]|/etc/init.d/|Starter Script|
-|tty2oled [1]|/usr/bin/|Communication Script|
+|tty2oled [1]|/usr/bin/|Communication Script MiSTer => tty2oled ESP|
 |MiSTer_SSD1322||[**Deprecated**] The Standard Arduino Project|
 |MiSTer_SSD1322_SD||The Arduino Project "SD-Version"|
 |MiSTer_SSD1322_USB||The Arduino Project "USB-Version"|
