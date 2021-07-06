@@ -54,6 +54,12 @@ INI File User Options:
   Set to `yes` for Display Rotation by 180 degress  
   Set to `no` for no Rotation **<= default**  
   
+* Option `SCRIPT_UPDATE` (INI v1.4)  
+  Set to `yes` if you want to enable updates of the tty2oled scripts done by the **"Updater"**  
+  Set to `no` for no script updates **<= default**  
+  This option let's you stay at your actual script version.  
+  An script update may need your ESP to be updated as well.  
+  
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
   
