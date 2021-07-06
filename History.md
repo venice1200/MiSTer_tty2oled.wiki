@@ -12,7 +12,7 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 
 ### Updates  
 **2021-07-06**  
-Before I release of the **New Command Mode** I created an Repo Release just for Backup reasons.  
+Before I release of the **New Command Mode** I created an Repository Release just for Backup reasons.  
   
 **2021-06-16**  
 ▶️ USB-Version Update, adding independent Text-Output Function to the Arduino Program.  
