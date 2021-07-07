@@ -1,6 +1,6 @@
 You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
-d.ti uses his own [Case](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Cases/d.ti_2.8) and [PCB]( https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/KiCAD/d.ti_ttgo-t8) for an 2.8" Display  
+d.ti uses his own [Case](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Cases/d.ti_2.8) and PCB ([KiCad](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/KiCAD/d.ti_ttgo-t8) & [Gerber](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Gerbers/d.ti_ttgo-t8)) for an 2.8" Display  
 ![d.ti](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_small.jpg)  
   
 stefer09 uses an 20 Pin OLED from Newhaven with an ESP8266.  
