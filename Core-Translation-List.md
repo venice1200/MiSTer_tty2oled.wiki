@@ -139,6 +139,7 @@
 | rallyx.xbm | Rally-X |
 | sbagman.xbm | Super Bagman |
 | sbrkout.xbm | Super Breakout |
+| scummvm.xbm | ScummVM |
 | seawolf2.xbm | Sea Wolf II |
 | seganinj.xbm | Ninja (Sega) |
 | sf2.xbm | Street Fighter 2 |
