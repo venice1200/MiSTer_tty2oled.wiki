@@ -114,6 +114,8 @@ x,y = Center of Circle/Disc, i = Radius
 **Ellipses**  
 x,y = Center of Ellipse, i,j = Radius in x,y direction  
   
+---
+  
 ## New Command Mode  
 If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
 To send "other Data" to the Display we added the "Command Mode".  
@@ -126,12 +128,10 @@ The only Command which needs additional Data sent after the Command is the Comma
   
 It's assumed the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
   
-### Command "CMCOR"  
-Command to announce Corechange. New Picture Data will be send after this Command.  
-Command: echo "CMCOR,[Corename]" > /dev/ttyUSB[x]  
-Example: echo "CMCOR,llander" > /dev/ttyUSB0  
-After this command was send from the tty2oled Daemon, Picture Data will be sent  
-using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
+### Command "CMDBYE"  
+Show Sorgelig's Cat Icon 😄  
+Command: echo "CMDBYE" > /dev/ttyUSB[x]  
+Example: echo "CMDBYE" > /dev/ttyUSB0  
   
 ### Command "CMDCLS"  
 Clear the Display  
@@ -147,45 +147,17 @@ Example: echo "CMDCON,200" > /dev/ttyUSB0
 |:---:|:---|  
 | c | Contrast Value 0..255 |  
   
-### Command "CMDRESET"  
-Reboot/Reset ESP32  
-Command: echo "CMDRESET" > /dev/ttyUSB[x]  
-Example: echo "CMDRESET" > /dev/ttyUSB0  
+### Command "CMDCOR"  
+Command to announce Corechange. New Picture Data will be send after this Command.  
+Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
+Example: echo "CMDCOR,llander" > /dev/ttyUSB0  
+After this command was send from the tty2oled Daemon, Picture Data will be sent  
+using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
   
 ### Command "CMDENOTA"  
 Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino Program via Wireless Network.  
 Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
-  
-### Command "CMDTXT"   
-Send Text to be shown on Display  
-Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
-Parameter-Format = "f,c,x,y,[Text]  
-Example: echo "CMDTXT,1,1,50,30,Hello World" > /dev/ttyUSB0  
-| Parameter | Function |  
-|:---:|:---|  
-| f | Text-Output Font Type,  see Font list |
-| c | Draw Color 0=Clear, 1=Draw, 2=XOR/Invert Pixel |  
-| x | Text-Output X-Position 0..255 (SSD1322 Display) |  
-| y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
-| [Text] | Text to write on tty2oled |  
-  
-❗ The text starts at the bottom left of the pixel grid coordinates.  
-  
-**Font list**  
-| Font Type No | Font Type | Font Size Width x Height, Size for Character A |
-|:---:|:---|:---|  
-| 0 | u8g2_font_luBS08_tf | 11x12, 8 Pixel A, Transparent |
-| 1 | u8g2_font_luBS10_tf | 13x15, 10 Pixel A, Transparent |
-| 2 | u8g2_font_luBS14_tf | 20x22, 14 Pixel A, Transparent |
-| 3 | u8g2_font_luBS18_tf | 26x28, 18 Pixel A, Transparent |
-| 4 | u8g2_font_luBS24_tf | 34x36, 24 Pixel A, Transparent |
-| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, **Non-Transparent** |
-| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, **Non-Transparent** |
-| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, **Non-Transparent** |
-| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, **Non-Transparent** |
-| 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
-| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
   
 ### Command "CMDGEO"  
 Send Data to show Geometric Figures on Display  
@@ -237,6 +209,11 @@ Example: echo "CMDOFF,1"
 |:---:|:---|  
 | p | Power Save Mode: 0 =Disabled/Display ON (default), 1 =Enabled/Display OFF |  
   
+### Command "CMDRESET"  
+Reboot/Reset ESP32  
+Command: echo "CMDRESET" > /dev/ttyUSB[x]  
+Example: echo "CMDRESET" > /dev/ttyUSB0  
+  
 ### Command "CMDROT"  
 Set Display Rotation  
 Command: echo "CMDROT,[Parameter]  
@@ -251,14 +228,39 @@ Show Startup Text on Display
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
 Example: echo "CMDSORG" > /dev/ttyUSB0  
 
-### Command "CMDBYE"  
-Show Sorgelig's Cat Icon 😄  
-Command: echo "CMDBYE" > /dev/ttyUSB[x]  
-Example: echo "CMDBYE" > /dev/ttyUSB0  
-  
 ### Command "CMDTEST"  
 Show a full screen test picture which is included in the Arduino Code  
 Command: echo "CMDTEST" > /dev/ttyUSB[x]  
 Example: echo "CMDTEST" > /dev/ttyUSB0  
+  
+### Command "CMDTXT"   
+Send Text to be shown on Display  
+Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
+Parameter-Format = "f,c,x,y,[Text]  
+Example: echo "CMDTXT,1,1,50,30,Hello World" > /dev/ttyUSB0  
+| Parameter | Function |  
+|:---:|:---|  
+| f | Text-Output Font Type,  see Font list |
+| c | Draw Color 0=Clear, 1=Draw, 2=XOR/Invert Pixel |  
+| x | Text-Output X-Position 0..255 (SSD1322 Display) |  
+| y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
+| [Text] | Text to write on tty2oled |  
+  
+❗ The text starts at the bottom left of the pixel grid coordinates.  
+  
+**Font list**  
+| Font Type No | Font Type | Font Size Width x Height, Size for Character A |
+|:---:|:---|:---|  
+| 0 | u8g2_font_luBS08_tf | 11x12, 8 Pixel A, Transparent |
+| 1 | u8g2_font_luBS10_tf | 13x15, 10 Pixel A, Transparent |
+| 2 | u8g2_font_luBS14_tf | 20x22, 14 Pixel A, Transparent |
+| 3 | u8g2_font_luBS18_tf | 26x28, 18 Pixel A, Transparent |
+| 4 | u8g2_font_luBS24_tf | 34x36, 24 Pixel A, Transparent |
+| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, **Non-Transparent** |
+| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, **Non-Transparent** |
+| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, **Non-Transparent** |
+| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, **Non-Transparent** |
+| 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
+| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
   
 ...work in Progress  
