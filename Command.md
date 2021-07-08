@@ -256,4 +256,9 @@ Show Sorgelig's Cat Icon 😄
 Command: echo "CMDBYE" > /dev/ttyUSB[x]  
 Example: echo "CMDBYE" > /dev/ttyUSB0  
   
+### Command "CMDTEST"  
+Show a full screen test picture which is included in the Arduino Code  
+Command: echo "CMDTEST" > /dev/ttyUSB[x]  
+Example: echo "CMDTEST" > /dev/ttyUSB0  
+  
 ...work in Progress  
