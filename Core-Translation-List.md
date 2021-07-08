@@ -23,6 +23,7 @@
 | alienaru.xbm | Alien Arena |
 | amidars.xbm | Amidar |
 | anteater.xbm | Anteater |
+| ares.xbm | Ares no tsubasa |
 | arkanoid.xbm | Arkanoid (World) |
 | arkanoidj.xbm | Arkanoid (Japan) |
 | arkanoiduo.xbm | Arkanoid (US) |
@@ -85,6 +86,7 @@
 | gng.xbm | Ghost'n Goblins |
 | gravitar.xbm | Gravitar |
 | gunfight.xbm | Gun Fight |
+| gunsmoke.xbm | Gun Smoke |
 | higemaru.xbm | Pirate Ship Higemaru |
 | higemaru_alt.xbm | Pirate Ship Higemaru (Alternative) |
 | imsorry.xbm | I'am Sorry |
@@ -102,6 +104,7 @@
 | ldrun4.xbm | Lode Runner IV |
 | llander.xbm | Lunar Lander |
 | llander_alt.xbm | Lunar Lander (Alternative) |
+| lwings.xbm | Legendary Wings |
 | mappy.xbm | Mappy |
 | mario.xbm | Mario Bros. |
 | maxrpm.xbm | Max RPM |
@@ -140,6 +143,7 @@
 | sbagman.xbm | Super Bagman |
 | sbrkout.xbm | Super Breakout |
 | seawolf2.xbm | Sea Wolf II |
+| sectionz.xbm | Section Z |
 | seganinj.xbm | Ninja (Sega) |
 | sf2.xbm | Street Fighter 2 |
 | sf2t.xbm | Street Fighter 2 Turbo |
