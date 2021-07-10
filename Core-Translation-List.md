@@ -323,6 +323,7 @@
 | GBA.xbm | Gameboy Advance |
 | Genesis.xbm | SEGA Megadrive/Genesis |
 | Intellivision.xbm | Intellivision |
+| Jaguar.xbm | Atari Jaguar |
 | MegaCD.xbm | Sega MegaCD |
 | NEOGEO.xbm | SNK NEO GEO/MVS system |
 | NES.xbm | Nintendo Entertainment System |
