@@ -139,6 +139,7 @@
 | puckman.xbm | Puck Man |
 | punisher.xbm | The Punisher |
 | qbert.xbm | Q-Bert |
+| quartet2a.xbm | Quartet 2 |
 | rallyx.xbm | Rally-X |
 | sbagman.xbm | Super Bagman |
 | sbrkout.xbm | Super Breakout |
