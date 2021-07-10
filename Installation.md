@@ -32,8 +32,8 @@ The File contains variables and options. Mainly for the different scripts to use
   
 INI File User Options:  
 * Option `USBMODE`  
-  Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer)  
-  Set to `no` for all other Versions (SD/Standard, Pictures have to be organized by yourself)  **<= default**  
+  Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer) **<= default**  
+  Set to `no` for all other Versions (SD/Standard, Pictures have to be organized by yourself)  
   
 * Option `OVERWRITE_PICTURE` (renamed from "OVERWRITE")  
   Set to `yes` and old pictures will be overwritten with new ones  
