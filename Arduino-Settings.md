@@ -11,7 +11,7 @@ See [16-Bit-Mode](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#16-bit-mode
 ### Choose your Board
 Starting with the USB-Version of 2021-05-27 you only need to choose the correct Board in the Arduino IDE.  
 The Arduino IDE and the Sketch should detect the chosen Board and **enable the needed settings automatically**.  
-Functionality tested with Arduino IDE 1.8.13/1.8.15, ESP32 Package 1.0.6, ESP8266 Package 3.0.0/3.0.1.  
+Functionality tested with Arduino IDE 1.8.13/1.8.15, ESP32 Package 1.0.5/1.0.6, ESP8266 Package 3.0.0/3.0.1.  
 ~~**!! Important !!**~~  
 ~~Uncomment only **Your** Board~~     
   
