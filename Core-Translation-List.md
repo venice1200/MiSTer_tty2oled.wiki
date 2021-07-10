@@ -343,6 +343,7 @@
 |:---|:---| 
 | Arduboy.xbm | Great DIY Console |
 | Chess.xbm | Chess Game |
+| Doom.xbm | Doom |
 | GameOfLife.xbm | Game of Life |
 | MEMTEST.xbm | SD Ram Test |
 | MENU.xbm | Picture for the Menu Core |
