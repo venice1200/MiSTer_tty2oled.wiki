@@ -1,7 +1,7 @@
 We moved to...  
 https://docs.google.com/spreadsheets/d/1GR_8nBq3vY_SGQZ5pxLnU1XFWek1uq8uxNAnj0a4RCU/  
   
-Lists will no longer be updated 
+Lists below will no longer be updated 
 ### Lists
 * [[Arcades|Core-Translation-List#arcades]] 
 * [[Arcades (Text Based Pictures)|Core-Translation-List#arcades-text-based]] 
