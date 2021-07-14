@@ -25,7 +25,8 @@ Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` 
 * An **Active Powered** USB Port and a cable to connect the Microcontroller with the MiSTer.  
 * The Arduino IDE or something compatible like Platfrom IO to build the Program for the Microcontroller.  
 
-[1] Some ESP32 use an CH340 USB-Serial Adapter Chip on Board which is currently (04/2021) not supported from the MiSTer.  
+~~[1] Some ESP32 use an CH340 USB-Serial Adapter Chip on Board which is currently (04/2021) not supported from the MiSTer.~~  
+(Fixed in Linux kernel update at 2021/07/11)
   
 ### Possible Enhancements
 ~~Use an second serial port to free up the MCU's programmer port.~~ **No need because of the coming WLAN Update Feature**  
