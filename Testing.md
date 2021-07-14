@@ -1,6 +1,6 @@
 ### Using the tty2oled script with Command Line Parameter   
 * Parameter 1: **/dev/ttyUSBx** Device 
-* Parameter 2: Baudrate (Standard 115200)  
+* Parameter 2: **Baudrate** (Standard 115200)  
 * Parameter 3: **SD** or **USB** Mode 
 
     
