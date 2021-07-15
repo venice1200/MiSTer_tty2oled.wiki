@@ -1,121 +1,3 @@
-## Command Mode  
-If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
-To send "other Data" to the Display we added the "Command Mode".  
-The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
-  
-❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
-  
-The "Command Mode" starts by sending **"att"** (Step 1) to the Display  
-followed by the **"Command"** (Step 2) and the **"Command-Parameter"** (Step 3) if needed.  
-  
-It's assumed the MiSTer's tty2oled Interface is **/dev/ttyUSB0**. 
-  
-### Command "CONTRAST"  
-Set Display Contrast  
-| Step | Linux Command | Function |  
-|:---:|:---|:---|  
-| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |
-| 2 | `echo "CONTRAST" > /dev/ttyUSB0` | Enable **CONTRAST** Mode |
-| 3 | `echo "200" > /dev/ttyUSB0` | Send Display Contrast Value to tty2oled |
-  
-### Command "CORECHANGE"  
-Send Picture Data to the Display  
-| Step | Linux Command | Function |  
-|:---:|:---|:---|  
-| 1 | `echo "att" > /dev/ttyUSB0` | Is needed | 
-| 2 | `echo "CORECHANGE" > /dev/ttyUSB0` | Enable **CORECHANGE** Mode | 
-| 3 | `tail -n +4 "/path/to/picture.xbm" \| xxd -r -p > /dev/ttyUSB0` | Transfer Picture Data to tty2oled |
-  
-### Command "TEXTOUTXY"  
-Show some Text,  without the need to use the tty2oled script, at Position X,Y.  
-| Step | Linux Command | Function |  
-|:---:|:---|:---|  
-| 1 | `echo "att" > /dev/ttyUSB0` | Is needed | 
-| 2 | `echo "TEXTOUTXY" > /dev/ttyUSB0` | Enable **TEXTOUTXY** Mode | 
-| 3 | `echo "x,y,f,[Text]" > /dev/ttyUSB0` | Send [Text] with Font f and Position x,y to tty2oled | 
-  
-***Command Parameter Format "x,y,f,[Text]"***  
-| Parameter | Function |  
-|:---:|:---|  
-| x | Text-Output X-Position 0..255 (SSD1322 Display) |  
-| y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
-| f | Text-Output Font Type,  see Font list |
-| [Text] | Text to write on tty2oled |  
-  
-❗ The text starts at the bottom left of the pixel grid coordinates.  
-  
-**Font list**  
-| Font Type No | Font Type | Font Size Width x Height, Size for Character A |
-|:---:|:---|:---|  
-| 0 | u8g2_font_luBS08_tf | 20x12, 8 Pixel A, Transparent |
-| 1 | u8g2_font_luBS10_tf | 26x15, 10 Pixel A, Transparent |
-| 2 | u8g2_font_luBS14_tf | 35x22, 14 Pixel A, Transparent |
-| 3 | u8g2_font_luBS18_tf | 44x28, 18 Pixel A, Transparent |
-| 4 | u8g2_font_luBS24_tf | 61x40, 24 Pixel A, Transparent |
-| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, **Non-Transparent** |
-| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, **Non-Transparent** |
-| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, **Non-Transparent** |
-| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, **Non-Transparent** |
-| 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
-| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
-  
-All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki/fntlistall
-  
-### Command "GEOOUTXY"  
-Draw/Clear Geometric Figures (Pixel, Line, Frame, Box (Filled Frame), Circle, Disc (Filled Circle), Ellipse, Filled Ellipse, Rounded Frame, Rounded Box)  
-  
-Draw Example  
-| Step | Linux Command | Function |  
-|:---:|:---|:---|  
-| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
-| 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
-| 3 | `echo "3,1,20,10,40,10,0" > /dev/ttyUSB0` | Draw Frame starting at x=20, y=10 with width=40 and height=10 |  
-  
-Clear Example  
-| Step | Linux Command | Function |  
-|:---:|:---|:---|  
-| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
-| 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
-| 3 | `echo "4,0,20,10,30,20,0" > /dev/ttyUSB0` | Clear Box starting at x=20, y=10 with width=30 and height=20 |  
-  
-***Command-Parameter Format is "g,c,x,y,i,j,k"***  
-| Parameter | Function |  
-|:---:|:---|  
-| g | Geometric Figure 1..10, see Geometric Figure List |  
-| c | Draw Color 0=Clear, 1=Draw, 2=XOR/Invert Pixel |  
-| x | X-Position 0..255 |  
-| y | Y-Position 0..63 |  
-| i | Variable Parameter 1 (Function depends on Geometric Figure) |  
-| j | Variable Parameter 2 (Function depends on Geometric Figure) |  
-| k | Variable Parameter 3 (Function depends on Geometric Figure) |  
-  
-Geometric Figure List  
-| No | Figure | Used Parameter | Link |
-|:---:|:---|:---|:---|
-| 1 | Pixel | x,y | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawpixel |
-| 2 | Line | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawline |
-| 3 | Frame | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawframe |
-| 4 | Box (Filled Frame) | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawbox |
-| 5 | Circle | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawcircle |
-| 6 | Disc (Filled Circle) | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawdisc |
-| 7 | Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawellipse |
-| 8 | Filled Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawfilledellipse |
-| 9 | Rounded Frame | x,y,i,j,k | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrframe |
-| 10 | Rounded Box | x,y,i,j,k | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrbox |
-  
-**Pixel**  
-x,y = Position of the Dot  
-**Line**  
-x,y = x0,y0 = Line Startpoint, i,j = x1,y1 = Line Endpoint  
-**Frames and Boxs**  
-x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric Figure 9&10  
-**Circle and Disc**  
-x,y = Center of Circle/Disc, i = Radius  
-**Ellipses**  
-x,y = Center of Ellipse, i,j = Radius in x,y direction  
-  
----
-  
 ## New Command Mode  
 If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
 To send "other Data" to the Display we added the "Command Mode".  
@@ -262,5 +144,122 @@ Example: echo "CMDTXT,1,1,50,30,Hello World" > /dev/ttyUSB0
 | 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, **Non-Transparent** |
 | 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
 | 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
+  
+---  
+## Old "att" Command Mode  
+If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
+To send "other Data" to the Display we added the "Command Mode".  
+The "Command Mode" Commands can be used outside (ssh,cli) the tty2oled script as well.  
+  
+❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
+  
+The "Command Mode" starts by sending **"att"** (Step 1) to the Display  
+followed by the **"Command"** (Step 2) and the **"Command-Parameter"** (Step 3) if needed.  
+  
+It's assumed the MiSTer's tty2oled Interface is **/dev/ttyUSB0**. 
+  
+### Command "CONTRAST"  
+Set Display Contrast  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |
+| 2 | `echo "CONTRAST" > /dev/ttyUSB0` | Enable **CONTRAST** Mode |
+| 3 | `echo "200" > /dev/ttyUSB0` | Send Display Contrast Value to tty2oled |
+  
+### Command "CORECHANGE"  
+Send Picture Data to the Display  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed | 
+| 2 | `echo "CORECHANGE" > /dev/ttyUSB0` | Enable **CORECHANGE** Mode | 
+| 3 | `tail -n +4 "/path/to/picture.xbm" \| xxd -r -p > /dev/ttyUSB0` | Transfer Picture Data to tty2oled |
+  
+### Command "TEXTOUTXY"  
+Show some Text,  without the need to use the tty2oled script, at Position X,Y.  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed | 
+| 2 | `echo "TEXTOUTXY" > /dev/ttyUSB0` | Enable **TEXTOUTXY** Mode | 
+| 3 | `echo "x,y,f,[Text]" > /dev/ttyUSB0` | Send [Text] with Font f and Position x,y to tty2oled | 
+  
+***Command Parameter Format "x,y,f,[Text]"***  
+| Parameter | Function |  
+|:---:|:---|  
+| x | Text-Output X-Position 0..255 (SSD1322 Display) |  
+| y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
+| f | Text-Output Font Type,  see Font list |
+| [Text] | Text to write on tty2oled |  
+  
+❗ The text starts at the bottom left of the pixel grid coordinates.  
+  
+**Font list**  
+| Font Type No | Font Type | Font Size Width x Height, Size for Character A |
+|:---:|:---|:---|  
+| 0 | u8g2_font_luBS08_tf | 20x12, 8 Pixel A, Transparent |
+| 1 | u8g2_font_luBS10_tf | 26x15, 10 Pixel A, Transparent |
+| 2 | u8g2_font_luBS14_tf | 35x22, 14 Pixel A, Transparent |
+| 3 | u8g2_font_luBS18_tf | 44x28, 18 Pixel A, Transparent |
+| 4 | u8g2_font_luBS24_tf | 61x40, 24 Pixel A, Transparent |
+| 5 | u8g2_font_profont12_mf | 6x12, 8 Pixel A, **Non-Transparent** |
+| 6 | u8g2_font_profont17_mf | 9x17, 11 Pixel A, **Non-Transparent** |
+| 7 | u8g2_font_profont22_mf | 12x22, 14 Pixel A, **Non-Transparent** |
+| 8 | u8g2_font_profont29_mf | 16x29, 19 Pixel A, **Non-Transparent** |
+| 9 | u8g2_font_open_iconic_all_2x_t | 16x16 Icons, Transparent |
+| 10 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Fon, Transparent |  
+  
+All Data taken from the U8G2 Wiki at https://github.com/olikraus/u8g2/wiki/fntlistall
+  
+### Command "GEOOUTXY"  
+Draw/Clear Geometric Figures (Pixel, Line, Frame, Box (Filled Frame), Circle, Disc (Filled Circle), Ellipse, Filled Ellipse, Rounded Frame, Rounded Box)  
+  
+Draw Example  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
+| 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
+| 3 | `echo "3,1,20,10,40,10,0" > /dev/ttyUSB0` | Draw Frame starting at x=20, y=10 with width=40 and height=10 |  
+  
+Clear Example  
+| Step | Linux Command | Function |  
+|:---:|:---|:---|  
+| 1 | `echo "att" > /dev/ttyUSB0` | Is needed |  
+| 2 | `echo "GEOOUTXY" > /dev/ttyUSB0` | Enable **GEOOUTXY** Mode |  
+| 3 | `echo "4,0,20,10,30,20,0" > /dev/ttyUSB0` | Clear Box starting at x=20, y=10 with width=30 and height=20 |  
+  
+***Command-Parameter Format is "g,c,x,y,i,j,k"***  
+| Parameter | Function |  
+|:---:|:---|  
+| g | Geometric Figure 1..10, see Geometric Figure List |  
+| c | Draw Color 0=Clear, 1=Draw, 2=XOR/Invert Pixel |  
+| x | X-Position 0..255 |  
+| y | Y-Position 0..63 |  
+| i | Variable Parameter 1 (Function depends on Geometric Figure) |  
+| j | Variable Parameter 2 (Function depends on Geometric Figure) |  
+| k | Variable Parameter 3 (Function depends on Geometric Figure) |  
+  
+Geometric Figure List  
+| No | Figure | Used Parameter | Link |
+|:---:|:---|:---|:---|
+| 1 | Pixel | x,y | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawpixel |
+| 2 | Line | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawline |
+| 3 | Frame | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawframe |
+| 4 | Box (Filled Frame) | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawbox |
+| 5 | Circle | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawcircle |
+| 6 | Disc (Filled Circle) | x,y,i | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawdisc |
+| 7 | Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawellipse |
+| 8 | Filled Ellipse | x,y,i,j | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawfilledellipse |
+| 9 | Rounded Frame | x,y,i,j,k | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrframe |
+| 10 | Rounded Box | x,y,i,j,k | https://github.com/olikraus/u8g2/wiki/u8g2reference#drawrbox |
+  
+**Pixel**  
+x,y = Position of the Dot  
+**Line**  
+x,y = x0,y0 = Line Startpoint, i,j = x1,y1 = Line Endpoint  
+**Frames and Boxs**  
+x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric Figure 9&10  
+**Circle and Disc**  
+x,y = Center of Circle/Disc, i = Radius  
+**Ellipses**  
+x,y = Center of Ellipse, i,j = Radius in x,y direction  
   
 ...work in Progress  
