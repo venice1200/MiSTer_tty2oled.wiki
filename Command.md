@@ -8,7 +8,7 @@ The only Command which needs additional Data sent after the Command is the Comma
   
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
-It's assumed the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
+For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
   
 ### Command "CMDBYE"  
 Show Sorgelig's Cat Icon 😄  
