@@ -9,7 +9,8 @@ ESP32 TTGO-T8 v1.7.1 **(board functionality confirmed)**
 ESP32 Wemos Lolin32 1.0.0/Lolin32 PCB with solder bridges  
 Use the solder bridges on **TOP** for **Wemos** Lolin32 v1.0.0 **(untested)**  
 Use the solder bridges on **BOT** for Lolin32 **(board functionality confirmed)**  
-![ESP32 Lolin32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/tty2oled_esp32-lolin32_board.png)
+![Lolin32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/tty2oled_esp32-lolin32_board.png)
+![Lolin32_Bot_Solder](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Lolin_PCB_BOT_small.jpg)
   
   
 ESP8266 (NodeMCU) **(board functionality confirmed)**  
