@@ -1,6 +1,6 @@
 ## New Command Mode  
 If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
-To send "other Data" to the Display we added the "Command Mode".  
+To be able to send "other Data" to the Display we added the "Command Mode".  
 The "Command Mode" Command's can be used outside the tty2oled script as well (ssh,cli).  
   
 The new Command Mode **don't need an leading "att"** to be sent. Every needed Parameter is included with the command.  
