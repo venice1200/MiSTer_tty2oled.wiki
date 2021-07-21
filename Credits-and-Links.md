@@ -10,7 +10,7 @@ https://github.com/lbernstone/eyes
 
 **Contributors**  
 ojaksch, Jukk@M, jawler, gojira54, stefer09, d.ti  
-and all those I have forgotten, Sorry.  
+and all those I have forgotten.  
   
 **Links**  
 MiSTer on Github: https://github.com/MiSTer-devel  
