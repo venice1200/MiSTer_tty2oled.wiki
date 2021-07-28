@@ -41,6 +41,15 @@ Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino P
 Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
   
+### Command "CMDFOD"  
+Set Font Direction  
+Command: echo "CMDFOD,[Parameter]  
+Parameter-Format: "d"  
+Example: echo "CMDOFF,1"  
+| Parameter | Function |  
+|:---:|:---|  
+| d | Font Direction: 0=Left to Right (0°), 1=Top to Down (90°), 2=Right to Left (180°), 3=Down to Top (270°) |  
+  
 ### Command "CMDGEO"  
 Send Data to show Geometric Figures on Display  
 Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
