@@ -48,7 +48,7 @@ Parameter-Format: "d"
 Example: echo "CMDOFF,1"  
 | Parameter | Function |  
 |:---:|:---|  
-| d | Font Direction: 0=Left to Right (0°), 1=Top to Down (90°), 2=Right to Left (180°), 3=Down to Top (270°) |  
+| d | Font Direction: 0=Left to Right (0°, default), 1=Top to Down (90°), 2=Right to Left (180°), 3=Down to Top (270°) |  
   
 ### Command "CMDGEO"  
 Send Data to show Geometric Figures on Display  
