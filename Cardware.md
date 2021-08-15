@@ -1,6 +1,6 @@
 If you enjoy the project and if you like to donate to me send me a Postcard  
 with an nice picture of your City/Area/Location/Country/Continent/Planet.  
-Drop me an PM from the MiSTer-FPGA Forum with the Subject "Cardware" and I will answer.  
+Drop me an PM from the MiSTer-FPGA or Circuit-Board Forum with the Subject "Cardware" and I will answer.  
   
 📯 Card's arrived  
 * 2021-07-01 from Bremen/DE 🇩🇪  
