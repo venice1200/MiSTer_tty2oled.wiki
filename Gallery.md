@@ -2,8 +2,19 @@ You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887
   
 d.ti created an absolute fantastic ESP32 based PCB and a matching Case for an 3.12" OLED.  
 Some Infos: ESP32 Wroom 32D MCU, USB Socket at back side, SPI and I2C Sockets for your own Projects.  
-More will follow.  
 ![d.ti](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_small_tty2oled_wroom_32d.jpg)  
+Here are the Links:  
+Kicad
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-KiCAD_project.zip
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-BOM.zip
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1_Schematics.pdf
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Assembly_Instructions.pdf
+
+Gerbers
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/Gerbers/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-Gerber_files.zip
+
+Case:
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/Cases/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-Case.zip
   
 jawler's build. Little Bigger than mine 😃.  
 ![jawler](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/jawler_small.jpg)  
