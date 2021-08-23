@@ -1,7 +1,7 @@
 You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
-d.ti created an absolute fantastic PCB and a matching Case for an 3.12" OLED.  
-More infos later.  
+d.ti created an absolute fantastic ESP32 based PCB and a matching Case for an 3.12" OLED.  
+More will follow.  
 ![d.ti](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_small_tty2oled_wroom_32d.jpg)  
   
 jawler's build. Little Bigger than mine 😃.  
