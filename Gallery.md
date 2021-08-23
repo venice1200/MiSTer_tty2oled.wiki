@@ -5,10 +5,10 @@ Some Infos: ESP32 Wroom 32D MCU, USB Socket at back side, SPI and I2C Sockets fo
 ![d.ti](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_small_tty2oled_wroom_32d.jpg)  
 Here are the Links:  
 Kicad
-https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-KiCAD_project.zip
-https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-BOM.zip
-https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1_Schematics.pdf
-https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Assembly_Instructions.pdf
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-KiCAD_project.zip  
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-BOM.zip  
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1_Schematics.pdf  
+https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Assembly_Instructions.pdf  
 
 Gerbers
 https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/Gerbers/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-Gerber_files.zip
