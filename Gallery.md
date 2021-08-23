@@ -1,6 +1,6 @@
 You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
-d.ti created an **absolute fantastic** ESP32 based PCB and Case for an 3.12" OLED.  
+d.ti created an **absolute fantastic** ESP32 based PCB and a matching Case for an 3.12" OLED.  
 Some Infos: ESP32 Wroom 32D MCU, USB Socket at back side, additional SPI and I2C Sockets for your own Projects.  
 Here are the Links to the **free** Project files: 
 [KiCad Project](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-KiCAD_project.zip) /
