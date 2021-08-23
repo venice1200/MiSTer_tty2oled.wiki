@@ -1,7 +1,11 @@
 You will find more Pictures here https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
+d.ti build an absolute fantastic PCB and a matching Case for an 3.12" OLED.  
+More infos later.  
+![d.ti](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_small_tty2oled_wroom_32d.jpg)  
+  
 jawler's build. Little Bigger than mine 😃.  
-![d.ti](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/jawler_small.jpg)  
+![jawler](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/jawler_small.jpg)  
 
 d.ti uses his own [Case](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Cases/d.ti_2.8) and PCB ([KiCad](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/KiCAD/d.ti_ttgo-t8) & [Gerber](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Gerbers/d.ti_ttgo-t8)) for an 2.8" Display  
 He sent me an printed Case and an PCB which I use with my test system. Many Thx 😃!  
