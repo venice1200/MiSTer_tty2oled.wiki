@@ -11,7 +11,7 @@
 |Pictures||Just Pictures :smiley:|
 |Pictures/BMP||Template-Pictures|
 |Pictures/XBM|/media/fat/tty2oled|XBM Logos/Pictures (Foldername changed from XBM_SD)|  
-|Pictures/XBM_Menu|/media/fat/tty2oled/pri|Private Picture Folder|  
+|Pictures/XBM_Menu|/media/fat/tty2oled/pri|Private XBM Picture Folder|  
 |Pictures/XBM_Text|/media/fat/tty2oled|XBM Logos/Pictures Text-Based|  
 |Pictures/XBM_US|/media/fat/tty2oled|XBM Logos/Pictures US-Versions|  
 |Pictures/XBM_ZIPs||XBM Logos/Pictures Alternative Versions/Special Editions|  
