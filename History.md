@@ -9,10 +9,14 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
 ▶️ If you use the new Installer/Updater for the USB-Version just Re-Run it 😃  
   
 ***
-
 ### Updates  
+**2021-07-14**  
+Update USB Version, Daemon and INI File  
+See: https://misterfpga.org/viewtopic.php?p=30011#p30011  
+  
 **2021-07-06**  
 Before I release of the **New Command Mode** I created an Repository Release just for Backup reasons.  
+See: https://github.com/venice1200/MiSTer_tty2oled/releases/tag/v0.1  
   
 **2021-06-16**  
 ▶️ USB-Version Update, adding independent Text-Output Function to the Arduino Program.  
