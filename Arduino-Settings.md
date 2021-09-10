@@ -1,4 +1,4 @@
-I am using actually (05/2021) the Arduino IDE v1.8.13/v1.8.15/v1.8.16 with the ESP32 Package v1.0.5/v1.0.6/v2.0.0.  
+I am using actually (09/2021) the Arduino v1.8.16 with the ESP32 Package v2.0.0.  
 See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE.  
 
 ### U8g2 Display Library  
