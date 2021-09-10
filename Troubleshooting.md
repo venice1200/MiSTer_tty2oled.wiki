@@ -35,5 +35,5 @@ See [[Electrical-4SPI|Electrical#4spi]].
 ### Installer Problems  
 If you run into Problems try to re-install from scratch.  
 Use the command  
-`rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini;`  
+`rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini; rm -R /media/fat/tty2oled/;`  
 to remove any tty2oled related files and folders.  
