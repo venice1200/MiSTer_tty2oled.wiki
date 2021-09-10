@@ -11,7 +11,7 @@
 2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
   or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
-3. After the content was downloaded set your INI Options (see below) in `/media/fat/Scripts/tty2oled.ini`  
+3. After the content was downloaded, set your INI Options (see below) in `/media/fat/tty2oled/tty2oled.ini`  
   and run the installer again if you like to downloaded the Pictures.  
   
 4. All needed Files and Pictures are downloaded to the right places and the correct permissions are set.  
@@ -24,7 +24,7 @@
   
  
 ## INI File
-The new Version (2021-04-15) of the Installer/Updater Scripts using an INI File `/media/fat/Scripts/tty2oled.ini`.  
+The new Version (2021-04-15) of the Installer/Updater Scripts using an INI File `/media/fat/tty2oled/tty2oled.ini`.  
 The INI File is downloaded from the new Main Installer Script automatically if you start it for the first time.  
 ℹ️ You will be asked what to do if an INI File update is available.  
 Update your Installer by **re-downloading** the Main updater (see Installation).  
@@ -36,8 +36,8 @@ INI File User Options:
   Set to `no` for all other Versions (SD/Standard, Pictures have to be organized by yourself)  
   
 * Option `OVERWRITE_PICTURE` (renamed from "OVERWRITE")  
-  Set to `yes` and old pictures will be overwritten with new ones  
-  Set to `no` and old pictures will not be overwritten **<= default**  
+  Set to `yes` and old pictures will be overwritten with new ones **<= default**  
+  Set to `no` and old pictures will not be overwritten  
   
 * Option `USE_TEXT_PICTURE` (INI v1.1)  
   Set to `yes` for downloading Text-Based Pictures  
@@ -55,8 +55,8 @@ INI File User Options:
   Set to `no` for no Rotation **<= default**  
   
 * Option `SCRIPT_UPDATE` (INI v1.4)  
-  Set to `yes` if you want to enable updates of the tty2oled scripts done by the **"Updater"**  
-  Set to `no` for no script updates **<= default**  
+  Set to `yes` if you want to enable updates of the tty2oled scripts done by the **"Updater"** **<= default**  
+  Set to `no` for no script updates  
   This option let's you stay at your actual script version.  
   An script update may need your ESP to be updated as well.  
   
