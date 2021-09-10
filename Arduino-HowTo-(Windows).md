@@ -18,16 +18,16 @@ All folder Names, except **"libraries"**, are just examples.
 And **"libraries"** must be a Subfolder of your **"Sketch"** folder.  
   
 Download the Arduino IDE from https://www.arduino.cc/en/software.  
-Actual is **v1.8.15** (05/2021). I use the ZIP Version.  
-Direct link: https://downloads.arduino.cc/arduino-1.8.15-windows.zip  
+Actual is **v1.8.16** (09/2021). I use the ZIP Version.  
+Direct link: https://downloads.arduino.cc/arduino-1.8.16-windows.zip  
   
-Unzip all including the **arduino-1.8.15** folder to the Project Base folder `C:\Users\testuser\Desktop\tty2oled`  
+Unzip all including the **arduino-1.8.16** folder to the Project Base folder `C:\Users\testuser\Desktop\tty2oled`  
   
 ![Project Folders](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/HowTo/tty2oled_arduino_01_folders.png)  
   
   
 ### Start Arduino  
-Start **"arduino.exe"** from `C:\Users\testuser\Desktop\tty2oled\arduino-1.8.15`  
+Start **"arduino.exe"** from `C:\Users\testuser\Desktop\tty2oled\arduino-1.8.16`  
   
 Acknowledge the Windows Firewall Request if it appears.  
   
