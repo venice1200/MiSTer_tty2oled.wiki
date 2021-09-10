@@ -26,3 +26,4 @@ After copying the two scripts to the MiSTer make them executable using **chmod +
 The ini file must be copied to `/media/fat/tty2oled/`.  
   
 Bute the very easiest way to do the tty2oled setup on the MiSTer is to use the **"Updater"**.  
+Go to [[MiSTer Installation & Update|Installation]].  
