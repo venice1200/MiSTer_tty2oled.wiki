@@ -1,6 +1,6 @@
 ### MiSTer
-When the MiSTer boots up the script `/etc/init.d/S60tty2oled` is called.  
-This script does nothing more than calling the script `tty2oled` in `/usr/bin/` and sent it to the background,  
+When the MiSTer boots up the script `S60tty2oled` is called from the MiSTer's Startup System.  
+This script does nothing more than calling the script `tty2oled.sh` in `/media/fat/tty2oled/` and sent it to the background,  
 but only if `tty2oled` is found and is executable.  
 The script `tty2oled` checks at first the system for the device `/dev/ttyUSB0`.  
 If the device is not found the scripts ends here.  
