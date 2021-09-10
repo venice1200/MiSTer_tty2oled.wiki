@@ -10,6 +10,10 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
   
 ***
 ### Updates  
+**2021-09-10**  
+MiSTer Re-Structure Update
+See: https://misterfpga.org/viewtopic.php?p=33193#p33193  
+  
 **2021-07-14**  
 Update USB Version, Daemon and INI File  
 See: https://misterfpga.org/viewtopic.php?p=30011#p30011  
