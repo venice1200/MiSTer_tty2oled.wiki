@@ -10,6 +10,14 @@ The only Command which needs additional Data sent after the Command is the Comma
   
 For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
   
+### Command "CMDAPD" **(testing)**  
+Command to announce Picture Data which will be send after this Command.    
+Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
+Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
+After this command was send from the tty2oled Daemon, Picture Data will be sent  
+using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.  
+❗ This command is similar to "CMDCOR" but the picture is not show, only transferred.  
+  
 ### Command "CMDBYE"  
 Show Sorgelig's Cat Icon 😄  
 Command: echo "CMDBYE" > /dev/ttyUSB[x]  
@@ -41,7 +49,7 @@ Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino P
 Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
   
-### Command "CMDFOD"  
+### Command "CMDFOD" **(testing)**  
 Set Font Direction  
 Command: echo "CMDFOD,[Parameter]  
 Parameter-Format: "d"  
@@ -114,10 +122,20 @@ Example: echo "CMDOFF,1"
 |:---:|:---|  
 | r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
   
+### Command "CMDSNAM" **(testing)**  
+Show actual loaded Corename on Display  
+Command: echo "CMDSORG" > /dev/ttyUSB[x]  
+Example: echo "CMDSORG" > /dev/ttyUSB0  
+
 ### Command "CMDSORG"  
 Show Startup Text on Display  
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
 Example: echo "CMDSORG" > /dev/ttyUSB0  
+
+### Command "CMDSPIC" **(testing)**  
+Show actual loaded Picture on Display  
+Command: echo "CMDSPIC" > /dev/ttyUSB[x]  
+Example: echo "CMDSPIC" > /dev/ttyUSB0  
 
 ### Command "CMDTEST"  
 Show a full screen test picture which is included in the Arduino Code  
