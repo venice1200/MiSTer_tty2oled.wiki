@@ -19,9 +19,9 @@ The Arduino Code can be easily adapted to other Displays, Display-Libraries or A
 
 ### MiSTer  
 On the MiSTer you need two scripts and the INI File `tty2oled.ini`.  
-The first script `/etc/init.d/S60tty2oled` is an starter script for the second script `tty2oled` (in /usr/bin)  
+The first script `S60tty2oled` (in /mediafat/tty2oled/) is an starter script for the Daemon script `tty2oled.sh` (in /mediafat/tty2oled/)  
 which handles the communication to the Arduino via the USB-Serial tty device.  
 After copying the two scripts to the MiSTer make them executable using **chmod +x [scriptname]**.  
-The ini file must be copied to `/media/fat/Scripts`.  
+The ini file must be copied to `/media/fat/tty2oled/`.  
   
-The very easiest way to do the MiSTer setup is to use the **"Updater"**.  
+Bute the very easiest way to do the tty2oled setup on the MiSTer is to use the **"Updater"**.  
