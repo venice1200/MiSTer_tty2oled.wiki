@@ -11,24 +11,24 @@ Normally you just need to replace one 0 Ohm resitor (see R5/R6 below) or open/cl
   
 ![Connection Scheme TTGO-SSD1322](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Connection_Scheme_TTGO-SSD1322.jpg?raw=true)
   
-| OLED SSD1322 | ESP32 TTGO-T8 | Function |
+| OLED SSD1322 | ESP32 TTGO-T8 | SPI Function |
 | :---: | :---: | :---: |
-| 1 | GND | GND/VSS|
-| 2 | 3.3V | Power/VDD|
-| 3 | | NC |
-| 4 | 18 | SPI SCLK |
-| 5 | 23 | SPI MOSI |
-| 6 | | NC |
-| 7 | | GND |
-| 8 | | GND |
-| 9 | | GND |
-| 10 | | GND |
-| 11 | | GND |
-| 12 | | GND |
-| 13 | | GND |
-| 14 | 25 | OLED DC |
-| 15 | 27 | OLED RST |
-| 16 | 26 | OLED CS |
+| 1 (VSS) | GND | GND/VSS|
+| 2 (VDD) | 3.3V | Power/VDD|
+| 3 (NC) | | NC |
+| 4 (DB0) | 18 | SPI SCLK |
+| 5 (DB1) | 23 | SPI MOSI |
+| 6 (DB2) | | NC |
+| 7 (DB3) | | GND |
+| 8 (DB4) | | GND |
+| 9 (DB5) | | GND |
+| 10 (DB6) | | GND |
+| 11 (DB7) | | GND |
+| 12 (/RD) | | GND |
+| 13 (/WR) | | GND |
+| 14 (DC) | 25 | OLED DC |
+| 15 (/RST) | 27 | OLED RST |
+| 16 (/CS) | 26 | OLED CS |
 
 See also https://forum.arduino.cc/index.php?topic=500292.msg3414630#msg3414630  
   
