@@ -14,9 +14,9 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 Command to announce Picture Data which will be send after this Command.    
 Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
-After this command was send from the tty2oled Daemon, Picture Data will be sent  
+After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.  
-❗ This command is similar to "CMDCOR" but the picture is not show, only transferred.  
+❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred.  
   
 ### Command "CMDBYE"  
 Show Sorgelig's Cat Icon 😄  
@@ -41,7 +41,7 @@ Example: echo "CMDCON,200" > /dev/ttyUSB0
 Command to announce Corechange. New Picture Data will be send after this Command.  
 Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMDCOR,llander" > /dev/ttyUSB0  
-After this command was send from the tty2oled Daemon, Picture Data will be sent  
+After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
   
 ### Command "CMDENOTA"  
