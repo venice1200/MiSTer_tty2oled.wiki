@@ -92,7 +92,7 @@ Geometric Figure List
 x,y = Position of the Dot  
 **Line**  
 x,y = x0,y0 = Line Startpoint, i,j = x1,y1 = Line Endpoint  
-**Frames and Boxs**  
+**Frames and Boxes**  
 x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric Figure 9&10  
 **Circle and Disc**  
 x,y = Center of Circle/Disc, i = Radius  
@@ -117,7 +117,7 @@ Example: echo "CMDRESET" > /dev/ttyUSB0
 Set Display Rotation  
 Command: echo "CMDROT,[Parameter]  
 Parameter-Format: "r"  
-Example: echo "CMDOFF,1"  
+Example: echo "CMDROT,1"  
 | Parameter | Function |  
 |:---:|:---|  
 | r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
