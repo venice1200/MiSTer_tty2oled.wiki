@@ -20,11 +20,12 @@ Start Gimp, load or insert the found picture and
 //  
 const unsigned char _bits[8192] PROGMEM = {**
   
-Done.
----
+Done.  
+***
 ![image2lcd settings](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/image2lcd.png?raw=true)  
+
 Download Link: https://www.buydisplay.com/image2lcd
----
+***
   
 ### GERMAN 
   
