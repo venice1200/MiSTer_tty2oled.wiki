@@ -69,7 +69,7 @@ Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0
   
 Geometric Figure List  
 | No | Figure | Used Parameter |
-|:---:|:---|:---|:---|
+|:---:|:---|:---|
 | 1 | Pixel | x,y |
 | 2 | Line | x,y,i,j |
 | 3 | Rectangle | x,y,i,j |
