@@ -1,4 +1,4 @@
-## New Command Mode  
+## New Command Mode  (U8G2 Library)
 If normally a value is sent from the MiSTer to the Display it's the **Corename**.  
 To be able to send "other Data" to the Display we added the "Command Mode".  
 The "Command Mode" Command's can be used outside the tty2oled script as well (ssh,cli).  
