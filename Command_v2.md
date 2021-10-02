@@ -138,7 +138,8 @@ Example: echo "CMDTEST" > /dev/ttyUSB0
 Send Text to be shown on Display  
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,x,y,[Text]  
-Example: echo "CMDTXT,1,15,50,30,Hello World" > /dev/ttyUSB0  
+Example (Write): echo "CMDTXT,1,15,50,30,Hello World" > /dev/ttyUSB0  
+Example (Clear): echo "CMDTXT,1,0,50,30,Hello World" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
 | f | Text-Output Font Type,  see Font list |
