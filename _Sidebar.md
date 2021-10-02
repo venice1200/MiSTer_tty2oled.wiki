@@ -9,6 +9,7 @@
 📡 [[OTA (Wireless) Arduino Update|OTA]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
 💬 [[Command Mode (U8G2 Lib)|Command]]  
+💬 [[Command Mode (Adafruit GFX Lib)|Command_v2]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
 📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]  
