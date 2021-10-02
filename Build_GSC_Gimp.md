@@ -1,5 +1,4 @@
------------------------- ENGLISH ------------------------  
-  
+### ENGLISH
 Have a look for a banner or logo of the desired picture which roughly could  
 be scaled down to 256\*64 pixels without losing too much details and contrast.  
 Start Gimp, load or insert the found picture and  
@@ -22,11 +21,12 @@ Start Gimp, load or insert the found picture and
 const unsigned char _bits[8192] PROGMEM = {**
   
 Done.
------------------------- ------ ------------------------  
+---
 ![image2lcd settings](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/image2lcd.png?raw=true)  
------------------------- ------ ------------------------  
+Download Link: https://www.buydisplay.com/image2lcd
+---
   
------------------------- GERMAN ------------------------  
+### GERMAN 
   
 Ein Banner o.ä. suchen, welches sich Pi\*Daumen auf ca. 256\*64 Pixel skalieren  
 lässt. Hatt man denn eines gefunden, ist die weitere Vorgehensweise wie folgt:  
