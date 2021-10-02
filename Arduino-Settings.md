@@ -1,7 +1,14 @@
 I am using actually (09/2021) the Arduino v1.8.16 with the ESP32 Package v2.0.0.  
 See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE.  
 
-### U8g2 Display Library  
+### New Greyscale Version (10/2021)  
+1) You need to add the [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) from Adafruit to your Arduino System.  
+Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **GFX**.  
+2) You need to add **manually** the low level Library for the SSD1322 Controller.  
+Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/archive/refs/heads/main.zip  
+Unpack the full ZIP to your Arduino Library folder.
+  
+### Old Monochrome Version  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for U8g2.  
 ~~**Important:** As we use an Display with a Pixel width of 256 we need to uncomment `// Enable U8G2_16BIT` in `u8g2.h`.  
