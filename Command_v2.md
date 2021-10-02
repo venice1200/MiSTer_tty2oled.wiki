@@ -10,3 +10,150 @@ The only Command which needs additional Data sent after the Command is the Comma
   
 For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
   
+### Command "CMDAPD" **  
+Command to announce Picture Data which will be send after this Command.    
+Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
+Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
+After this command was send from the tty2oled Daemon, Picture Data must be sent  
+using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.  
+❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred.  
+  
+### Command "CMDBYE"  
+Show Sorgelig's Cat Icon 😄  
+Command: echo "CMDBYE" > /dev/ttyUSB[x]  
+Example: echo "CMDBYE" > /dev/ttyUSB0  
+  
+### Command "CMDCLS"  
+Clear the Display  
+Command: echo "CMDCLS" > /dev/ttyUSB[x]  
+Example: echo "CMDCLS" > /dev/ttyUSB0  
+  
+### Command "CMDCON"  
+Set Display Contrast  
+Command: echo "CMDCON,[Parameter]" > /dev/ttyUSB[x]  
+Parameter-Format: "c"  
+Example: echo "CMDCON,200" > /dev/ttyUSB0  
+| Parameter | Function |  
+|:---:|:---|  
+| c | Contrast Value 0..255 |  
+  
+### Command "CMDCOR"  
+Command to announce Corechange. New Picture Data will be send after this Command.  
+Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
+Example: echo "CMDCOR,llander" > /dev/ttyUSB0  
+After this command was send from the tty2oled Daemon, Picture Data must be sent  
+using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
+  
+### Command "CMDENOTA"  
+Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino Program via Wireless Network.  
+Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
+Example: echo "CMDENOTA" > /dev/ttyUSB0  
+  
+
+### Command "CMDGEO"  
+Send Data to show Geometric Figures on Display  
+Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
+Parameter Format = "g,c,x,y,i,j,k,l"  
+Example (Draw):  echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0  
+Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
+| Parameter | Function |  
+|:---:|:---|  
+| g | Geometric Figure 1..10, see Geometric Figure List |  
+| c | Grayscale Draw Color 0=Black ...15=White |
+| x | X-Position 0..255 |  
+| y | Y-Position 0..63 |  
+| i | Variable Parameter 1 (Function depends on Geometric Figure) |  
+| j | Variable Parameter 2 (Function depends on Geometric Figure) |  
+| k | Variable Parameter 3 (Function depends on Geometric Figure) |  
+| l | Variable Parameter 3 (Function depends on Geometric Figure) |  
+  
+Geometric Figure List  
+| No | Figure | Used Parameter |
+|:---:|:---|:---|:---|
+| 1 | Pixel | x,y |
+| 2 | Line | x,y,i,j |
+| 3 | Rectangle | x,y,i,j |
+| 4 | Filled Rectangle | x,y,i,j |
+| 5 | Circle | x,y,i |
+| 6 | Filled Circle | x,y,i |
+| 7 | Rounded Rectangle | x,y,i,j,k |
+| 8 | Filled Rounded Rectangle | x,y,i,j,k |
+| 9 | Triangle | x,y,i,j,k,l |
+| 10 | Filled Triangle | x,y,i,j,k,l |
+  
+**Pixel**  
+x,y = Position of the Dot  
+**Line**  
+x,y = x0,y0 = Line Startpoint, i,j = x1,y1 = Line Endpoint  
+**Rectangles **  
+x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner Radius for Geometric Figure 9&10  
+**Circles**  
+x,y = Center of Circle/Disc, i = Radius  
+**Triangles**  
+x,y = Position Point 1, i,j = = Position Point 2, k,l = Position Point 3
+  
+### Command "CMDOFF"  
+Switch Display off  
+Command: echo "CMDOFF"
+
+### Command "CMDON"  
+Power Display on  
+Command: echo "CMDON"
+  
+### Command "CMDRESET"  
+Reboot/Reset ESP32  
+Command: echo "CMDRESET" > /dev/ttyUSB[x]  
+Example: echo "CMDRESET" > /dev/ttyUSB0  
+  
+### Command "CMDROT"  
+Set Display Rotation  
+Command: echo "CMDROT,[Parameter]  
+Parameter-Format: "r"  
+Example: echo "CMDROT,1"  
+| Parameter | Function |  
+|:---:|:---|  
+| r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
+  
+### Command "CMDSNAM"  
+Show actual loaded Corename on Display  
+Command: echo "CMDSORG" > /dev/ttyUSB[x]  
+Example: echo "CMDSORG" > /dev/ttyUSB0  
+
+### Command "CMDSORG"  
+Show Startup Text on Display  
+Command: echo "CMDSORG" > /dev/ttyUSB[x]  
+Example: echo "CMDSORG" > /dev/ttyUSB0  
+
+### Command "CMDSPIC" **(testing)**  
+Show actual loaded Picture on Display  
+Command: echo "CMDSPIC" > /dev/ttyUSB[x]  
+Example: echo "CMDSPIC" > /dev/ttyUSB0  
+
+### Command "CMDTEST"  
+Show a full screen test picture which is included in the Arduino Code  
+Command: echo "CMDTEST" > /dev/ttyUSB[x]  
+Example: echo "CMDTEST" > /dev/ttyUSB0  
+  
+### Command "CMDTXT"  
+Send Text to be shown on Display  
+Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
+Parameter-Format = "f,c,x,y,[Text]  
+Example: echo "CMDTXT,1,15,50,30,Hello World" > /dev/ttyUSB0  
+| Parameter | Function |  
+|:---:|:---|  
+| f | Text-Output Font Type,  see Font list |
+| c | Grayscale Draw Color 0=Black ...15=White |  
+| x | Text-Output X-Position 0..255 (SSD1322 Display) |  
+| y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
+| [Text] | Text to write on tty2oled |  
+  
+❗ The text starts at the bottom left of the pixel grid coordinates.  
+  
+**Font list**  
+| Font Type No | Font Type | Font Size Width x Height, Size for Character A |
+|:---:|:---|:---|  
+| 0 | Picopixel | Transparent Font 5pt |
+| 1 | FreeSans9pt7b | Transparent Font 9pt |
+| 2 | FreeSans12pt7b | Transparent Font 12pt |
+| 3 | FreeSans18pt7b | Transparent Font 18pt |
+| 4 | FreeSans24pt7b | Transparent Font 24pt |
