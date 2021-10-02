@@ -8,6 +8,7 @@
 ✏️ [[Arduino HowTo for Windows|Arduino HowTo (Windows)]]  
 📡 [[OTA (Wireless) Arduino Update|OTA]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
+🖼️ [[Build Greyscale Pictures (GSC)|Build_GSC_Gimp]]
 💬 [[Command Mode (U8G2 Lib)|Command]]  
 💬 [[Command Mode (Adafruit GFX Lib)|Command_v2]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
