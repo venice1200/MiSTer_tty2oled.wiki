@@ -8,7 +8,7 @@
 ✏️ [[Arduino HowTo for Windows|Arduino HowTo (Windows)]]  
 📡 [[OTA (Wireless) Arduino Update|OTA]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
-💬 [[Command Mode|Command]]  
+💬 [[Command Mode (U8G2 Lib)|Command]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
 📂 [[Files and Folders in this Repository|Files-and-Folders-in-this-Repository]]  
