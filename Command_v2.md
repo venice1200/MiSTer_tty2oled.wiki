@@ -138,17 +138,24 @@ Example: echo "CMDTEST" > /dev/ttyUSB0
 Send Text to be shown on Display  
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,x,y,[Text]  
-Example (Write): echo "CMDTXT,1,15,50,30,Hello World" > /dev/ttyUSB0  
-Example (Clear): echo "CMDTXT,1,0,50,30,Hello World" > /dev/ttyUSB0  
+Example (Write with White): echo "CMDTXT,1,15,50,30,Hello World" > /dev/ttyUSB0  
+Example (Clear, write with Black): echo "CMDTXT,1,0,50,30,Hello World" > /dev/ttyUSB0  
+Example (Clear, overwrite Text-Area): echo "CMDTXT,101,0,50,30,Hello World" > /dev/ttyUSB0  
+  
 | Parameter | Function |  
 |:---:|:---|  
-| f | Text-Output Font Type,  see Font list |
+| f | Text-Output Font Type,  see Font list [*]|
 | c | Grayscale Draw Color 0=Black ...15=White |  
 | x | Text-Output X-Position 0..255 (SSD1322 Display) |  
 | y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
 | [Text] | Text to write on tty2oled |  
   
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
+  
+[*] If you add 100 to the font the given Text Area will be overwritten by an filled Rectangle with the given Color.  
+As this function writes only into the Display Buffer you don't see the change immediatly.  
+You will see the result after the next Text or Geo Output.  
+Useful for Clocks or Text which needs to be overwritten.  
   
 **Font list**  
 | Font Type No | Font Type | Font Size Width x Height, Size for Character A |
