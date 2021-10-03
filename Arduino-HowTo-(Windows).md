@@ -65,7 +65,7 @@ Wait until the board installation is finished and **"Close"** the Window.
 The **"Board-Package"** is installed into `C:\Users\testuser\AppData\Local\Arduino15`.  
 ❗ If the Board is not listed check the **"Arduino Preferences"**.  
   
-### Library for the OLD Monochrome Version
+### Display Library for the OLD Monochrome Program Version
 Adding the **U8g2** Library to Arduino (tty2oled Monochrome Version)  
 Open Arduino-IDE Menu **"Sketch -> Include Library -> Manage Libraries..."**.  
   
@@ -80,7 +80,7 @@ Choose latest Version (Version 2.28.10 in 05/2021) and click **"Install"**.
 Wait until the library installation is finished and **"Close"** the Window.  
 The Library is installed into `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.  
   
-### Livraries for NEW the Greyscale Version
+### Display Libraries for the NEW Greyscale Program Version
 The U8G2 Library is only needed if you want to run the **Old** Monochrome Program.  
 If you like to use the **New** Greyscale Version you need to add two additional Libraries.  
 1) You need to add the [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) from Adafruit to your Arduino System.  
