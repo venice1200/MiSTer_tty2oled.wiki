@@ -5,8 +5,8 @@ See here [Installation instructions using Arduino IDE Boards Manager](https://gi
 1) You need to add the [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) from Adafruit to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **GFX**.  
 2) You need to add **manually** the low level Library for the SSD1322 Controller.  
-Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/archive/refs/heads/main.zip  
-Unpack the full ZIP to your Arduino Library folder.
+Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/releases and Download the latest "Release".    
+Unpack the ZIP content to your Arduino Library folder.
   
 ### Old Monochrome Version  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
