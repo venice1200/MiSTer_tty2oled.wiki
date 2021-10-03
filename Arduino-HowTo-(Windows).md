@@ -80,9 +80,10 @@ Choose latest Version (Version 2.28.10 in 05/2021) and click **"Install"**.
 Wait until the library installation is finished and **"Close"** the Window.  
 The Library is installed into `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.  
   
-### Display Libraries for the NEW Greyscale Program Version
-The U8G2 Library is only needed if you want to run the **Old** Monochrome Program.  
-If you like to use the **New** Greyscale Version you need to add two additional Libraries.  
+### Display Libraries for the NEW Greyscale Program Version  
+  
+The U8G2 Library is only needed if you want to run the **Old Monochrome Version**.  
+If you like to use the **New Greyscale Version** you need to add two additional Libraries.  
 1) You need to add the [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) from Adafruit to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **GFX**.  
 2) You need to add **manually** the low level Library for the SSD1322 Controller.  
@@ -90,8 +91,8 @@ Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/releases and
 Unpack the ZIP content to your Arduino Library folder at `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.
   
 ### Download tty2oled Code
-Download the **tty2oled** content from Github here 😉  
-Direct Link: https://github.com/venice1200/MiSTer_tty2oled/archive/refs/heads/main.zip .  
+Download the **tty2oled** content from Github 😉  
+Use the direct Link: https://github.com/venice1200/MiSTer_tty2oled/archive/refs/heads/main.zip .  
 Open the ZIP and the Folder **"MiSTer_tty2oled-main"** within the ZIP.
 Extract your preferred Sketch folder to `C:\Users\testuser\Desktop\tty2oled\sketch`.  
   
