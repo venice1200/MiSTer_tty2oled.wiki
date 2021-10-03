@@ -50,7 +50,7 @@ Click **"OK"**.
   
 Just to be safe, Restart Arduino and check the settings again.  
   
-### Adding Board and Library  
+### Adding Board and Libraries  
 Adding the **ESP32** Board to Arduino  
 Open Arduino-IDE Menu **"Tools -> Board -> Boards Manager..."**.  
   
