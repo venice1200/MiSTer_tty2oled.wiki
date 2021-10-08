@@ -44,11 +44,14 @@ Example: echo "CMDCOR,llander" > /dev/ttyUSB0
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
   
+### Command "CMDDUPD"  
+Update Display Content (write Display Buffer to Display Screen)  
+Command: echo "CMDDUPD"
+  
 ### Command "CMDENOTA"  
 Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino Program via Wireless Network.  
 Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
-  
 
 ### Command "CMDGEO"  
 Send Data to show Geometric Figures on Display  
@@ -58,7 +61,7 @@ Example (Draw):  echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0
 Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
-| g | Geometric Figure 1..10, see Geometric Figure List |  
+| g | Geometric Figure 1..10, see Geometric Figure List [*]|  
 | c | Grayscale Draw Color 0=Black ...15=White |
 | x | X-Position 0..255 |  
 | y | Y-Position 0..63 |  
@@ -67,6 +70,11 @@ Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0
 | k | Variable Parameter 3 (Function depends on Geometric Figure) |  
 | l | Variable Parameter 3 (Function depends on Geometric Figure) |  
   
+[*] If you add 100 to the GEO Number, the Geometric Figure will be written into the Display Buffer only.  
+Means you don't see the change immediatly. You will see the result after the next Text or Geo Output.  
+You can also use the Command "CMDDUPD" to write the buffer to the Display to see the result.  
+Useful for Text which needs to be overwritten.  
+
 Geometric Figure List  
 | No | Figure | Used Parameter |
 |:---:|:---|:---|
@@ -137,7 +145,7 @@ Example: echo "CMDTEST" > /dev/ttyUSB0
 ### Command "CMDTXT"  
 Send Text to be shown on Display  
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
-Parameter-Format = "f,c,x,y,[Text]  
+Parameter-Format = "f,c,b,x,y,[Text]  
 Example (Write with White): echo "CMDTXT,1,15,50,30,Hello World" > /dev/ttyUSB0  
 Example (Clear, write with Black): echo "CMDTXT,1,0,50,30,Hello World" > /dev/ttyUSB0  
 Example (Clear, overwrite Text-Area): echo "CMDTXT,101,0,50,30,Hello World" > /dev/ttyUSB0  
@@ -145,16 +153,17 @@ Example (Clear, overwrite Text-Area): echo "CMDTXT,101,0,50,30,Hello World" > /d
 | Parameter | Function |  
 |:---:|:---|  
 | f | Text-Output Font Type,  see Font list [*]|
-| c | Grayscale Draw Color 0=Black ...15=White |  
+| c | Grayscale Font Draw Color 0=Black...15=White |  
+| b | Grayscale Font Background Color 0=Black...15=White |  
 | x | Text-Output X-Position 0..255 (SSD1322 Display) |  
 | y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
 | [Text] | Text to write on tty2oled |  
   
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
   
-[*] If you add 100 to the font the given Text Area will be overwritten by an filled Rectangle with the given Color.  
-As this function writes only into the Display Buffer you don't see the change immediatly.  
-You will see the result after the next Text or Geo Output.  
+[*] If you add 100 to the Font Number, the given Text will be written only into the Display Buffer.  
+Means you don't see the change immediatly. You will see the result after the next Text or Geo Output.  
+You can also use the Command "CMDDUPD" to write the buffer to the Display to see the result.  
 Useful for Clocks or Text which needs to be overwritten.  
   
 **Font list**  
@@ -164,4 +173,4 @@ Useful for Clocks or Text which needs to be overwritten.
 | 1 | FreeSans9pt7b | Transparent Font 9pt |
 | 2 | FreeSans12pt7b | Transparent Font 12pt |
 | 3 | FreeSans18pt7b | Transparent Font 18pt |
-| 4 | FreeSans24pt7b | Transparent Font 24pt |
+| 4 | FreeSans24pt7b | Transparent Font 24pt |  
