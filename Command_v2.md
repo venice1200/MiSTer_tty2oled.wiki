@@ -132,7 +132,7 @@ Show Startup Text on Display
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
 Example: echo "CMDSORG" > /dev/ttyUSB0  
 
-### Command "CMDSPIC" **(testing)**  
+### Command "CMDSPIC"  
 Show actual loaded Picture on Display  
 Command: echo "CMDSPIC" > /dev/ttyUSB[x]  
 Example: echo "CMDSPIC" > /dev/ttyUSB0  
