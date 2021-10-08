@@ -46,18 +46,18 @@ using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p
   
 ### Command "CMDDOFF"  
 Switch Display off  
-Command: echo "CMDDOFF" > /dev/ttyUSB[x]
-Example: echo "CMDDOFF" > /dev/ttyUSB0
-
+Command: echo "CMDDOFF" > /dev/ttyUSB[x]  
+Example: echo "CMDDOFF" > /dev/ttyUSB0  
+  
 ### Command "CMDDON"  
 Power Display on  
-Command: echo "CMDDON" > /dev/ttyUSB[x]
-Example: echo "CMDDON" > /dev/ttyUSB0
+Command: echo "CMDDON" > /dev/ttyUSB[x]  
+Example: echo "CMDDON" > /dev/ttyUSB0  
   
 ### Command "CMDDUPD"  
 Update Display Content (write Display Buffer to Display Screen)  
-Command: echo "CMDDUPD" > /dev/ttyUSB[x]
-Example: echo "CMDDUPD" > /dev/ttyUSB0
+Command: echo "CMDDUPD" > /dev/ttyUSB[x]  
+Example: echo "CMDDUPD" > /dev/ttyUSB0  
   
 ### Command "CMDENOTA"  
 Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino Program via Wireless Network.  
