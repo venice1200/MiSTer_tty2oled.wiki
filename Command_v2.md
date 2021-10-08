@@ -44,6 +44,14 @@ Example: echo "CMDCOR,llander" > /dev/ttyUSB0
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
   
+### Command "CMDDOFF"  
+Switch Display off  
+Command: echo "CMDOFF"
+
+### Command "CMDDON"  
+Power Display on  
+Command: echo "CMDON"
+  
 ### Command "CMDDUPD"  
 Update Display Content (write Display Buffer to Display Screen)  
 Command: echo "CMDDUPD"
@@ -99,14 +107,6 @@ x,y = Left-Upper-Corner of Frame/Box, i,j = Frame/Box width & height, k = Corner
 x,y = Center of Circle/Disc, i = Radius  
 **Triangles**  
 x,y = Position Point 1, i,j = = Position Point 2, k,l = Position Point 3
-  
-### Command "CMDOFF"  
-Switch Display off  
-Command: echo "CMDOFF"
-
-### Command "CMDON"  
-Power Display on  
-Command: echo "CMDON"
   
 ### Command "CMDRESET"  
 Reboot/Reset ESP32  
