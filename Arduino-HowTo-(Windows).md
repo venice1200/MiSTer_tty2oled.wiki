@@ -83,10 +83,12 @@ The Library is installed into `C:\Users\testuser\Desktop\tty2oled\sketch\librari
 ### Display Libraries for the NEW Greyscale Program Version  
   
 The U8G2 Library is only needed if you want to run the **Old Monochrome Version**.  
-If you like to use the **New Greyscale Version** you need to add two additional Libraries.  
+If you like to use the **New Greyscale Version** you need to add a few additional Libraries.  
 1) You need to add the [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) from Adafruit to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **GFX**.  
-2) You need to add **manually** the low level Library for the SSD1322 Controller.  
+2) You need to add the [U8G2 for Adafruit GFX Library](https://github.com/olikraus/U8g2_for_Adafruit_GFX) to your Arduino System.  
+Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **U8G2 for Adafruit GFX**.  
+3) You need to add **manually** the low level Library for the SSD1322 Controller.  
 Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/releases and Download the latest "Release".    
 Unpack the ZIP content to your Arduino Library folder at `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.
   
