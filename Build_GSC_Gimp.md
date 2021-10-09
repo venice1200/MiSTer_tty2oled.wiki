@@ -19,7 +19,7 @@ Start Gimp, load or insert the found picture and
 **//  
 //  
 const unsigned char _bits[8192] PROGMEM = {**
- * Rename the file to [filename].gsc  
+ * Rename the file to [corename].gsc  
    
 Done.  
 ***
@@ -50,6 +50,6 @@ lässt. Hatt man denn eines gefunden, ist die weitere Vorgehensweise wie folgt:
 **//  
 //  
 const unsigned char _bits[8192] PROGMEM = {**
- * Benenne die Datei in [dateiname].gsc um  
+ * Benenne die Datei in [corename].gsc um  
   
 Fertig.  
