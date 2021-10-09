@@ -10,7 +10,7 @@ The only Command which needs additional Data sent after the Command is the Comma
   
 For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
   
-### Command "CMDAPD" **  
+### Command "CMDAPD"  
 Command to announce Picture Data which will be send after this Command.    
 Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
@@ -81,8 +81,8 @@ Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0
 | k | Variable Parameter 3 (Function depends on Geometric Figure) |  
 | l | Variable Parameter 3 (Function depends on Geometric Figure) |  
   
-[*] If you add 100 to the GEO Number, the Geometric Figure will be written into the Display Buffer only.  
-Means you don't see the change immediatly. You will see the result after the next Text or Geo Output.  
+[*] If you add 100 to the Geometric Figure Number, the Geometric Figure will be written into the Display Buffer only.  
+Means you don't see the change immediately. You will see the result after the next Text or Geo Output.  
 You can also use the Command "CMDDUPD" to write the buffer to the Display to see the result.  
 Useful for Text which needs to be overwritten.  
 
@@ -165,7 +165,7 @@ Example (Clear, overwrite Text-Area): echo "CMDTXT,101,0,50,30,Hello World" > /d
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
   
 [*] If you add 100 to the Font Number, the given Text will be written only into the Display Buffer.  
-Means you don't see the change immediatly. You will see the result after the next Text or Geo Output.  
+Means you don't see the change immediately. You will see the result after the next Text or Geo Output.  
 You can also use the Command "CMDDUPD" to write the buffer to the Display to see the result.  
 Useful for Clocks or Text which needs to be overwritten.  
   
@@ -177,3 +177,4 @@ Useful for Clocks or Text which needs to be overwritten.
 | 2 | FreeSans12pt7b | Transparent Font 12pt |
 | 3 | FreeSans18pt7b | Transparent Font 18pt |
 | 4 | FreeSans24pt7b | Transparent Font 24pt |  
+  
