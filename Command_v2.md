@@ -179,6 +179,6 @@ Useful for Clocks or Text which needs to be overwritten.
 | 4 | u8g2_font_luBS18_tf | 44x28, 18 Pixel A, Transparent |
 | 5 | u8g2_font_luBS24_tf | 61x40, 24 Pixel A, Transparent |
 | 6 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Font, Transparent |  
-| def. | u8g2_font_tenfatguys_tr | 10 Pixel Font used if Corename is shown as Text|
+| 7/default | u8g2_font_tenfatguys_tr | 10 Pixel Font used if Corename is shown as Text|
 
   
