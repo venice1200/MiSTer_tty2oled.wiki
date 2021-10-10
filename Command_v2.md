@@ -172,9 +172,13 @@ Useful for Clocks or Text which needs to be overwritten.
 **Font list**  
 | Font Type No | Font Type | Font Size Width x Height, Size for Character A |
 |:---:|:---|:---|  
-| 0 | Picopixel | Transparent Font 5pt |
-| 1 | FreeSans9pt7b | Transparent Font 9pt |
-| 2 | FreeSans12pt7b | Transparent Font 12pt |
-| 3 | FreeSans18pt7b | Transparent Font 18pt |
-| 4 | FreeSans24pt7b | Transparent Font 24pt |  
+| 0 | u8g2_font_5x7_mf | Transparent Font 6pt |
+| 1 | u8g2_font_luBS08_tf | 20x12, 8 Pixel A, Transparent |
+| 2 | u8g2_font_luBS10_tf | 26x15, 10 Pixel A, Transparent |
+| 3 | u8g2_font_luBS14_tf | 35x22, 14 Pixel A, Transparent |
+| 4 | u8g2_font_luBS18_tf | 44x28, 18 Pixel A, Transparent |
+| 5 | u8g2_font_luBS24_tf | 61x40, 24 Pixel A, Transparent |
+| 6 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Font, Transparent |  
+| def. | u8g2_font_tenfatguys_tr | 10 Pixel Font used if Corename is shown as Text|
+
   
