@@ -31,7 +31,7 @@ Example: echo "CMDCLS" > /dev/ttyUSB0
 ### Command "CMDCON"  
 Set Display Contrast  
 Command: echo "CMDCON,[Parameter]" > /dev/ttyUSB[x]  
-Parameter-Format: "c"  
+Parameter: "c"  
 Example: echo "CMDCON,200" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
@@ -119,7 +119,7 @@ Example: echo "CMDRESET" > /dev/ttyUSB0
 ### Command "CMDROT"  
 Set Display Rotation  
 Command: echo "CMDROT,[Parameter]  
-Parameter-Format: "r"  
+Parameter: "r"  
 Example: echo "CMDROT,1"  
 | Parameter | Function |  
 |:---:|:---|  
@@ -139,7 +139,13 @@ Example: echo "CMDSORG" > /dev/ttyUSB0
 Show actual loaded Picture on Display  
 Command: echo "CMDSPIC" > /dev/ttyUSB[x]  
 Example: echo "CMDSPIC" > /dev/ttyUSB0  
-
+  
+### Command "CMDSTEMP"  
+Need **enabled XDTI** Option  
+Shows and refresh the actual MIC145 Sensor Temperature  
+Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
+Example: echo "CMDSTEMP" > /dev/ttyUSB0  
+  
 ### Command "CMDTEST"  
 Show a full screen test picture which is included in the Arduino Code  
 Command: echo "CMDTEST" > /dev/ttyUSB[x]  
@@ -181,4 +187,13 @@ Useful for Clocks or Text which needs to be overwritten.
 | 6 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Font, Transparent |  
 | 7/default | u8g2_font_tenfatguys_tr | 10 Pixel Font used if Corename is shown as Text|
 
-  
+### Command "CMDULED"  
+Need **enabled XDTI** Option  
+Switch User LED on d.ti Board on/off  
+Command: echo "CMDULED,[Parameter]" > /dev/ttyUSB[x]  
+Parameter: "x"  
+Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
+Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0  
+| Parameter | Function |  
+|:---:|:---|  
+| x | 0=off, 1=on |  
