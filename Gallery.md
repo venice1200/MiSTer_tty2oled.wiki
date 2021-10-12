@@ -35,6 +35,9 @@ WiteWulf got it soldered and working in less than an hour
   
 RealLarry's external Set-Top Case for an 3.12" OLED, see [Cases](https://github.com/venice1200/MiSTer_tty2oled/tree/main/PCBs_and_Cases/Cases/ssd1322-high-version)  
 ![SetTop](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/ExtCase312_small.jpg)  
+
+RealLarry's testing of a 5.5" OLED with GreyScale picture  
+![RealLarry](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/altbeast55.jpg)  
   
 gojira54 uses the TTGO-T8 [[PCB|PCB's]]  
 ![gojira54](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/gojira54_small.jpg)  
