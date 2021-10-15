@@ -9,7 +9,7 @@
 📡 [[OTA (Wireless) Arduino Update|OTA]]  
 📝 [[Arduino IDE Settings|Arduino-Settings]]  
 🖼️ [[Build Greyscale Pictures (GSC)|Build_GSC_Gimp]]  
-💬 [[CMD Mode (Monocrome/U8G2)|Command]]  
+💬 [[CMD Mode (Monochrome/U8G2)|Command]]  
 💬 [[CMD Mode (Greyscale/Adafruit GFX)|Command_v2]]  
 🔨 [[Testing|Testing]] / [[Troubleshooting|Troubleshooting]]   
 🖼️ [[Gallery|Gallery]]  
