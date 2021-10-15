@@ -61,6 +61,14 @@ INI File User Options:
   This option let's you stay at your actual script version.  
   An script update may need your ESP to be updated as well.  
   
+* Option `USE_GSC_PICTURE` (INI v1.8)  
+  Set to `yes` if you want to use the Grayscale Version of the Pictures  
+  Set to `no` for no Greyscale Pictures usage **<= default**  
+  
+* Option `USE_RANDOM_ALT` (INI v1.8)  
+  Set to `yes` and there're xxx_alt* pictures, they'll be diced **<= default**  
+  Set to `no` for no xxx_alt* Picture Support  
+  
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
   
