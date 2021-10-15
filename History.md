@@ -7,11 +7,12 @@ The Standard Version will no longer get updates.
 2021-03-19  
 ~It's likely you need to **copy** the two needed MiSTer Script's **again** to the MiSTer-System **after an MiSTer's OS Update**.~  
 ▶️ ~If you use the new Installer/Updater for the USB-Version just Re-Run it 😃~  
+We move the files to another location which fixes the issue.  
   
 ***
 ### Updates  
 **2021-10-15**  
-tty2oled "Greyscale-Update"  
+tty2oled **"Greyscale-Update"**  
 See https://misterfpga.org/viewtopic.php?p=35565#p35565  
   
 **2021-09-10**  
