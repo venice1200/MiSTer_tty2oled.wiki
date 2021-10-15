@@ -10,6 +10,10 @@ It's likely you need to **copy** the two needed MiSTer Script's **again** to the
   
 ***
 ### Updates  
+**2021-10-15**  
+tty2oled "Greyscale-Update"  
+See https://misterfpga.org/viewtopic.php?p=35565#p35565  
+  
 **2021-09-10**  
 MiSTer Re-Structure Update
 See: https://misterfpga.org/viewtopic.php?p=33193#p33193  
