@@ -16,7 +16,7 @@ We move the files to another location which fixes the issue.
 See https://misterfpga.org/viewtopic.php?p=35565#p35565  
   
 **2021-09-10**  
-MiSTer Re-Structure Update
+MiSTer Re-Structure Update  
 See: https://misterfpga.org/viewtopic.php?p=33193#p33193  
   
 **2021-07-14**  
