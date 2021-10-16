@@ -12,7 +12,7 @@ We move the files to another location which fixes the issue.
 ***
 ### Updates  
 **2021-10-15**  
-tty2oled **"Greyscale-Update"**  
+💥 tty2oled **"Greyscale-Update"** 💥  
 See https://misterfpga.org/viewtopic.php?p=35565#p35565  
   
 **2021-09-10**  
