@@ -141,7 +141,7 @@ Command: echo "CMDSPIC" > /dev/ttyUSB[x]
 Example: echo "CMDSPIC" > /dev/ttyUSB0  
   
 ### Command "CMDSTEMP"  
-Need **enabled XDTI** Option  
+Need enabled **XDTI** Option/Board  
 Shows and refresh the actual MIC145 Sensor Temperature  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
