@@ -39,10 +39,12 @@ Example: echo "CMDCON,200" > /dev/ttyUSB0
   
 ### Command "CMDCOR"  
 Command to announce Corechange. New Picture Data will be send after this Command.  
+After the Data are sent, the Picture will be shown.
 Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMDCOR,llander" > /dev/ttyUSB0  
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
-using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.
+using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.  
+❗ This command is similar to "CMDAPD" but here the picture is shown. 
   
 ### Command "CMDDOFF"  
 Switch Display off  
