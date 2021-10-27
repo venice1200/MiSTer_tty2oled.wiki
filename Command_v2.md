@@ -15,7 +15,7 @@ Command to announce Picture Data which will be send after this Command.
 Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
-using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.  
+using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
 ❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred.  
   
 ### Command "CMDBYE"  
@@ -43,7 +43,7 @@ After the Data are sent, the Picture will be shown.
 Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMDCOR,llander" > /dev/ttyUSB0  
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
-using this **bash** command: `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}`.  
+using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
 ❗ This command is similar to "CMDAPD" but here the picture is shown. 
   
 ### Command "CMDDOFF"  
