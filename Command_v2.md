@@ -155,9 +155,9 @@ Example: echo "CMDTEST" > /dev/ttyUSB0
 Send Text to be shown on Display  
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,b,x,y,[Text]  
-Example (Write with White): echo "CMDTXT,1,15,50,30,Hello World" > /dev/ttyUSB0  
-Example (Clear, write with Black): echo "CMDTXT,1,0,50,30,Hello World" > /dev/ttyUSB0  
-Example (Clear, overwrite Text-Area): echo "CMDTXT,101,0,50,30,Hello World" > /dev/ttyUSB0  
+Example write with White: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
+Example write (overwrite) with Black: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
+Example write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
   
 | Parameter | Function |  
 |:---:|:---|  
@@ -189,7 +189,7 @@ Useful for Clocks or Text which needs to be overwritten.
 | 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font (Testing only) |
 
 ### Command "CMDULED"  
-Need **enabled XDTI** Option  
+Need enabled **XDTI** Option/Board  
 Switch User LED on d.ti Board on/off  
 Command: echo "CMDULED,[Parameter]" > /dev/ttyUSB[x]  
 Parameter: "x"  
