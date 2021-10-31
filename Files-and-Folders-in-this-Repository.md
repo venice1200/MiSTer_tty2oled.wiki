@@ -20,5 +20,7 @@
 |PCBs_and_Cases||KiCad & Gerber files for PCB's and STL/OpenSCAD files for Case(s)| 
 |translation_picture_core.md||**File deleted**, but content moved to the Wiki|
   
+Find the Pictures here: https://github.com/venice1200/MiSTer_tty2oled_Pictures  
+  
 **Notes:**  
 [1] Do not forget to make the two Scripts executable after copying them to the MiSTer. Use `chmod +x [scriptname]` for this.
