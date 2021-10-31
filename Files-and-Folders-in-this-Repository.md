@@ -10,10 +10,11 @@
 |MiSTer_SSD1322_USB||The Arduino Project "USB-Version"|
 |Pictures||Just Pictures :smiley:|
 |Pictures/BMP||Template-Pictures|
-|Pictures/XBM|/media/fat/tty2oled/pics/| Logos/Pictures (Foldername changed from XBM_SD)|  
-|Pictures/XBM_Text|/media/fat/tty2oled/pics/| Logos/Pictures Text-Based|  
-|Pictures/XBM_US|/media/fat/tty2oled/pics/| Logos/Pictures US-Versions|  
-|Pictures/XBM_Menu|/media/fat/tty2oled/pics_pri/|Priority XBM Picture Folder|  
+|Pictures/GSC|/media/fat/tty2oled/pics/GSC/|Greyscale Logos/Pictures|  
+|Pictures/XBM|/media/fat/tty2oled/pics/XBM/|Monochrome Logos/Pictures|  
+|Pictures/XBM_Text|/media/fat/tty2oled/pics/XBM_Text/|Text-Based Logos/Pictures|  
+|Pictures/XBM_US|/media/fat/tty2oled/pics/XBM_US/|Logos/Monochrome Pictures US-Versions|  
+|Pictures/XBM_Menu|/media/fat/tty2oled/pics_pri/|Priority XBM/GSC Picture Folder|  
 |Pictures/XBM_ZIPs||XBM Logos/Pictures Alternative Versions/Special Editions|  
 |PCBs_and_Cases||KiCad & Gerber files for PCB's and STL/OpenSCAD files for Case(s)| 
 |translation_picture_core.md||**File deleted**, but content moved to the Wiki|
