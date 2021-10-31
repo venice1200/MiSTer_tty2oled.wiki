@@ -6,7 +6,7 @@
 |S60tty2oled [1]|/media/fat/tty2oled/|Starter Script|
 |tty2oled.sh [1]|/media/fat/tty2oled/|Communication Script MiSTer => tty2oled ESP|
 |MiSTer_SSD1322||[**Deprecated**] The Standard Arduino Project|
-|MiSTer_SSD1322_SD||The Arduino Project "SD-Version"|
+|MiSTer_SSD1322_SD||The Arduino Project "SD-Version", for Monochrome Pictures (XBM) only!|
 |MiSTer_SSD1322_USB||The Arduino Project "USB-Version"|
 |Pictures||Just Pictures :smiley:|
 |Pictures/BMP||Template-Pictures|
