@@ -157,9 +157,10 @@ Example: echo "CMDTEST" > /dev/ttyUSB0
 Send Text to be shown on Display  
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,b,x,y,[Text]  
-Example write with White: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
-Example write (overwrite) with Black: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
-Example write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
+Write with "White" Color: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
+Write (overwrite) with "Black" Color: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
+Write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
+Show Temperature (DTI Board): echo "CMDTXT,101,15,0,50,30,TEP184" > /dev/ttyUSB0 [**]  
   
 | Parameter | Function |  
 |:---:|:---|  
@@ -177,7 +178,7 @@ Means you don't see the change immediately. You will see the result after the ne
 You can also use the Command "CMDDUPD" to write the buffer to the Display to see the result.  
 Useful for Clocks or Text which needs to be overwritten.  
   
-**Special** for the XDTI Board  
+[**] Special for the DTI Board  
 If you send "TEP184" as Text the Text will be replaced with the Actual Temperature Value and "°C".  
   
 **Font list**  
