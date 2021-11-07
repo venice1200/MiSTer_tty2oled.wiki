@@ -177,6 +177,9 @@ Means you don't see the change immediately. You will see the result after the ne
 You can also use the Command "CMDDUPD" to write the buffer to the Display to see the result.  
 Useful for Clocks or Text which needs to be overwritten.  
   
+**Special** for the XDTI Board  
+If you send "TEP184" as Text the Text will be replaced with the Actual Temperature Value and "°C".  
+  
 **Font list**  
 | Font Type No | Font Type | Font Size Width x Height, Size for Character A |
 |:---:|:---|:---|  
@@ -188,10 +191,10 @@ Useful for Clocks or Text which needs to be overwritten.
 | 5 | u8g2_font_luBS24_tf | 61x40, 24 Pixel A, Transparent |
 | 6 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Font, Transparent |  
 | 7/default | u8g2_font_tenfatguys_tr | 10 Pixel Font used if Corename is shown as Text |
-| 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font (Testing only) |
+| 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font |  
 
 ### Command "CMDULED"  
-Need enabled **XDTI** Option/Board  
+Needs enabled **XDTI** Option/Board  
 Switch User LED on d.ti Board on/off  
 Command: echo "CMDULED,[Parameter]" > /dev/ttyUSB[x]  
 Parameter: "x"  
