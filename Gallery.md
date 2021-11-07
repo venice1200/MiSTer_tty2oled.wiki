@@ -4,8 +4,8 @@ stefer09's new enclosure.
 ![stefer09](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/stefer09-2_small.jpg)  
   
 d.ti created an **absolute fantastic** ESP32 based PCB and a matching Case for an 3.12" OLED.  
-Some Infos: ESP32 Wroom 32D MCU, USB Socket at back side, additional SPI and I2C Sockets for your own Projects.  
-Here are the Links to the **free** Project files: 
+Some Infos: ESP32 Wroom 32D MCU, USB Socket at back side, MIC184 Temperature Sensor (if added), SPI and I2C Sockets for your own Projects.  
+Links to the **free** Project files: 
 [KiCad Project](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-KiCAD_project.zip) /
 [Gerber Files](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/Gerbers/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-Gerber_files.zip) /
 [BOM](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.to_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.1-BOM.zip) /
