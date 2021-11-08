@@ -13,7 +13,8 @@ We move the files to another location which fixes the issue.
 ### Updates  
 **2021-11-07**  
 USB-Version Arduino Update. New Slide-In Effects.  
-  
+❗ **HUGE** amount of Greyscale Pictures by Jukk@M ❗  
+    
 **2021-10-15**  
 💥 tty2oled **"Greyscale-Update"** 💥  
 See https://misterfpga.org/viewtopic.php?p=35565#p35565  
