@@ -1,6 +1,6 @@
 You will find all and some more Pictures here => https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
-stefer09's new enclosure.  
+stefer09 new enclosure.  
 ![stefer09](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/stefer09-2_small.jpg)  
   
 d.ti created an **absolute fantastic** ESP32 based PCB and a matching Case for an 3.12" OLED.  
