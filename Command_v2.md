@@ -117,6 +117,7 @@ x,y = Position Point 1, i,j = = Position Point 2, k,l = Position Point 3
 Send this command to receive Infos about Hardware and Software from tty2oled  
 Command: echo "CMDHWINF" > /dev/ttyUSB[x]  
 Example (Draw):  echo "CMDHWINFO" > /dev/ttyUSB0  
+You should receive something similar to `"HWESP32DE;211107;"`  
   
 ### Command "CMDRESET"  
 Reboot/Reset ESP32  
