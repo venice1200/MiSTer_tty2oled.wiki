@@ -113,6 +113,11 @@ x,y = Center of Circle/Disc, i = Radius
 **Triangles**  
 x,y = Position Point 1, i,j = = Position Point 2, k,l = Position Point 3
   
+### Command "CMDHWINF"  
+Send this command to receive Infos about Hardware and Software from tty2oled  
+Command: echo "CMDHWINF" > /dev/ttyUSB[x]  
+Example (Draw):  echo "CMDHWINFO" > /dev/ttyUSB0  
+  
 ### Command "CMDRESET"  
 Reboot/Reset ESP32  
 Command: echo "CMDRESET" > /dev/ttyUSB[x]  
@@ -143,7 +148,7 @@ Command: echo "CMDSPIC" > /dev/ttyUSB[x]
 Example: echo "CMDSPIC" > /dev/ttyUSB0  
   
 ### Command "CMDSTEMP"  
-Need enabled **XDTI** Option/Board  
+Only for DTI Boards, needs enabled **XDTI** Option/Board  
 Shows and refresh the actual MIC145 Sensor Temperature  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
@@ -195,7 +200,7 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 | 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font |  
 
 ### Command "CMDULED"  
-Needs enabled **XDTI** Option/Board  
+Only for DTI Boards, needs enabled **XDTI** Option/Board  
 Switch User LED on d.ti Board on/off  
 Command: echo "CMDULED,[Parameter]" > /dev/ttyUSB[x]  
 Parameter: "x"  
