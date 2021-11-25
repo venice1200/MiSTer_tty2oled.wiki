@@ -45,7 +45,7 @@ INI File User Options:
   Set to `no` for skipping the download of Text-Based Pictures **<= default**  
   
 * Option `CONTRAST` (INI v1.2)  
-  Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 200**  
+  Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 100**  
   
 * Option `USE_US_PICTURE` (INI v1.3)  
   Set to `yes` for downloading US Pictures  
