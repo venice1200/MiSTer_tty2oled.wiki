@@ -62,8 +62,8 @@ INI File User Options:
   An script update may need your ESP to be updated as well.  
   
 * Option `USE_GSC_PICTURE` (INI v1.8)  
-  Set to `yes` if you want to use the Grayscale Version of the Pictures  
-  Set to `no` for no Greyscale Pictures usage **<= default**  
+  Set to `yes` if you want to use the Grayscale Version of the Pictures **<= default**  
+  Set to `no` for no Greyscale Pictures usage  
   
 * Option `USE_RANDOM_ALT` (INI v1.8)  
   Set to `yes` and there're xxx_alt* pictures, they'll be diced **<= default**  
