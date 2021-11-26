@@ -7,7 +7,7 @@ The Standard Version will no longer get updates.
 2021-03-19  
 ~It's likely you need to **copy** the two needed MiSTer Script's **again** to the MiSTer-System **after an MiSTer's OS Update**.~  
 ▶️ ~If you use the new Installer/Updater for the USB-Version just Re-Run it 😃~  
-We move the files to another location which fixes the issue.  
+We moved the files to another location which fixes the issue.  
   
 ***
 ### Updates  
