@@ -1,6 +1,6 @@
 ## 💥 MiSTer Install & Update Script for the USB-Version 💥  
   
-🤘  ojaksch created Scripts for Installation and Updating of the tty2oled files and pictures 🤘  
+🤘  ojaksch created "The Updater" Scripts for installation and updates of the tty2oled files and pictures 🤘  
 ℹ️ With the new INI File (see below) you can use the Installer for all Versions (USB, SD/Standard).   
      
 ## Installation  
