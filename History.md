@@ -13,7 +13,7 @@ We move the files to another location which fixes the issue.
 ### Updates  
 **2021-11-07**  
 https://misterfpga.org/viewtopic.php?p=38209#p38209  
-💥 tty2oled **"Flash-Update"** 💥
+💥 tty2oled **"Flash-Update"** 💥  
 See https://misterfpga.org/viewtopic.php?p=38209#p38209  
   
 **2021-11-07**  
