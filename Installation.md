@@ -1,12 +1,12 @@
 ## 💥 MiSTer Install & Update Script for the USB-Version 💥  
   
-🤘  ojaksch created "The Updater" Scripts for installation and updates of the tty2oled files and pictures 🤘  
+🤘  ojaksch created **"The Updater"** for installation and updating tty2oled files and pictures 🤘  
 ℹ️ With the new INI File (see below) you can use the Installer for all Versions (USB, SD/Standard).   
      
 ## Installation  
 1. At first run the command  
   `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
-  from the MiSTer's command line (F9) or from an SSH Session to download the Main tty2oled update Script to the MiSTer's Script Folder.  
+  from the MiSTer's command line (F9) or from an SSH Session to download the Main tty2oled update script to the MiSTer's Script Folder.  
   🙂 "update_all" includes the Option (see Misc) to download our update Script as well 🙂.  
   
 2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
@@ -27,7 +27,7 @@
   
  
 ## INI File
-The Installer/Updater Script using the INI File `/media/fat/tty2oled/tty2oled-user.ini`.  
+The Updater Script using the INI File `/media/fat/tty2oled/tty2oled-user.ini`.  
 The INI File is downloaded by the new Main Installer Script automatically if you start it for the first time.  
 ℹ️ You will be asked what to do if an INI File update is available.  
 Update your Installer by **re-downloading** the Main updater (see Installation).  
@@ -78,5 +78,3 @@ INI File User Options:
   
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
-  
-❗ If you want to be safe, make a backup of your previously used files and folders before you run the installer over your setup ❗  
