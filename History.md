@@ -23,6 +23,7 @@ USB-Version Arduino Update. New Slide-In Effects.
     
 **2021-10-15**  
 💥 tty2oled **"Greyscale-Update"** 💥  
+tty2oled is now able to show 16 Level Greyscale Pictures.  
 See https://misterfpga.org/viewtopic.php?p=35565#p35565  
   
 **2021-09-10**  
