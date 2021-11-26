@@ -1,4 +1,6 @@
 # HowTo Build the tty2oled Arduino Program under Windows  
+
+Note: 💥The Updater released at the 2021-11-26 is able to upload the firmware onto your tty2oled device.💥  
   
 If you know how to use the Arduino IDE and how to add Boards and Libraries you can jump directly to [[Arduino IDE Settings|Arduino-Settings]].  
   
