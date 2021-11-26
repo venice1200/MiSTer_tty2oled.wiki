@@ -16,5 +16,5 @@ and all those I have forgotten.
 MiSTer on Github: https://github.com/MiSTer-devel  
 MiSTer Forum: https://misterfpga.org  
 Add-On Thread : https://misterfpga.org/viewtopic.php?f=9&t=1887  
-User-Map: https://umap.openstreetmap.de/de/map/tty2oled_19436  
+tty2oled User-Map: https://umap.openstreetmap.de/de/map/tty2oled_19436  
 rbz's pixviewer: https://www.synthtc.com/MiSTer_tty2oled_Pictures/
