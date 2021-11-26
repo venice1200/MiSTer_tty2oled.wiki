@@ -20,9 +20,10 @@
 5. Setup your ESP  
   See [[Arduino IDE Settings|Arduino-Settings]] & [[Electrical|Electrical]] for more details.  
   If you are new to Arduino check the [[Arduino HowTo for Windows|Arduino HowTo (Windows)]] as well.  
-  See [[Testing|Testing]] for an "HowTo" test your Display from the Arduino IDE.    
-  
-6. Run the Updater from time to time to check for new Pictures and Script Updates.  
+  See [[Testing|Testing]] for an "HowTo" test your Display from the Arduino IDE.  
+  💥 The actual Version (2021-11-26) of the Updater is able to upload the firmware onto your tty2oled device.  
+    
+6. Run the Updater from time to time to check for new pictures, script & tty2oled firmware updates.  
   
  
 ## INI File
