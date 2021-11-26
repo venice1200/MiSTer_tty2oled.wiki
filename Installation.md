@@ -26,8 +26,8 @@
   
  
 ## INI File
-The new Version (2021-04-15) of the Installer/Updater Scripts using an INI File `/media/fat/tty2oled/tty2oled.ini`.  
-The INI File is downloaded from the new Main Installer Script automatically if you start it for the first time.  
+The new Version (2021-04-15) of the Installer/Updater Scripts using an INI File `/media/fat/tty2oled/tty2oled-user.ini`.  
+The INI File is downloaded by the new Main Installer Script automatically if you start it for the first time.  
 ℹ️ You will be asked what to do if an INI File update is available.  
 Update your Installer by **re-downloading** the Main updater (see Installation).  
 The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
@@ -69,6 +69,11 @@ INI File User Options:
 * Option `USE_RANDOM_ALT` (INI v1.8)  
   Set to `yes` and there're xxx_alt* pictures, they'll be diced **<= default**  
   Set to `no` for no xxx_alt* Picture Support  
+  
+* Option `TTY2OLED_UPDATE` (INI v1.9)  
+  Set to `yes` if you want to enable updates of the tty2oled firmware done by the **"Updater"** **<= default**  
+  Set to `no` for no firmware updates  
+  This option let's you stay at your actual firmware version.  
   
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
