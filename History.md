@@ -12,7 +12,6 @@ We moved the files to another location which fixes the issue.
 ***
 ### Updates  
 **2021-11-07**  
-https://misterfpga.org/viewtopic.php?p=38209#p38209  
 💥 tty2oled **"Flash-Update"** 💥  
 **The Updater** is now able to upload the firmware onto your tty2oled device.
 See https://misterfpga.org/viewtopic.php?p=38209#p38209  
