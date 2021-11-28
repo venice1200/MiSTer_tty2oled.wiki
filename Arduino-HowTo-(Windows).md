@@ -77,7 +77,10 @@ Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **U8G2 for Adafruit GFX**.  
 3) You need to add **manually** the low level Library for the SSD1322 Controller.  
 Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/releases and Download the latest "Release".    
-Unpack the ZIP content to your Arduino Library folder at `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.
+Unpack the ZIP content to your Arduino Library folder at `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.  
+4) If you use the TTGO-T8 or d.ti Board you need to add **manually** the Library for the MIC184 Temperature Sensor.  
+Use the Link https://github.com/venice1200/MIC184_Temperature_Sensor/releases and Download the latest "Release".    
+Unpack the ZIP content to your Arduino Library folder at `C:\Users\testuser\Desktop\tty2oled\sketch\libraries`.  
   
 ### Display Library for the OLD Monochrome Program Version
 Adding the **U8g2** Library to Arduino (tty2oled Monochrome Version)  
