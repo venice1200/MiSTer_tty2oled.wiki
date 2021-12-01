@@ -11,10 +11,15 @@ We moved the files to another location which fixes the issue.
   
 ***
 ### Updates  
-**2021-11-07**  
+**2021-11-30**  
+💥 The **pixviewer** 💥  
+https://venice1200.github.io/MiSTer_tty2oled_Pictures/#  
+  
+**2021-11-26**  
 💥 tty2oled **"Flash-Update"** 💥  
 **The Updater** is now able to upload the firmware onto your tty2oled device.  
 See https://misterfpga.org/viewtopic.php?p=38209#p38209  
+User-Map: https://umap.openstreetmap.de/de/map/tty2oled_19436  
   
 **2021-11-07**  
 USB-Version Arduino Update. New Slide-In Effects.  
