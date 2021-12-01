@@ -80,7 +80,7 @@ INI File User Options:
   You need to add this Variable **manually** to `/media/fat/tty2oled/tty2oled-user.ini`.  
   Set to `yes` if you want to enable the **Testing Firmware** for your tty2oled device  
   Set to `no` for stable firmware  
-  Be aware that the **testing firmware* can be **unstable**.  
+  ❗ **Be aware, the testing firmware can be unstable!**. ❗   
   
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
