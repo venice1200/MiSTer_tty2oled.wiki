@@ -2,8 +2,9 @@
 sorgelig for his MiSTer  
 https://github.com/MiSTer-devel
   
-olikraus for his U8g2 Library  
-https://github.com/olikraus/U8g2_Arduino
+olikraus for his U8g2 Libraries  
+https://github.com/olikraus/U8g2_Arduino  
+https://github.com/olikraus/U8g2_for_Adafruit_GFX  
   
 lbernstone for his code to load XBM from Filesystem  
 https://github.com/lbernstone/eyes  
