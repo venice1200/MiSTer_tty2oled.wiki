@@ -12,7 +12,7 @@ We moved the files to another location which fixes the issue.
 ***
 ### Updates  
 **2021-11-30**  
-💥 The **pixviewer** 💥  
+💥 The **pixviewer** 💥 by mr-fitzie  
 https://venice1200.github.io/MiSTer_tty2oled_Pictures/#  
   
 **2021-11-26**  
