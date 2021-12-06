@@ -1,4 +1,4 @@
-I am using actually (09/2021) the Arduino v1.8.16 with the ESP32 Package v2.0.0.  
+I am using actually (09/2021) the Arduino v1.8.16 with the ESP32 Package v2.0.1.  
 See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE.  
 
 ### New Greyscale Version (10/2021)  
