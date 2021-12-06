@@ -5,7 +5,7 @@
 ### 4SPI  
 Most of the SSD1322 Displays can handle more than one Communication Interface/Protocol like 3SPI, 4SPI, 80xx or 68xx.  
 Make sure your Display supports the **4SPI Mode** or can be modified for this.  
-Normally you just need to replace one 0 Ohm resitor (see R5/R6 below) or open/close a solder bridge.  
+Normally you just need to **replace one 0 Ohm resitor** (see R5/R6 below) or open/close a **solder bridge**.  
   
 ### Connection Scheme TTGO-T8 and SSD1322 OLED  
   
