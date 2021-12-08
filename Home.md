@@ -12,7 +12,7 @@ The Display is driven by an Arduino compatible MCU which is connected via USB to
 At first I had the idea to add a Display which shows only the MiSTer Logo.  
 After a bit of searching I found the possibilty to get information about the actual loaded Core out of the file `/tmp/CORENAME`.  
 I tried `tail -F /tmp/CORENAME` to detect Core changes which results in error messages  
-so I have chosen `cat /tmp/CORENAME` in a timed loop.  
+so I choose `cat /tmp/CORENAME` in a timed loop.  
 Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` which makes the detection more reactive.  
 
 ### What is needed beside the MiSTer Hardware  
