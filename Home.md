@@ -2,7 +2,7 @@
 
 ![tty2oled logo](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_logo_120x46_blue_black.png?raw=true) is a Soft- and Hardware Add-On for the [MiSTer FPGA](https://misterfpga.org)  
 that displays Text or Pictures based on the running core on an (OLED) Display .  
-The Display is driven by an Arduino which is connected via USB to the MiSTer.  
+The Display is driven by an Arduino compatible MCU which is connected via USB to the MiSTer.  
   
 ![Video](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/tty2oled_video.gif?raw=true)  
   
