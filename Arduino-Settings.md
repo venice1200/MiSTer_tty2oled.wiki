@@ -6,10 +6,12 @@ See here [Installation instructions using Arduino IDE Boards Manager](https://gi
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **GFX**.  
 2) You need to add the [U8G2 for Adafruit GFX Library](https://github.com/olikraus/U8g2_for_Adafruit_GFX) to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **U8G2 for Adafruit GFX**.  
-3) You need to add **manually** the low level Library for the SSD1322 Controller.  
+3) You need to add the [bounce2 Library](https://github.com/thomasfredericks/Bounce2) to your Arduino System.  
+Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **bounve2**.
+4) You need to add **manually** the low level Library for the SSD1322 Controller.  
 Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/releases and Download the latest "Release".    
 Unpack the ZIP content to your Arduino Library folder.
-4) If you use the TTGO-T8 or d.ti Board you need to add **manually** the Library for the MIC184 Temperature Sensor.  
+5) If you use the TTGO-T8 or d.ti Board you need to add **manually** the Library for the MIC184 Temperature Sensor.  
 Use the Link https://github.com/venice1200/MIC184_Temperature_Sensor/releases and Download the latest "Release".    
 Unpack the ZIP content to your Arduino Library folder.
   
