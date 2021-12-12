@@ -36,9 +36,8 @@ The File contains variables and options. Mainly for the different scripts to use
 INI File User Options:  
 * Option `TTYDEV`  
   This is the communication Interface used by the MiSTer.  
-  Possible Values:  
-  `TTYDEV="/dev/ttyUSBx"` if your Microcontroller uses a CP210x USB-Serial Chip **<= default**  
-  `TTYDEV="/dev/ttyACMx"` if your Microcontroller uses a CH34x or CH9102 USB-Serial Chip  
+  Set to `TTYDEV="/dev/ttyUSBx"` if your Microcontroller uses a CP210x USB-Serial Chip **<= default**  
+  Set to `TTYDEV="/dev/ttyACMx"` if your Microcontroller uses a CH34x or CH9102 USB-Serial Chip  
   
 * Option `USBMODE`  
   Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer) **<= default**  
