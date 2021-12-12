@@ -1,7 +1,7 @@
 I am using actually (09/2021) the Arduino v1.8.16 with the ESP32 Package v2.0.1.  
 See here [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE.  
 
-### New Greyscale Version (10/2021)  
+### Libraries for the new Greyscale Version (10/2021)  
 1) You need to add the [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) from Adafruit to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **GFX**.  
 2) You need to add the [U8G2 for Adafruit GFX Library](https://github.com/olikraus/U8g2_for_Adafruit_GFX) to your Arduino System.  
@@ -15,7 +15,7 @@ Unpack the ZIP content to your Arduino Library folder.
 Use the Link https://github.com/venice1200/MIC184_Temperature_Sensor/releases and Download the latest "Release".    
 Unpack the ZIP content to your Arduino Library folder.
   
-### Old Monochrome Version  
+### Libraries for the old Monochrome Version  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
 Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for U8g2.  
 ~~**Important:** As we use an Display with a Pixel width of 256 we need to uncomment `// Enable U8G2_16BIT` in `u8g2.h`.  
