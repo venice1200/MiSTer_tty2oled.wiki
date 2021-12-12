@@ -34,6 +34,12 @@ Update your Installer by **re-downloading** the Main updater (see Installation).
 The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
   
 INI File User Options:  
+* Option `TTYDEV`  
+  This is the communication Interface used by the MiSTer.  
+  Possible Values:  
+  `TTYDEV="/dev/ttyUSB0"` if your Microcontroller uses a CP21xx USB-Serial Chip **<= default**  
+  `TTYDEV="/dev/ttyACM0"` if your Microcontroller uses a CH34x USB-Serial Chip  
+  
 * Option `USBMODE`  
   Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer) **<= default**  
   Set to `no` for all other Versions (SD/Standard, Pictures have to be organized by yourself)  
