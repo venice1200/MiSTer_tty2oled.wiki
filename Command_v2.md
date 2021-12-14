@@ -36,8 +36,7 @@ Parameter Format = "t,c"
 |:---:|:---|  
 | t | Picture Transition |  
 | c | Grayscale Draw Color 0=Black...15=White |  
-  
-Example: echo "CMDCLST,19,15" > /dev/ttyUSB0  
+Color the Display with Transitioin 19: echo "CMDCLST,19,15" > /dev/ttyUSB0  
   
 ### Command "CMDCON"  
 Set Display Contrast  
@@ -47,7 +46,7 @@ Parameter: "c"
 |:---:|:---|  
 | c | Contrast Value 0..255 |  
   
-Example: echo "CMDCON,200" > /dev/ttyUSB0  
+Set Contrast to 100: echo "CMDCON,100" > /dev/ttyUSB0  
   
 ### Command "CMDCOR"  
 Command to announce Corechange. New Picture Data will be send after this Command.  
