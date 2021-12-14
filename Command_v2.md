@@ -87,7 +87,7 @@ Parameter Format = "g,c,x,y,i,j,k,l"
 | Parameter | Function |  
 |:---:|:---|  
 | g | Geometric Figure 1..10, see Geometric Figure List [*]|  
-| c | Grayscale Draw Color 0=Black ...15=White |
+| c | Grayscale Draw Color 0=Black ...15=Full Color |
 | x | X-Position 0..255 |  
 | y | Y-Position 0..63 |  
 | i | Variable Parameter 1 (Function depends on Geometric Figure) |  
@@ -183,13 +183,13 @@ Parameter-Format = "f,c,b,x,y,[Text]
 | Parameter | Function |  
 |:---:|:---|  
 | f | Text-Output Font Type,  see Font list [*]|
-| c | Grayscale Font Draw Color 0=Black...15=White |  
-| b | Grayscale Font Background Color 0=Black...15=White |  
+| c | Grayscale Font Draw Color 0=Black...15=Full Color |  
+| b | Grayscale Font Background Color 0=Black...15=Full Color |  
 | x | Text-Output X-Position 0..255 (SSD1322 Display) |  
 | y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
 | [Text] | Text to write on tty2oled |  
   
-Write with "White" Color: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
+Write with "Full" Color: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
 Write (overwrite) with "Black" Color: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
 Write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
 Show Temperature (DTI Board): echo "CMDTXT,101,15,0,50,30,TEP184" > /dev/ttyUSB0 [**]  
