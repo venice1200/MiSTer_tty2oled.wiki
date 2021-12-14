@@ -35,17 +35,19 @@ Parameter Format = "t,c"
 | Parameter | Function |  
 |:---:|:---|  
 | t | Picture Transition |  
-| c | Grayscale Draw Color 0=Black...15=White |
+| c | Grayscale Draw Color 0=Black...15=White |  
+  
 Example: echo "CMDCLST,19,15" > /dev/ttyUSB0  
   
 ### Command "CMDCON"  
 Set Display Contrast  
 Command: echo "CMDCON,[Parameter]" > /dev/ttyUSB[x]  
 Parameter: "c"  
-Example: echo "CMDCON,200" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
 | c | Contrast Value 0..255 |  
+  
+Example: echo "CMDCON,200" > /dev/ttyUSB0  
   
 ### Command "CMDCOR"  
 Command to announce Corechange. New Picture Data will be send after this Command.  
@@ -90,6 +92,7 @@ Parameter Format = "g,c,x,y,i,j,k,l"
 | j | Variable Parameter 2 (Function depends on Geometric Figure) |  
 | k | Variable Parameter 3 (Function depends on Geometric Figure) |  
 | l | Variable Parameter 3 (Function depends on Geometric Figure) |  
+  
 Example (Draw):  echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0  
 Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
   
@@ -141,6 +144,7 @@ Parameter: "r"
 | Parameter | Function |  
 |:---:|:---|  
 | r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
+  
 Example: echo "CMDROT,1"  
   
 ### Command "CMDSNAM"  
@@ -181,6 +185,7 @@ Parameter-Format = "f,c,b,x,y,[Text]
 | x | Text-Output X-Position 0..255 (SSD1322 Display) |  
 | y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
 | [Text] | Text to write on tty2oled |  
+  
 Write with "White" Color: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
 Write (overwrite) with "Black" Color: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
 Write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
@@ -217,5 +222,6 @@ Parameter: "x"
 | Parameter | Function |  
 |:---:|:---|  
 | x | 0=off, 1=on |  
+  
 Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
 Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0  
