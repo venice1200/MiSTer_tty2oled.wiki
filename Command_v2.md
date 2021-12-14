@@ -36,6 +36,7 @@ Parameter Format = "t,c"
 |:---:|:---|  
 | t | Picture Transition |  
 | c | Grayscale Draw Color 0=Black...15=White |  
+
 Color the Display with Transitioin 19: echo "CMDCLST,19,15" > /dev/ttyUSB0  
   
 ### Command "CMDCON"  
