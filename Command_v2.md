@@ -37,6 +37,7 @@ Parameter Format = "t,c"
 | t | Picture Transition |  
 | c | Grayscale Draw Color 0=Black...15=White |  
 
+Example:  
 Color the Display with Transitioin 19: echo "CMDCLST,19,15" > /dev/ttyUSB0  
   
 ### Command "CMDCON"  
@@ -93,8 +94,9 @@ Parameter Format = "g,c,x,y,i,j,k,l"
 | k | Variable Parameter 3 (Function depends on Geometric Figure) |  
 | l | Variable Parameter 3 (Function depends on Geometric Figure) |  
   
-Example (Draw):  echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0  
-Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
+Examples: 
+Draw Rectangle: echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0  
+Clear Rectangle: echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
   
 [*] If you add 100 to the Geometric Figure Number, the Geometric Figure will be written into the Display Buffer only.  
 Means you don't see the change immediately. You will see the result after the next Text or Geo Output.  
