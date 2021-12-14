@@ -32,11 +32,11 @@ Example: echo "CMDCLS" > /dev/ttyUSB0
 Clear/Color the Display with Transition  
 Command: echo "CMDCLST,[Parameter]" > /dev/ttyUSB[x]  
 Parameter Format = "t,c"  
-Example: echo "CMDCLST,19,15" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
 | t | Picture Transition |  
 | c | Grayscale Draw Color 0=Black...15=White |
+Example: echo "CMDCLST,19,15" > /dev/ttyUSB0  
   
 ### Command "CMDCON"  
 Set Display Contrast  
@@ -80,8 +80,6 @@ Example: echo "CMDENOTA" > /dev/ttyUSB0
 Send Data to show Geometric Figures on Display  
 Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
 Parameter Format = "g,c,x,y,i,j,k,l"  
-Example (Draw):  echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0  
-Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
 | g | Geometric Figure 1..10, see Geometric Figure List [*]|  
@@ -92,6 +90,8 @@ Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0
 | j | Variable Parameter 2 (Function depends on Geometric Figure) |  
 | k | Variable Parameter 3 (Function depends on Geometric Figure) |  
 | l | Variable Parameter 3 (Function depends on Geometric Figure) |  
+Example (Draw):  echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0  
+Example (Clear): echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
   
 [*] If you add 100 to the Geometric Figure Number, the Geometric Figure will be written into the Display Buffer only.  
 Means you don't see the change immediately. You will see the result after the next Text or Geo Output.  
@@ -138,10 +138,10 @@ Example: echo "CMDRESET" > /dev/ttyUSB0
 Set Display Rotation  
 Command: echo "CMDROT,[Parameter]  
 Parameter: "r"  
-Example: echo "CMDROT,1"  
 | Parameter | Function |  
 |:---:|:---|  
 | r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
+Example: echo "CMDROT,1"  
   
 ### Command "CMDSNAM"  
 Show actual loaded Corename on Display  
@@ -173,11 +173,6 @@ Example: echo "CMDTEST" > /dev/ttyUSB0
 Send Text to be shown on Display  
 Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
 Parameter-Format = "f,c,b,x,y,[Text]  
-Write with "White" Color: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
-Write (overwrite) with "Black" Color: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
-Write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
-Show Temperature (DTI Board): echo "CMDTXT,101,15,0,50,30,TEP184" > /dev/ttyUSB0 [**]  
-  
 | Parameter | Function |  
 |:---:|:---|  
 | f | Text-Output Font Type,  see Font list [*]|
@@ -186,6 +181,10 @@ Show Temperature (DTI Board): echo "CMDTXT,101,15,0,50,30,TEP184" > /dev/ttyUSB0
 | x | Text-Output X-Position 0..255 (SSD1322 Display) |  
 | y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
 | [Text] | Text to write on tty2oled |  
+Write with "White" Color: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
+Write (overwrite) with "Black" Color: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
+Write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
+Show Temperature (DTI Board): echo "CMDTXT,101,15,0,50,30,TEP184" > /dev/ttyUSB0 [**]  
   
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
   
@@ -215,8 +214,8 @@ Only for DTI Boards, needs enabled **XDTI** Option/Board
 Switch User LED on d.ti Board on/off  
 Command: echo "CMDULED,[Parameter]" > /dev/ttyUSB[x]  
 Parameter: "x"  
-Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
-Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0  
 | Parameter | Function |  
 |:---:|:---|  
 | x | 0=off, 1=on |  
+Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
+Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0  
