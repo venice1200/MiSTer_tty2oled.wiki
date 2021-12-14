@@ -35,10 +35,11 @@ Parameter Format = "t,c"
 | Parameter | Function |  
 |:---:|:---|  
 | t | Picture Transition |  
-| c | Grayscale Draw Color 0=Black...15=White |  
+| c | Grayscale Draw Color 0=Black...15=Full Color |  
 
-Example:  
-Color the Display with Transitioin 19: echo "CMDCLST,19,15" > /dev/ttyUSB0  
+Examples:  
+Color the Display with Transition 19: echo "CMDCLST,19,13" > /dev/ttyUSB0  
+Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0  
   
 ### Command "CMDCON"  
 Set Display Contrast  
