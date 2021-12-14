@@ -28,6 +28,16 @@ Clear the Display
 Command: echo "CMDCLS" > /dev/ttyUSB[x]  
 Example: echo "CMDCLS" > /dev/ttyUSB0  
   
+### Command "CMDCLST" (Testing)  
+Clear/Color the Display with Transition  
+Command: echo "CMDCLST,[Parameter]" > /dev/ttyUSB[x]  
+Parameter Format = "t,c"  
+Example: echo "CMDCLST,19,15" > /dev/ttyUSB0  
+| Parameter | Function |  
+|:---:|:---|  
+| t | Picture Transition |  
+| c | Grayscale Draw Color 0=Black...15=White |
+  
 ### Command "CMDCON"  
 Set Display Contrast  
 Command: echo "CMDCON,[Parameter]" > /dev/ttyUSB[x]  
