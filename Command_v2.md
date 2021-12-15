@@ -30,8 +30,7 @@ Example: echo "CMDCLS" > /dev/ttyUSB0
   
 ### Command "CMDCLST" (Testing)  
 Clear/Color the Display with Transition  
-Command: echo "CMDCLST,[Parameter]" > /dev/ttyUSB[x]  
-Parameter Format = "t,c"  
+Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
 | t | Picture Transition |  
@@ -45,8 +44,7 @@ Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0
   
 ### Command "CMDCON"  
 Set Display Contrast  
-Command: echo "CMDCON,[Parameter]" > /dev/ttyUSB[x]  
-Parameter: "c"  
+Command: echo "CMDCON,c" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
 | c | Contrast Value 0..255 |  
@@ -84,8 +82,7 @@ Example: echo "CMDENOTA" > /dev/ttyUSB0
 
 ### Command "CMDGEO"  
 Send Data to show Geometric Figures on Display  
-Command: echo "CMDGEO,[Parameter]" > /dev/ttyUSB[x]  
-Parameter Format = "g,c,x,y,i,j,k,l"  
+Command: echo "CMDGEO,g,c,x,y,i,j,k,l" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
 | g | Geometric Figure 1..10, see Geometric Figure List [*]|  
@@ -144,8 +141,7 @@ Example: echo "CMDRESET" > /dev/ttyUSB0
   
 ### Command "CMDROT"  
 Set Display Rotation  
-Command: echo "CMDROT,[Parameter]  
-Parameter: "r"  
+Command: echo "CMDROT,r"    
 | Parameter | Function |  
 |:---:|:---|  
 | r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
@@ -180,8 +176,7 @@ Example: echo "CMDTEST" > /dev/ttyUSB0
   
 ### Command "CMDTXT"  
 Send Text to be shown on Display  
-Command: echo "CMDTXT,[Parameter]" > /dev/ttyUSB[x]  
-Parameter-Format = "f,c,b,x,y,[Text]  
+Command: echo "CMDTXT,f,c,b,x,y,[Text]" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
 | f | Text-Output Font Type,  see Font list [*]|
@@ -222,8 +217,7 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 ### Command "CMDULED"  
 Only for DTI Boards, needs enabled **XDTI** Option/Board  
 Switch User LED on d.ti Board on/off  
-Command: echo "CMDULED,[Parameter]" > /dev/ttyUSB[x]  
-Parameter: "x"  
+Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
 | x | 0=off, 1=on |  
