@@ -19,3 +19,4 @@ Add-On Thread : https://misterfpga.org/viewtopic.php?f=9&t=1887
 MiSTer on Github: https://github.com/MiSTer-devel  
 tty2oled User-Map: https://umap.openstreetmap.de/de/map/tty2oled_19436  
 mr-fitzie's pixviewer: https://venice1200.github.io/MiSTer_tty2oled_Pictures/
+The Core Google-Sheet: https://docs.google.com/spreadsheets/d/1GR_8nBq3vY_SGQZ5pxLnU1XFWek1uq8uxNAnj0a4RCU/  
