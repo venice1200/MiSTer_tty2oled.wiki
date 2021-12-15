@@ -38,7 +38,7 @@ Parameter Format = "t,c"
 | c | Grayscale Draw Color 0=Black...15=Full Color |  
 
 Info:  
-If the *t* is set to 0 the transistion will be chosen randomly.  
+If **"t"** is set to 0 the transistion will be chosen randomly.  
 Examples:  
 Color the Display with Transition 19: echo "CMDCLST,19,13" > /dev/ttyUSB0  
 Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0  
