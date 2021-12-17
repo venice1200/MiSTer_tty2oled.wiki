@@ -11,9 +11,21 @@ The only Command which needs additional Data sent after the Command is the Comma
 For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
   
 ### Command "CMDAPD"  
-Command to announce Picture Data which will be send after this Command.    
+Command to announce Picture Data which will be send after this Command.  
+This Command has the optional Transition Effect Parameter **t**.   
 Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
-Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
+or with the optinal Parameter **t**  
+Command: echo "CMDAPD,[Corename],t" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| t | Transition Effect |  
+
+Examples: 
+Without Parameter: echo "CMDAPD,llander" > /dev/ttyUSB0  
+With Effect Parameter: echo "CMDAPD,llander,19" > /dev/ttyUSB0  
+If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
+**0** for **t** means "no transition", values **>0** are the effect Number himself.  
+  
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
 ❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred.  
@@ -37,7 +49,9 @@ Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]
 | c | Grayscale Draw Color 0=Black...15=Full Color |  
 
 Info:  
-If **"t"** is set to 0 the transistion will be chosen randomly.  
+If **"t"** is set to -1 the transistion will be chosen randomly.  
+**0** for **t** means "no transition", values **>0** are the effect Number himself.  
+
 Examples:  
 Color the Display with Transition 19: echo "CMDCLST,19,13" > /dev/ttyUSB0  
 Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0  
@@ -54,8 +68,20 @@ Set Contrast to 100: echo "CMDCON,100" > /dev/ttyUSB0
 ### Command "CMDCOR"  
 Command to announce Corechange. New Picture Data will be send after this Command.  
 After the Data are sent, the Picture will be shown.
+This Command has the optional Transition Effect Parameter **t**.  
 Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
-Example: echo "CMDCOR,llander" > /dev/ttyUSB0  
+or with the optinal Parameter **t**  
+Command: echo "CMDCOR,[Corename],t" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| t | Transition Effect |  
+
+Examples:  
+Without Parameter:echo "CMDCOR,llander" > /dev/ttyUSB0  
+With Effect Parameter: echo "CMDCOR,llander,19" > /dev/ttyUSB0  
+If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
+**0** for **t** means "no transition", values **>0** are the effect Number himself.  
+
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
 ❗ This command is similar to "CMDAPD" but here the picture is shown. 
