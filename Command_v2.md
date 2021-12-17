@@ -59,11 +59,11 @@ Command to announce Corechange. New Picture Data will be send after this Command
 After the Data are sent, the Picture will be shown.
 This Command has the optional Transition Effect Parameter **t**.  
 Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
-or with the optinal Parameter **t**  
+or with the optional Parameter **t**  
 Command: echo "CMDCOR,[Corename],t" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| t | Transition Effect |  
+| t | Transition Effect (Optional) |  
 
 Examples:  
 Without Parameter:echo "CMDCOR,llander" > /dev/ttyUSB0  
@@ -175,8 +175,19 @@ Example: echo "CMDSORG" > /dev/ttyUSB0
 
 ### Command "CMDSPIC"  
 Show actual loaded Picture on Display  
+This Command has the optional Transition Effect Parameter **t**.  
 Command: echo "CMDSPIC" > /dev/ttyUSB[x]  
-Example: echo "CMDSPIC" > /dev/ttyUSB0  
+or with the optional Parameter **t**  
+Command: echo "CMDSPIC,t" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| t | Transition Effect (Optional) |  
+
+Examples:  
+echo "CMDSPIC" > /dev/ttyUSB0  
+echo "CMDSPIC,19" > /dev/ttyUSB0  
+If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
+**0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
 ### Command "CMDSTEMP"  
 Only for DTI Boards, needs enabled **XDTI** Option/Board  
