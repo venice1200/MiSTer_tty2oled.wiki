@@ -12,19 +12,8 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
   
 ### Command "CMDAPD"  
 Command to announce Picture Data which will be send after this Command.  
-This Command has the optional Transition Effect Parameter **t**.   
 Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
-or with the optinal Parameter **t**  
-Command: echo "CMDAPD,[Corename],t" > /dev/ttyUSB[x]  
-| Parameter | Function |  
-|:---:|:---|  
-| t | Transition Effect |  
-
-Examples: 
-Without Parameter: echo "CMDAPD,llander" > /dev/ttyUSB0  
-With Effect Parameter: echo "CMDAPD,llander,19" > /dev/ttyUSB0  
-If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
-**0** for **t** means "no transition", values **>0** are the effect Number himself.  
+Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
   
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
