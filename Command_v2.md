@@ -37,7 +37,6 @@ Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]
 | t | Picture Transition |  
 | c | Grayscale Draw Color 0=Black...15=Full Color |  
 
-Info:  
 If **"t"** is set to -1 the transistion will be chosen randomly.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
 
