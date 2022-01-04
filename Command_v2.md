@@ -12,10 +12,11 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
   
 ### Command "CMDAPD"  
 Command to announce Picture Data which will be send after this Command.  
+You can use CMDSPIC after this Command to show the loaded Picture.  
 Command: echo "CMDAPD,[Corename]" > /dev/ttyUSB[x]  
 Example: echo "CMDAPD,llander" > /dev/ttyUSB0  
   
-After this command was send from the tty2oled Daemon, Picture Data must be sent  
+After this command was send to the Display, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
 ❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred.  
   
