@@ -255,3 +255,31 @@ Command: echo "CMDULED,x" > /dev/ttyUSB[x]
   
 Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
 Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0  
+  
+### Transition Effect List  
+|Effect No.|Effect|
+|:---|:---|
+|01|Fade In Left to Right|
+|02|Fade In Top to Bottom|
+|03|Fade In Right to Left|
+|04|Fade In Bottom to Top| 
+|05|Fade In Even Line Left to Right / Odd Line Right to Left|
+|06|Fade In Top Part Left to Right / Bottom Part Right to Left|
+|07|Fade In Four Parts Left to Right to Left to Right...|
+|08|Fade In 4 Parts, Top-Left => Bottom-Right => Top-Right => Bottom-Left|
+|09|Fade In Particle Effect|
+|10|Fade In Left to Right Diagonally|
+|11|Slide In Left to Right|
+|12|Slide In Top to Bottom|
+|13|Slide In Right to Left|
+|14|Slide In Bottom to Top|
+|15|Fade In Top and Bottom to Middle|
+|16|Fade In Left and Right to Middle|
+|17|Fade In Middle to Top and Bottom|
+|18|Fade In Middle to Left and Right|
+|19|Fade In Warp, Middle to Left, Right, Top and Bottom|
+|20|Fade In Slightly Clockwise|
+|21|Fade In Shaft|
+|22|Fade In Waterfall|
+|23|Fade In Chess|
+|24|WIP|
