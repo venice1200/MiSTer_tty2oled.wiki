@@ -29,7 +29,7 @@ Clear the Display
 Command: echo "CMDCLS" > /dev/ttyUSB[x]  
 Example: echo "CMDCLS" > /dev/ttyUSB0  
   
-### Command "CMDCLST" (Testing)  
+### Command "CMDCLST"  
 Clear/Color the Display with Transition  
 Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]  
 | Parameter | Function |  
@@ -54,7 +54,7 @@ Set Contrast to 100: echo "CMDCON,100" > /dev/ttyUSB0
   
 ### Command "CMDCOR"  
 Command to announce Corechange. New Picture Data will be send after this Command.  
-After the Data are sent, the Picture will be shown.
+After the Data are sent, the Picture will be shown.  
 This Command has the optional Transition Effect Parameter **t**.  
 Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
 or with the optional Parameter **t**  
