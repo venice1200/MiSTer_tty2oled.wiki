@@ -21,17 +21,17 @@ using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]
 ❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred.  
   
 ### Command "CMDBYE"  
-Show Sorgelig's Cat Icon 😄  
+Show Sorgelig's Cat Icon 😄.  
 Command: echo "CMDBYE" > /dev/ttyUSB[x]  
 Example: echo "CMDBYE" > /dev/ttyUSB0  
   
 ### Command "CMDCLS"  
-Clear the Display  
+Clear and Update the Display.  
 Command: echo "CMDCLS" > /dev/ttyUSB[x]  
 Example: echo "CMDCLS" > /dev/ttyUSB0  
   
 ### Command "CMDCLST"  
-Clear/Color the Display with Transition  
+Clear/Color the Display with Transition.  
 Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
@@ -44,8 +44,13 @@ Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0
 If **"t"** is set to **-1** the transition will be chosen randomly.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
+### Command "CMDCLSWU" (testing) 
+Clear the Display without Update.  
+Command: echo "CMDCLSWU" > /dev/ttyUSB[x]  
+Example: echo "CMDCLSWU" > /dev/ttyUSB0  
+  
 ### Command "CMDCON"  
-Set Display Contrast  
+Set Display Contrast.  
 Command: echo "CMDCON,c" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
@@ -75,17 +80,17 @@ using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]
 ❗ This command is similar to "CMDAPD" but here the picture is shown. 
   
 ### Command "CMDDOFF"  
-Switch Display off  
+Switch Display off.  
 Command: echo "CMDDOFF" > /dev/ttyUSB[x]  
 Example: echo "CMDDOFF" > /dev/ttyUSB0  
   
 ### Command "CMDDON"  
-Power Display on  
+Power Display on.  
 Command: echo "CMDDON" > /dev/ttyUSB[x]  
 Example: echo "CMDDON" > /dev/ttyUSB0  
   
 ### Command "CMDDUPD"  
-Update Display Content (write Display Buffer to Display Screen)  
+Update Display Content (write Display Buffer to Display Screen).  
 Command: echo "CMDDUPD" > /dev/ttyUSB[x]  
 Example: echo "CMDDUPD" > /dev/ttyUSB0  
   
@@ -95,7 +100,7 @@ Command: echo "CMDENOTA" > /dev/ttyUSB[x]
 Example: echo "CMDENOTA" > /dev/ttyUSB0  
 
 ### Command "CMDGEO"  
-Send Data to show Geometric Figures on Display  
+Send Data to show Geometric Figures on Display.  
 Command: echo "CMDGEO,g,c,x,y,i,j,k,l" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
@@ -143,18 +148,18 @@ x,y = Center of Circle/Disc, i = Radius
 x,y = Position Point 1, i,j = = Position Point 2, k,l = Position Point 3
   
 ### Command "CMDHWINF"  
-Send this command to receive Infos about Hardware and Software from tty2oled  
+Send this command to receive Infos about Hardware and Software from tty2oled.  
 Command: echo "CMDHWINF" > /dev/ttyUSB[x]  
 Example: echo "CMDHWINF" > /dev/ttyUSB0  
 You should receive something similar to `"HWESP32DE;211107;"`  
   
 ### Command "CMDRESET"  
-Reboot/Reset ESP32  
+Reboot/Reset ESP32.  
 Command: echo "CMDRESET" > /dev/ttyUSB[x]  
 Example: echo "CMDRESET" > /dev/ttyUSB0  
   
 ### Command "CMDROT"  
-Set Display Rotation  
+Set Display Rotation.  
 Command: echo "CMDROT,r"    
 | Parameter | Function |  
 |:---:|:---|  
@@ -163,12 +168,12 @@ Command: echo "CMDROT,r"
 Example: echo "CMDROT,1"  
   
 ### Command "CMDSNAM"  
-Show actual loaded Corename on Display  
+Show actual loaded Corename on Display.  
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
 Example: echo "CMDSORG" > /dev/ttyUSB0  
 
 ### Command "CMDSORG"  
-Show Startup Text on Display  
+Show Startup Text on Display.  
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
 Example: echo "CMDSORG" > /dev/ttyUSB0  
 
@@ -190,18 +195,18 @@ If **t** is not given or set to **-1** the Transition Effect is randomly chosen.
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
 ### Command "CMDSTEMP"  
-Only for DTI Boards, needs enabled **XDTI** Option/Board  
-Shows and refresh the actual MIC145 Sensor Temperature  
+Only for DTI Boards, needs enabled **XDTI** Option/Board.  
+Shows and refresh the actual MIC145 Sensor Temperature.  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
   
 ### Command "CMDTEST"  
-Show a full screen test picture which is included in the Arduino Code  
+Show a full screen test picture which is included in the Arduino Code.  
 Command: echo "CMDTEST" > /dev/ttyUSB[x]  
 Example: echo "CMDTEST" > /dev/ttyUSB0  
   
 ### Command "CMDTXT"  
-Send Text to be shown on Display  
+Send Text to be shown on Display.  
 Command: echo "CMDTXT,f,c,b,x,y,[Text]" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
@@ -241,8 +246,8 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 | 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font |  
 
 ### Command "CMDULED"  
-Only for DTI Boards, needs enabled **XDTI** Option/Board  
-Switch User LED on d.ti Board on/off  
+Only for DTI Boards, needs enabled **XDTI** Option/Board.  
+Switch User LED on d.ti Board on/off.  
 Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
