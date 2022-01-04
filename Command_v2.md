@@ -273,11 +273,11 @@ Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0
 |12|Slide In Top to Bottom|
 |13|Slide In Right to Left|
 |14|Slide In Bottom to Top|
-|15|Fade In Top and Bottom to Middle|
-|16|Fade In Left and Right to Middle|
-|17|Fade In Middle to Top and Bottom|
-|18|Fade In Middle to Left and Right|
-|19|Fade In Warp, Middle to Left, Right, Top and Bottom|
+|15|Fade In Top and Bottom to Center|
+|16|Fade In Left and Right to Center|
+|17|Fade In Center to Top and Bottom|
+|18|Fade In Center to Left and Right|
+|19|Fade In Warp, Center to Left, Right, Top and Bottom|
 |20|Fade In Slightly Clockwise|
 |21|Fade In Shaft|
 |22|Fade In Waterfall|
