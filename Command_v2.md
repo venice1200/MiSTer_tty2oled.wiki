@@ -172,7 +172,8 @@ Command: echo "CMDSORG" > /dev/ttyUSB[x]
 Example: echo "CMDSORG" > /dev/ttyUSB0  
 
 ### Command "CMDSPIC"  
-Show actual loaded Picture on Display  
+Show actual loaded Picture on Display.  
+Picture Data must be loaded before you run this command using CMDCOR or CMDAPD.  
 This Command has the optional Transition Effect Parameter **t**.  
 Command: echo "CMDSPIC" > /dev/ttyUSB[x]  
 or with the optional Parameter **t**  
