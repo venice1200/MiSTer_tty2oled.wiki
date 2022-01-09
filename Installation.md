@@ -12,16 +12,15 @@
 2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9) or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
 3. After the content was downloaded and maybe the tty2oled fimware installed set your INI Options (see below) in `/media/fat/tty2oled/tty2oled-user.ini`.  
+ All needed Files and Pictures are downloaded to the right places and the correct permissions are set.  
   
-4. All needed Files and Pictures are downloaded to the right places and the correct permissions are set.  
-  
-5. Setup your ESP  
+4. Setup your ESP  
   See [[Arduino IDE Settings|Arduino-Settings]] & [[Electrical|Electrical]] for more details.  
   If you are new to Arduino check the [[Arduino HowTo for Windows|Arduino HowTo (Windows)]] as well.  
   See [[Testing|Testing]] for an "HowTo" test your Display from the Arduino IDE.  
   💥The Updater released at the 2021-11-26 is able to upload the firmware onto your tty2oled device.💥  
     
-6. Run the Updater from time to time to check for new pictures, script & tty2oled firmware updates.  
+5. Run the Updater from time to time to check for new pictures, script & tty2oled firmware updates.  
   
  
 ## INI File
