@@ -60,24 +60,25 @@ With the SD Card it's easy to add or update the Pictures by adding or changing t
 ▶️ Just get all files from [XBM Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM) and copy them to your SD Card.  
   
 ### Arduino (USB Version) 
-Github User **ojaksch** created an `tty2oled` version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
-I took the "Magic" out of his Version and added it to the SD-Version and the `tty2oled.sh` Script.  
-**Info:** All SD Stuff was removed from the USB-Version Sketch.  
-You need to copy the XBM Pictures to the MiSTer into the folder `/media/fat/tty2oled/pics/[XBM/GSC]`.  
+Github User **ojaksch** created an **tty2oled** version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
+I took the **Magic** out of his Version and built the new USB-Version.  
+You need to copy the XBM/GSC Pictures to the MiSTer into the folder `/media/fat/tty2oled/pics/[XBM/GSC]`.  
 If the Corename has changed the `tty2oled.sh` script checks at first the folder `/media/fat/tty2oled/pics/[XBM/GSC] `.  
 If the folder doesn't exist it's assumed that the SD-Version is used and only the Corename is sent.  
 If the folder exists the script searches for an corresponding GSC/XBM file in `/media/fat/tty2oled/pics/[XBM/GSC]`.  
-
+For your Personal Pictures use the folder `/media/fat/tty2oled/pics/pri`.  
+Pictures in this folder are used with priority.  
+  
 The next steps depends on which command mode is used.  
 **Old Command Mode:**  
 If an XBM file is found the short text **"att"** is sent from the MiSTer to the ESP. This announces another Text to be sent.  
 Now the text **"CORECHANGE"** is sent. This informs the ESP that Picture-Data will be send at next.  
 **New Command Mode:**  
-If an XBM file is found the command **"CMDCOR,[Corename]"** is sent from the MiSTer to the ESP.  
+If an XBM/GSC file is found the command **"CMDCOR,[Corename]"** is sent from the MiSTer to the ESP.  
 This informs the ESP that Picture-Data will be send at next.  
   
-The command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` is used on the MiSTer to sent the Picture-Data to the ESP.  
-If no XBM file is found only the Corename is sent.  
+The command `tail -n +4 "${picturefolder}/${1}.xbm/gsc" | xxd -r -p > ${TTYDEV}` is used on the MiSTer to sent the Picture-Data to the ESP.  
+If no XBM/GSC file is found only the Corename is sent.  
 ▶️ You can use now the MiSTer's SMB Share to copy new Pictures to the MiSTer's Filesystem.  
 No need to modify the code or to remove the SD Card.  
 ▶️ With the new [USB-Version Installer/Updater](https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation) you can install and update the tty2oled Scripts and Pictures from the MiSTer's Script Menu.  
