@@ -61,7 +61,7 @@ With the SD Card it's easy to add or update the Pictures by adding or changing t
   
 ### Arduino (USB Version) 
 Github User **ojaksch** created an `tty2oled` version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
-I took the "Magic" out of his Version and added it to the SD-Version and the `tty2oled` Script.  
+I took the "Magic" out of his Version and added it to the SD-Version and the `tty2oled.sh` Script.  
 **Info:** All SD Stuff was removed from the USB-Version Sketch.  
 You need to copy the XBM Pictures to the MiSTer into the folder `/media/fat/tty2oled/pics/[XBM/GSC]`.  
 If the Corename has changed the `tty2oled.sh` script checks at first the folder `/media/fat/tty2oled/pics/[XBM/GSC] `.  
