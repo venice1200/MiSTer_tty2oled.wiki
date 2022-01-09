@@ -11,9 +11,7 @@
   
 2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9) or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
-3. The **Updater** asks an few questions which you can answer using a keyboard or a gamepad.  
- All needed Files and Pictures are downloaded to the right places and the correct permissions are set.
- After the content was downloaded and maybe the tty2oled fimware installed set your INI Options (see below) in `/media/fat/tty2oled/tty2oled-user.ini`.  
+3. The **Updater** asks an few questions which you can answer using a keyboard or a gamepad. All needed files and pictures are downloaded to the right places and the correct permissions are set. After the content was downloaded and maybe the tty2oled fimware installed set your INI Options (see below) in `/media/fat/tty2oled/tty2oled-user.ini`.  
   
 4. Setup your ESP  
   See [[Arduino IDE Settings|Arduino-Settings]] & [[Electrical|Electrical]] for more details.  
