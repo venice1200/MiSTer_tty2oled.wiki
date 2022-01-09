@@ -23,10 +23,10 @@ After copying the two scripts to the MiSTer make them executable using **chmod +
 The ini files must be copied to `/media/fat/tty2oled/`.  
 
 ### Pictures
-**tty2oled** need the pictures in **XBM** (B/W) **GSC** (16 Greyscale Level) Format.  
+**tty2oled** need pictures in **XBM** (B/W) or **GSC** (16 Greyscale Level) Format.  
 XBM's can be converted using Gimp (Export), Krita or ImageMagick `magick convert <source.ext> <target.xbm>`.   
 For creating GSC's see here https://github.com/venice1200/MiSTer_tty2oled/wiki/Build_GSC_Gimp .  
-The included XBM Pictures are converted to the size of 256x64 Pixel.  
+The included XBM and GSC Pictures are converted to 256x64 Pixel.  
 
 ### Installation  
 The very easiest way to do the **tty2oled** setup on your MiSTer is to use the **"Updater"**.  
