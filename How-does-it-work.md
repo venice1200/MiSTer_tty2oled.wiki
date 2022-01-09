@@ -57,7 +57,7 @@ The Arduino receives the transferred Corename and checks the SD Card for an corr
 If the file is found it's loaded and shown on the Display.  
 If the file **or** the SD card is not found just the Corename is shown as Text.  
 With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
-▶️ Just get all files from [XBM Folder](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Pictures/XBM) and copy them to your SD Card.  
+▶️ Just get all files from [XBM Folder](https://github.com/venice1200/MiSTer_tty2oled_Pictures/tree/main/Pictures/XBM) and copy them to your SD Card.  
   
 ### Arduino (USB Version) 
 Github User **ojaksch** created an **tty2oled** version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
@@ -77,13 +77,14 @@ Now the text **"CORECHANGE"** is sent. This informs the ESP that Picture-Data wi
 If an XBM/GSC file is found the command **"CMDCOR,[Corename]"** is sent from the MiSTer to the ESP.  
 This informs the ESP that Picture-Data will be send at next.  
   
-The command `tail -n +4 "${picturefolder}/${1}.xbm/gsc" | xxd -r -p > ${TTYDEV}` is used on the MiSTer to sent the Picture-Data to the ESP.  
-If no XBM/GSC file is found only the Corename is sent.  
+The command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` is used on the MiSTer to sent the Picture-Data to the ESP.  
+If no XBM file is found only the Corename is sent.  
 ▶️ You can use now the MiSTer's SMB Share to copy new Pictures to the MiSTer's Filesystem.  
 No need to modify the code or to remove the SD Card.  
 ▶️ With the new [USB-Version Installer/Updater](https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation) you can install and update the tty2oled Scripts and Pictures from the MiSTer's Script Menu.  
 The requirements for the XBM Pictures are the same as for the SD-Version.  
-  
+▶️ With an later Version we introduced GSC Pictures which allows the usage of 16 Greyscale Level Pictures.  
+See https://github.com/venice1200/MiSTer_tty2oled/wiki/Build_GSC_Gimp     
   
 **Core with Picture**  
 ![TGFX16](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/TGFX16.jpg?raw=true)
