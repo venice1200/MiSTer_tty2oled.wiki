@@ -1,16 +1,15 @@
 ## 💥 MiSTer Install & Update Script for the USB-Version 💥  
   
-🤘  ojaksch created **"The Updater"** for installation and updating tty2oled files and pictures 🤘  
+🤘  ojaksch created **The Updater** for installation and updating tty2oled files and pictures 🤘  
 ℹ️ With the new INI File (see below) you can use the Installer for all Versions (USB, SD/Standard).   
      
 ## Installation  
 1. At first run the command  
   `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
   from the MiSTer's command line (F9) or from an SSH Session to download the Main tty2oled update script to the MiSTer's Script Folder.  
-  🙂 **"update_all"** includes the Option (see Misc) to download our update Script as well 🙂.  
+  🙂 **"update_all"** includes the Option (Menu/Misc) to download the **Updater** as well 🙂.  
   
-2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9)  
-  or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
+2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9) or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
 3. After the content was downloaded, set your INI Options (see below) in `/media/fat/tty2oled/tty2oled-user.ini`  
   and run the installer again if you like to downloaded the Pictures.  
