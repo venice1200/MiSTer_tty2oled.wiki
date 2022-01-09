@@ -26,7 +26,6 @@
 The Updater Script using the INI File `/media/fat/tty2oled/tty2oled-user.ini`.  
 The INI File is downloaded by the new Main Installer Script automatically if you start it for the first time.  
 ℹ️ You will be asked what to do if an INI File update is available.  
-Update your Installer by **re-downloading** the Main updater (see Installation).  
 The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
   
 INI File User Options:  
