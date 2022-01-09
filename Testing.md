@@ -23,8 +23,6 @@ The following Text-Commands have special functions:
 | cls | Clear Display |
 | sorg | Show Display's Power-On Text |
 | bye | Show Sorgelig's Icon :smiley: |
-| MENU | Show MiSTer Logo (with randomly picked Effect, **SD Version only**)  |
-| MENU0..MENU11 | Show the MiSTer Logo with some Effect, **SD Version only** |  
   
 ![Open Serial Monitor](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/SerialMonitor_Open.png)  
 ![Use Serial Monitor](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/SerialMonitor_1.png)  
