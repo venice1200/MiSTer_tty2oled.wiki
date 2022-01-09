@@ -12,7 +12,7 @@
 2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9) or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
   
 3. After the content was downloaded, set your INI Options (see below) in `/media/fat/tty2oled/tty2oled-user.ini`  
-  and run the installer again if you like to downloaded the Pictures.  
+  and run the installer again if you like to download Pictures.  
   
 4. All needed Files and Pictures are downloaded to the right places and the correct permissions are set.  
   
