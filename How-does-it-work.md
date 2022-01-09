@@ -1,8 +1,8 @@
 ### MiSTer
 When the MiSTer boots up the script `S60tty2oled` is called from the MiSTer's Startup System.  
 This script does nothing more than calling the script `tty2oled.sh` in `/media/fat/tty2oled/` and sent it to the background,  
-but only if `tty2oled` is found and is executable.  
-The script `tty2oled` checks at first the system for the device `/dev/ttyUSB0`.  
+but only if `tty2oled.sh` is found and is executable.  
+The script `tty2oled.sh` checks at first the system for the device `/dev/ttyUSB0`.  
 If the device is not found the scripts ends here.  
 If the device is found the tty-device parameter are set with the [`stty`](https://man7.org/linux/man-pages/man1/stty.1.html) command.  
 Now the script sends an **First Transmission**.  
@@ -63,10 +63,10 @@ With the SD Card it's easy to add or update the Pictures by adding or changing t
 Github User **ojaksch** created an `tty2oled` version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
 I took the "Magic" out of his Version and added it to the SD-Version and the `tty2oled` Script.  
 **Info:** All SD Stuff was removed from the USB-Version Sketch.  
-You need to copy the XBM Pictures to the MiSTer into the folder `/media/fat/tty2oledpics`.  
-If the Corename has changed the `tty2oled` script checks at first the folder `/media/fat/tty2oledpics`.  
+You need to copy the XBM Pictures to the MiSTer into the folder `/media/fat/tty2oled/pics/[XBM/GSC]`.  
+If the Corename has changed the `tty2oled.sh` script checks at first the folder `/media/fat/tty2oled/pics/[XBM/GSC] `.  
 If the folder doesn't exist it's assumed that the SD-Version is used and only the Corename is sent.  
-If the folder exists the script searches for an corresponding XBM file in `/media/fat/tty2oledpics`.  
+If the folder exists the script searches for an corresponding GSC/XBM file in `/media/fat/tty2oled/pics/[XBM/GSC]`.  
 
 The next steps depends on which command mode is used.  
 **Old Command Mode:**  
