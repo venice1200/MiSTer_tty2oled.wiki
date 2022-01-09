@@ -2,8 +2,8 @@
 |:---|:---|:---|
 |update_tty2oled.sh|/media/fat/Scripts/|💥 The Main Installer/Updater Script 💥|
 |update_tty2oled_script.sh||Second-Phase Install/Update Script, is downloaded just in time|
-|tty2oled-user.ini|/media/fat/tty2oled/|User INI File with variables and options|
-|tty2oled-system.ini|/media/fat/tty2oled/|System INI File with variables and options|
+|tty2oled-user.ini|/media/fat/tty2oled/|INI File with User variables and options|
+|tty2oled-system.ini|/media/fat/tty2oled/|INI File with System variables, options and functions|
 |S60tty2oled [1]|/media/fat/tty2oled/|Starter Script|
 |tty2oled.sh [1]|/media/fat/tty2oled/|Communication Script MiSTer => tty2oled ESP|
 |MiSTer_SSD1322||[**Deprecated**] The Standard Arduino Project|
