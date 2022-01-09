@@ -18,8 +18,8 @@ The included XBM Pictures are converted to the size of 256x64 Pixel.
 The Arduino Code can be easily adapted to other Displays, Display-Libraries or Arduino's.  
 
 ### MiSTer  
-On the MiSTer you need two scripts and the INI File `tty2oled.ini`.  
-The first script `S60tty2oled` (in /mediafat/tty2oled/) is an starter script  
+On the MiSTer you need two scripts and the INI Files `tty2oled-user.ini` and `tty2oled-system.ini`.  
+The first script `S60tty2oled` (in /media/fat/tty2oled/) is an starter script  
 for the Daemon script `tty2oled.sh` (in /media/fat/tty2oled/) which handles  
 the communication to the Arduino via the USB-Serial **tty** device.  
 After copying the two scripts to the MiSTer make them executable using **chmod +x [scriptname]**.  
