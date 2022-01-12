@@ -1,5 +1,9 @@
 You will find all and some more Pictures here => https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
+rbz's Couch-Case 👍  
+rbz is the creator of the [i2c2oled and tty2oled picture viewer](https://venice1200.github.io/MiSTer_tty2oled_Pictures/).  
+![stefer09](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/rbz_couchcase_small.jpg)  
+  
 stefer09 new enclosure.  
 ![stefer09](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/stefer09-2_small.jpg)  
   
