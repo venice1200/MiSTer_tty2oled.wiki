@@ -8,7 +8,7 @@ Links to the **free** Rev1.2 Project files:
 [Gerber Files](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/Gerbers/d.ti_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.2_Gerber.zip) /
 [BOM](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.ti_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.2_BOM.zip) /
 [Schematics](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.ti_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.2.pdf) /
-[3D Model](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.ti_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.2.step) /
+[3D Model](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.ti_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Rev1.2.step)  
 [Assembly Instructions Rev1.1](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/KiCAD/d.ti_esp32_wroom_32d/tty2oled_esp32-wroom-32d_Assembly_Instructions.pdf)  
 ![d.ti v1.2](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_small_tty2oled_wroom_32d.jpg)  
   
