@@ -4,21 +4,21 @@
 ℹ️ With the new INI File (see below) you can use the Installer for all Versions (USB, SD/Standard).   
      
 ## Installation  
-1. At first run the command  
-  `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
-  from the MiSTer's command line (F9) or from an SSH Session to download the Main tty2oled update script to the MiSTer's Script Folder.  
-  🙂 **"update_all"** includes the Option (Menu/Misc) to download the **Updater** as well 🙂.  
-  
-2. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9) or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
-  
-3. The **Updater** asks an few questions which you can answer using a keyboard or a gamepad. All needed files and pictures are downloaded to the right places and the correct permissions are set. After the content was downloaded, and maybe the tty2oled fimware installed, set your INI Options (see below) in `/media/fat/tty2oled/tty2oled-user.ini`.  
-  
-4. Setup your ESP  
+1. Setup your ESP  
   See [[Arduino IDE Settings|Arduino-Settings]] & [[Electrical|Electrical]] for more details.  
   If you are new to Arduino check the [[Arduino HowTo for Windows|Arduino HowTo (Windows)]] as well.  
   See [[Testing|Testing]] for an "HowTo" test your Display from the Arduino IDE.  
   💥The Updater released at the 2021-11-26 is able to upload the firmware onto your tty2oled device.💥  
-    
+  
+2. Run the command  
+  `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/update_tty2oled.sh -O /media/fat/Scripts/update_tty2oled.sh`  
+  from the MiSTer's command line (F9) or from an SSH Session to download the Main tty2oled update script to the MiSTer's Script Folder.  
+  🙂 **"update_all"** includes the Option (Menu/Misc) to download the **Updater** as well 🙂.  
+  
+3. After the Script is downloaded, start it from the MiSTer's Script Menu, the MiSTer's command line (F9) or an SSH Session running the command `/media/fat/Scripts/update_tty2oled.sh`.  
+  
+4. The **Updater** asks an few questions which you can answer using a keyboard or a gamepad. All needed files and pictures are downloaded to the right places and the correct permissions are set. After the content was downloaded, and maybe the tty2oled fimware installed, set your INI Options (see below) in `/media/fat/tty2oled/tty2oled-user.ini`.  
+  
 5. Run the Updater from time to time to check for new pictures, script & tty2oled firmware updates.  
   
  
