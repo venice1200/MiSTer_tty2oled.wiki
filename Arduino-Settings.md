@@ -1,5 +1,5 @@
 I am using actually (09/2021) the Arduino v1.8.16 with the ESP32 Package v2.0.1.  
-See [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) for how to add ESP32 Support to your Arduino IDE.  
+See [Installation instructions using Arduino IDE Boards Manager](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html) for how to add ESP32 Support to your Arduino IDE.  
 
 ### Libraries for the new Greyscale Version (10/2021)  
 1) You need to add the [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) from Adafruit to your Arduino System.  
