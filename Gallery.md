@@ -1,6 +1,6 @@
 You will find all and some more Pictures here => https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
-d.ti Rev 1.2 ESP32 based PCB for an 3.12" OLED.  
+d.ti Rev 1.2 ESP32 based PCB for the SSD1322 OLED  
 Info: ESP32 Wroom 32D MCU, USB Socket at back side, SPI and I2C Sockets for your own Projects.  
 You can add: MIC184 Temperature Sensor, Buzzer, WS2812 LED and a Tilt Switch.  
 Links to the **free** Rev 1.2 Project files: 
@@ -12,8 +12,8 @@ Links to the **free** Rev 1.2 Project files:
 ![d.ti Rev1.2](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/d.ti_rev1.2_small.jpg)    
   
 rbz's Couch-Case 😃   
-rbz is the creator of the **fantastic** [i2c2oled and tty2oled picture viewer](https://venice1200.github.io/MiSTer_tty2oled_Pictures/).  
-![stefer09](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/rbz_couchcase_small.jpg)  
+rbz is the creator of the **great** [i2c2oled and tty2oled picture viewer](https://venice1200.github.io/MiSTer_tty2oled_Pictures/).  
+![rbz](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/rbz_couchcase_small.jpg)  
   
 stefer09 new enclosure.  
 ![stefer09](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/stefer09-2_small.jpg)  
