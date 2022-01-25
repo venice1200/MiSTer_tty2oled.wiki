@@ -1,5 +1,8 @@
 You will find all and some more Pictures here => https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
   
+Three of a kind...  
+![Three](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/ThreeColor_small.jpeg)  
+  
 d.ti Rev 1.2 ESP32 based PCB for the SSD1322 OLED  
 Info: ESP32 Wroom 32D MCU, USB Socket at back side, SPI and I2C Sockets for your own Projects.  
 You can add: MIC184 Temperature Sensor, Buzzer, WS2812 LED and a Tilt Switch.  
