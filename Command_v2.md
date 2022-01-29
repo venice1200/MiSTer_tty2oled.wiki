@@ -3,8 +3,8 @@ If normally a value is sent from the MiSTer to the Display it's the **Corename**
 To be able to send "other Data" to the Display we added the "Command Mode".  
 The "Command Mode" Command's can be used outside the tty2oled script as well (ssh,cli, Windows PowerShell).  
   
-The new Command Mode **don't need an leading "att"** to be sent. Every needed Parameter is included with the command.  
-The only Command which needs additional Data sent after the Command is the Command for **Corechange**.  
+The new Command Mode **don't need a leading "att"** to be sent. Every needed Parameter is included with the command.  
+The only Command which needs additional Data, sent after the Command himself, is the Command for **Corechange**.  
   
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
@@ -18,7 +18,7 @@ Example: echo "CMDAPD,llander" > /dev/ttyUSB0
   
 After this command was send to the Display, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
-❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred.  
+❗ This command is similar to "CMDCOR" but the picture is not shown, only transferred into the Display buffer.  
   
 ### Command "CMDBYE"  
 Show Sorgelig's Cat Icon 😄.  
@@ -31,7 +31,7 @@ Command: echo "CMDCLS" > /dev/ttyUSB[x]
 Example: echo "CMDCLS" > /dev/ttyUSB0  
   
 ### Command "CMDCLST"  
-Clear/Color the Display with Transition.  
+Clear/Fill the Display with Transition.  
 Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
@@ -39,7 +39,7 @@ Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]
 | c | Grayscale Color Level 0=Black...15=Full Color |  
 
 Examples:  
-Color the Display with Transition 19: echo "CMDCLST,19,13" > /dev/ttyUSB0  
+Fill the Display with Transition 19 and Color Level 13: echo "CMDCLST,19,13" > /dev/ttyUSB0  
 Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0  
   
 Info:  
@@ -162,11 +162,11 @@ Command: echo "CMDHWINF" > /dev/ttyUSB[x]
 Example: echo "CMDHWINF" > /dev/ttyUSB0  
 You should receive something similar to `"HWESP32DE;211107;"`  
   
-### Command "CMDPFREQ"  
+### Command "CMDPFREQ" (testing)  
 Only for DTI Boards (up from Version 1.2).  
 WIP  
   
-### Command "CMDPLED"  
+### Command "CMDPLED" (testing)  
 Only for DTI Boards (up from Version 1.2).  
 Switch the Power Control LED on d.ti Board on/off  
 Command: echo "CMDPLED,x" > /dev/ttyUSB[x]  
@@ -178,7 +178,7 @@ Examples
 Power on Power Control LED's: echo "CMDPLED,1" > /dev/ttyUSB0  
 Power off Power Control LED's: echo "CMDPLED,0" > /dev/ttyUSB0  
   
-### Command "CMDPTONE"  
+### Command "CMDPTONE" (testing)  
 Only for DTI Boards (up from Version 1.2).  
 WIP  
   
@@ -295,7 +295,7 @@ MIC184 Datasheet: https://ww1.microchip.com/downloads/en/DeviceDoc/MIC184-Local-
 ### Command "CMDULED"  
 Only for DTI Boards.  
 Switch User LED on d.ti Board on/off (Board Version 1.1).  
-Switch User RGB LED off or on with Color (up from Board Version 1.2).  
+Switch User RGB LED off or on with Color (up from Board Version 1.2). (testing)  
 Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
