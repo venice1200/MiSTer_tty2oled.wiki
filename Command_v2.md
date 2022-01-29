@@ -36,19 +36,26 @@ Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]
 | Parameter | Function |  
 |:---:|:---|  
 | t | Picture Transition |  
-| c | Grayscale Draw Color 0=Black...15=Full Color |  
+| c | Grayscale Color Level 0=Black...15=Full Color |  
 
 Examples:  
 Color the Display with Transition 19: echo "CMDCLST,19,13" > /dev/ttyUSB0  
 Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0  
+  
+Info:  
 If **"t"** is set to **-1** the transition will be chosen randomly.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
 ### Command "CMDCLSWU" (testing) 
-Clear the Display without Update.  
+Clear the internal Display Buffer without Updating the Display's Content.  
 Command: echo "CMDCLSWU" > /dev/ttyUSB[x]  
 Example: echo "CMDCLSWU" > /dev/ttyUSB0  
   
+Info  
+Use this command for Background Operation without changing the Display content.  
+Clear the screen Buffer and draw some other hidden Text or Geometrics and shown  
+them together using the Command "CMDDUPD".  
+   
 ### Command "CMDCON"  
 Set Display Contrast.  
 Command: echo "CMDCON,c" > /dev/ttyUSB[x]  
@@ -56,10 +63,11 @@ Command: echo "CMDCON,c" > /dev/ttyUSB[x]
 |:---:|:---|  
 | c | Contrast Value 0..255 |  
   
-Set Contrast to 100: echo "CMDCON,100" > /dev/ttyUSB0  
+Example, set Contrast to 100: echo "CMDCON,100" > /dev/ttyUSB0  
   
 ### Command "CMDCOR"  
-Command to announce Corechange. New Picture Data will be send after this Command.  
+Command to announce Corechange.  
+New Picture Data must be send after this Command.  
 After the Data are sent, the Picture will be shown.  
 This Command has the optional Transition Effect Parameter **t**.  
 Command: echo "CMDCOR,[Corename]" > /dev/ttyUSB[x]  
@@ -70,11 +78,12 @@ Command: echo "CMDCOR,[Corename],t" > /dev/ttyUSB[x]
 | t | Transition Effect (Optional) |  
 
 Examples:  
-Without Parameter:echo "CMDCOR,llander" > /dev/ttyUSB0  
+Without Parameter: echo "CMDCOR,llander" > /dev/ttyUSB0  
 With Effect Parameter: echo "CMDCOR,llander,19" > /dev/ttyUSB0  
 If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
-
+  
+Info:  
 After this command was send from the tty2oled Daemon, Picture Data must be sent  
 using this **bash** command: `tail -n +4 "${picturefolder}/${corename}.[xbm|gsc]" | xxd -r -p > ${TTYDEV}`.  
 ❗ This command is similar to "CMDAPD" but here the picture is shown. 
@@ -165,6 +174,10 @@ Command: echo "CMDPLED,x" > /dev/ttyUSB[x]
 |:---:|:---|  
 | x | 0=LED off, 1=LED on |  
 
+Examples  
+Power on Power Control LED's: echo "CMDPLED,1" > /dev/ttyUSB0  
+Power off Power Control LED's: echo "CMDPLED,0" > /dev/ttyUSB0  
+  
 ### Command "CMDPTONE"  
 Only for DTI Boards (up from Version 1.2).  
 WIP  
@@ -181,8 +194,8 @@ Command: echo "CMDROT,r"
 |:---:|:---|  
 | r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
   
-Example: echo "CMDROT,1"  
-  
+Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
+ 
 ### Command "CMDSNAM"  
 Show actual loaded Corename on Display.  
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
@@ -207,12 +220,13 @@ Command: echo "CMDSPIC,t" > /dev/ttyUSB[x]
 Examples:  
 echo "CMDSPIC" > /dev/ttyUSB0  
 echo "CMDSPIC,19" > /dev/ttyUSB0  
+Info:  
 If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
 ### Command "CMDSTEMP"  
 Only for DTI Boards.  
-Shows and refresh regulary the actual MIC145 Sensor Temperature.  
+Shows and refresh regulary the actual MIC145 Sensor Temperature on the Display Screen.  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
   
@@ -233,10 +247,11 @@ Command: echo "CMDTXT,f,c,b,x,y,[Text]" > /dev/ttyUSB[x]
 | y | Text-Output Y-Position 0..63 (SSD1322 Display) |  
 | [Text] | Text to write on tty2oled |  
   
+Examples:
 Write with "Full" Color: echo "CMDTXT,1,15,0,50,30,Hello World" > /dev/ttyUSB0  
 Write (overwrite) with "Black" Color: echo "CMDTXT,1,0,0,50,30,Hello World" > /dev/ttyUSB0  
 Write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
-Show Temperature (DTI Board): echo "CMDTXT,101,15,0,50,30,TEP184" > /dev/ttyUSB0 [**]  
+Show Temperature (DTI Board): echo "CMDTXT,1,15,0,50,30,TEP184" > /dev/ttyUSB0 [**]  
   
 ❗ The text starts at the bottom left of the pixel grid coordinates.  
   
@@ -263,15 +278,19 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 
 ### Command "CMDTZONE"    
 Only for DTI Boards.  
-Switch Temperatur Sensor Zone to internal/external  
+Switch Temperatur Sensor Zone to internal/external.  
 Command: echo "CMDTZONE,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
 | x | 0=internal Zone, 1=external Zone |  
   
+Examples:  
+Set Sensor to external Zone: echo "CMDTZONE,1" > /dev/ttyUSB0  
+Set Sensor to internal Zone: echo "CMDTZONE,0" > /dev/ttyUSB0  
+  
 **Info**  
 If you want to use the external Zone, you need an external PNP Transitor, like the MMBT3906, as Sensor.  
-Double check the MIC184 Manual.  
+MIC184 Datasheet: https://ww1.microchip.com/downloads/en/DeviceDoc/MIC184-Local-Remote-Thermal-Supervisor-DS20006457A.pdf  
   
 ### Command "CMDULED"  
 Only for DTI Boards.  
@@ -283,6 +302,7 @@ Command: echo "CMDULED,x" > /dev/ttyUSB[x]
 | x | 0=LED off, 1=LED on (d.ti Board 1.1) |  
 | x | 0=WS2812B LED off, 1..255=WS2812B LED Color (d.ti Board 1.2) |  
   
+Examples:
 Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
 Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0  
 Switch WS2812B LED on (Red): echo "CMDULED,1" > /dev/ttyUSB0  
@@ -292,7 +312,7 @@ Switch WS2812B LED on (BLue): echo "CMDULED,150" > /dev/ttyUSB0
 Switch WS2812B LED on (Red): echo "CMDULED,250" > /dev/ttyUSB0  
 Switch WS2812B LED off: echo "CMDULED,0" > /dev/ttyUSB0  
   
-**Info**  
+Info:  
 The **HSV** Color Model is used for the WS2812B RGB LED. 
 **S**aturation and **V**alue are fixed set to 255.  
 **H**ue is the Command Parameter in the range 1..255.   
