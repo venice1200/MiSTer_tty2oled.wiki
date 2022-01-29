@@ -270,7 +270,8 @@ Command: echo "CMDTZONE,x" > /dev/ttyUSB[x]
 | x | 0=internal Zone, 1=external Zone |  
   
 **Info**  
-If you want to use the external Zone, you need an external PNP Transitor as Sensor.  
+If you want to use the external Zone, you need an external PNP Transitor, like the MMBT3906, as Sensor.  
+Double check the MIC184 Manual.  
   
 ### Command "CMDULED"  
 Only for DTI Boards.  
