@@ -103,6 +103,9 @@ Update Display Content (write Display Buffer to Display Screen).
 Command: echo "CMDDUPD" > /dev/ttyUSB[x]  
 Example: echo "CMDDUPD" > /dev/ttyUSB0  
   
+Info:
+Show hidden drawn Text or Geometrics.    
+  
 ### Command "CMDENOTA"  
 Enable Over The Air (OTA) Update on the ESP32 for the Upload of an new Arduino Program via Wireless Network.  
 Command: echo "CMDENOTA" > /dev/ttyUSB[x]  
