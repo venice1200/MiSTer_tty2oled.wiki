@@ -153,6 +153,22 @@ Command: echo "CMDHWINF" > /dev/ttyUSB[x]
 Example: echo "CMDHWINF" > /dev/ttyUSB0  
 You should receive something similar to `"HWESP32DE;211107;"`  
   
+### Command "CMDPFREQ"  
+Only for DTI Boards (up from Version 1.2).  
+WIP  
+  
+### Command "CMDPLED"  
+Only for DTI Boards (up from Version 1.2).  
+Switch the Power Control LED on d.ti Board on/off  
+Command: echo "CMDPLED,x" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| x | 0=LED off, 1=LED on |  
+
+### Command "CMDPTONE"  
+Only for DTI Boards (up from Version 1.2).  
+WIP  
+  
 ### Command "CMDRESET"  
 Reboot/Reset ESP32.  
 Command: echo "CMDRESET" > /dev/ttyUSB[x]  
@@ -248,7 +264,7 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 ### Command "CMDULED"  
 Only for DTI Boards.  
 Switch User LED on d.ti Board on/off (Board Version 1.1).  
-Switch User LED off or on with Color (Board Version 1.2).  
+Switch User RGB LED off or on with Color (up from Board Version 1.2).  
 Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
@@ -265,7 +281,7 @@ Switch WS2812B LED on (Red): echo "CMDULED,250" > /dev/ttyUSB0
 Switch WS2812B LED off: echo "CMDULED,0" > /dev/ttyUSB0  
   
 **Info**  
-The **HSV** Color Model is used. 
+The **HSV** Color Model is used for the WS2812B RGB LED. 
 **S**aturation and **V**alue are fixed set to 255.  
 **H**ue is the Command Parameter in the range 1..255.   
 See: https://github.com/FastLED/FastLED/wiki/FastLED-HSV-Colors  
