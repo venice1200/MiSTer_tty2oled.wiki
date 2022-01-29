@@ -195,8 +195,8 @@ If **t** is not given or set to **-1** the Transition Effect is randomly chosen.
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
 ### Command "CMDSTEMP"  
-Only for DTI Boards, needs enabled **XDTI** Option/Board.  
-Shows and refresh the actual MIC145 Sensor Temperature.  
+Only for DTI Boards.  
+Shows and refresh regulary the actual MIC145 Sensor Temperature.  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
   
@@ -246,15 +246,29 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 | 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font |  
 
 ### Command "CMDULED"  
-Only for DTI Boards, needs enabled **XDTI** Option/Board.  
-Switch User LED on d.ti Board on/off.  
+Only for DTI Boards.  
+Switch User LED on d.ti Board on/off (Board Version 1.1).  
+Switch User LED off or on with Color (Board Version 1.2).  
 Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| x | 0=off, 1=on |  
+| x | 0=LED off, 1=LED on (d.ti Board 1.1) |  
+| x | 0=WS2812B LED off, 1..255=WS2812B LED Color (d.ti Board 1.2) |  
   
 Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
 Switch LED off: echo "CMDULED,0" > /dev/ttyUSB0  
+Switch WS2812B LED on (Red): echo "CMDULED,1" > /dev/ttyUSB0  
+Switch WS2812B LED on (Yellow): echo "CMDULED,50" > /dev/ttyUSB0  
+Switch WS2812B LED on (Green): echo "CMDULED,100" > /dev/ttyUSB0  
+Switch WS2812B LED on (BLue): echo "CMDULED,150" > /dev/ttyUSB0  
+Switch WS2812B LED on (Red): echo "CMDULED,250" > /dev/ttyUSB0  
+Switch WS2812B LED off: echo "CMDULED,0" > /dev/ttyUSB0  
+  
+**Info**  
+The **HSV** Color Model is used. 
+**S**aturation and **V**alue are fixed set to 255.  
+**H**ue is the Command Parameter in the range 1..255.   
+See: https://github.com/FastLED/FastLED/wiki/FastLED-HSV-Colors  
   
 ### Transition Effect List  
 |Effect No.|Effect|
