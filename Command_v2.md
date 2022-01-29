@@ -51,7 +51,7 @@ Clear the internal Display Buffer without Updating the Display's Content.
 Command: echo "CMDCLSWU" > /dev/ttyUSB[x]  
 Example: echo "CMDCLSWU" > /dev/ttyUSB0  
   
-Info  
+Info:  
 Use this command for Background Operation without changing the Display content.  
 Clear the screen Buffer and draw some other hidden Text or Geometrics and shown  
 them together using the Command "CMDDUPD".  
