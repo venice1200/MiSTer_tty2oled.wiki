@@ -261,6 +261,17 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 | 7/default | u8g2_font_tenfatguys_tr | 10 Pixel Font used if Corename is shown as Text |
 | 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font |  
 
+### Command "CMDTZONE"    
+Only for DTI Boards.  
+Switch Temperatur Sensor Zone to internal/external  
+Command: echo "CMDTZONE,x" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| x | 0=internal Zone, 1=external Zone |  
+  
+**Info**  
+If you want to use the external Zone, you need an external PNP Transitor as Sensor.  
+  
 ### Command "CMDULED"  
 Only for DTI Boards.  
 Switch User LED on d.ti Board on/off (Board Version 1.1).  
