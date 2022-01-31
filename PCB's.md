@@ -19,4 +19,6 @@ ESP8266 (NodeMCU) **(board functionality confirmed)**
   
 ESP8266 (NodeMCU) PCB by OnCor (Gerber Files)  
 https://github.com/MiSTerConsoles/NodeMCU-to-OLED-Adapter  
+and a matching 3D-Case  
+https://www.prusaprinters.org/prints/127410-mister-consoles-adapter-case-for-tty2oled  
   
