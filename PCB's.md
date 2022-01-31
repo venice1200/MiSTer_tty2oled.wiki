@@ -15,3 +15,8 @@ Use the solder bridges on **BOT** for Lolin32 **(board functionality confirmed)*
   
 ESP8266 (NodeMCU) **(board functionality confirmed)**  
 ![esp8266 NodeMCU v3](https://github.com/venice1200/MiSTer_tty2oled/blob/main/PCBs_and_Cases/tty2oled_esp8266-NodeMCU_v3_board.png)  
+  
+  
+ESP8266 (NodeMCU) PCB by OnCor (Gerber Files)  
+![NodeMCU by OnCor](https://github.com/MiSTerConsoles/NodeMCU-to-OLED-Adapter)  
+  
