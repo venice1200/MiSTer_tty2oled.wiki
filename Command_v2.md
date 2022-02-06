@@ -202,15 +202,17 @@ Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0
 ### Command "CMDSAVER" (testing)    
 Disable or enable the little ScreenSaver function.  
 You can configure the used greyscale level and the re-draw-interval (in seconds).  
-Command: echo "CMDSAVER,m,i" > /dev/ttyUSB[x]  
+Command: echo "CMDSAVER,m,i,l" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
 | m | Mode/Color: 0=ScreenSaver off, 1..15 used Greyscale Level |  
 | i | Interval: 10..600 [seconds]|  
+| l | Logo-Time: 10..600 [seconds]|  
 
 Examples:  
-Disable ScreenSaver: echo "CMDSAVER,0,60" > /dev/ttyUSB0  
-Enable ScreenSaver: echo "CMDSAVER,1,60" > /dev/ttyUSB0  
+Disable ScreenSaver: echo "CMDSAVER,0,0,0" > /dev/ttyUSB0  
+Enable ScreenSaver after showing the Logo for 120 seconds with the interval of 10 seconds  
+and Color-Level 1: echo "CMDSAVER,1,10,120" > /dev/ttyUSB0  
   
 ### Command "CMDSNAM"  
 Show actual loaded Corename on Display.  
