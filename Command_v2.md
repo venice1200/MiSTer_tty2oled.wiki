@@ -198,7 +198,20 @@ Command: echo "CMDROT,r"
 | r | Display Rotation: 0 =Disabled (default), 1 =Enable 180 degree Rotation |  
   
 Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
- 
+  
+### Command "CMDSAVER" (testing)    
+Disable or enable the little ScreenSaver function.  
+You can configure the used greyscale level and the re-draw-interval (in seconds).  
+Command: echo "CMDSAVER,m,i" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| m | Mode/Color: 0=ScreenSaver off, 1..15 used Greyscale Level |  
+| i | Interval: 10..600 [seconds]|  
+
+Examples:  
+Disable ScreenSaver: echo "CMDSAVER,0,60" > /dev/ttyUSB0  
+Enable ScreenSaver: echo "CMDSAVER,1,60" > /dev/ttyUSB0  
+  
 ### Command "CMDSNAM"  
 Show actual loaded Corename on Display.  
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
@@ -302,8 +315,8 @@ Switch User RGB LED off or on with Color (up from Board Version 1.2). (testing)
 Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| x | 0=LED off, 1=LED on (d.ti Board 1.1) |  
-| x | 0=WS2812B LED off, 1..255=WS2812B LED Color (d.ti Board 1.2) |  
+| x | d.ti Board 1.1: 0=LED off, 1=LED on |  
+| x | d.ti Board 1.2: 0=WS2812B LED off, 1..255=WS2812B LED Color |  
   
 Examples:
 Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
