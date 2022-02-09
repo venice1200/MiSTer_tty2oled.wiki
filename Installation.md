@@ -23,10 +23,10 @@
   
  
 ## INI File
-The **Updater** Script using the INI File `/media/fat/tty2oled/tty2oled-user.ini`.  
-The INI File is downloaded by the new Main Installer Script automatically if you start it for the first time.  
+The **Updater** Script uses the INI File `/media/fat/tty2oled/tty2oled-user.ini`.  
+The INI File is downloaded by the Updater/Installer Script automatically if you start it for the first time.  
 ℹ️ You will be asked what to do if an INI File update is available.  
-The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
+The File contains variables and options.  
   
 INI File User Options:  
 * Option `TTYDEV="/dev/ttyXXX`  
