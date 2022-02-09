@@ -77,7 +77,7 @@ INI File User Options:
   This option let's you stay at your actual firmware version.  
   
 * Option `SCREENSAVER="yes/no"` (INI v2.0)  
-  Set to `yes` if you want to enable the tty2oled ScreenSaver  
+  Set to `yes` if you want to enable the tty2oled ScreenSaver.  
   Set to `no` for no ScreenSaver functionality  **<= default**  
   The Core-Logo is shown for the Time of the Value `SCREENSAVER_START` and then 
   the ScreenSaver Logo is jumping around with the Interval of `SCREENSAVER_IVAL`.  
@@ -92,9 +92,9 @@ INI File User Options:
   Set the ScreenSaver Start-Time, Value from 10 to 600 (in Seconds) **<= default:60**  
   
 * **OPTIONAL Option** `TTY2OLED_FW_TESTING="yes/no"` (INI v1.9)  
-  You need to add this Variable **manually** to `/media/fat/tty2oled/tty2oled-user.ini`.  
-  Set to `yes` if you want to enable the **Testing Firmware** for your tty2oled device  
-  Set to `no` for stable firmware  
+  You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini`!  
+  Set to `yes` if you want to enable the **Testing Firmware** for your tty2oled device.  
+  Set to `no` for stable firmware.  
   ❗ **Be aware, the testing firmware can be unstable!** ❗   
   
 ## Report Problems  
