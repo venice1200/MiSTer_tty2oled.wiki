@@ -46,7 +46,7 @@ Info:
 If **"t"** is set to **-1** the transition will be chosen randomly.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
-### Command "CMDCLSWU" (testing) 
+### Command "CMDCLSWU" 
 Clear the internal Display Buffer without Updating the Display's Content.  
 Command: echo "CMDCLSWU" > /dev/ttyUSB[x]  
 Example: echo "CMDCLSWU" > /dev/ttyUSB0  
@@ -199,7 +199,7 @@ Command: echo "CMDROT,r"
   
 Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
   
-### Command "CMDSAVER" (testing)    
+### Command "CMDSAVER"    
 Disable or enable the little ScreenSaver function.  
 You can configure the used greyscale level and the re-draw-interval (in seconds).  
 Command: echo "CMDSAVER,m,i,l" > /dev/ttyUSB[x]  
