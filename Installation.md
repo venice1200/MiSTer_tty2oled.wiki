@@ -29,69 +29,69 @@ The INI File is downloaded by the new Main Installer Script automatically if you
 The File contains variables and options. Mainly for the different scripts to use the same variables for path handling. 
   
 INI File User Options:  
-* Option `TTYDEV`  
+* Option `TTYDEV="/dev/ttyXXX`  
   This is the communication Interface used by the MiSTer.  
   Set to `TTYDEV="/dev/ttyUSBx"` if your Microcontroller uses a CP210x USB-Serial Chip **<= default**  
   Set to `TTYDEV="/dev/ttyACMx"` if your Microcontroller uses a CH34x or CH9102 USB-Serial Chip  
   
-* Option `USBMODE`  
+* Option `USBMODE="yes/no"`  
   Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer) **<= default**  
   Set to `no` for all other Versions (SD/Standard, Pictures have to be organized by yourself)  
   
-* Option `OVERWRITE_PICTURE` (renamed from "OVERWRITE")  
+* Option `OVERWRITE_PICTURE="yes/no"` (renamed from "OVERWRITE")  
   Set to `yes` and old pictures will be overwritten with new ones **<= default**  
   Set to `no` and old pictures will not be overwritten  
   
-* Option `USE_TEXT_PICTURE` (INI v1.1)  
+* Option `USE_TEXT_PICTURE="yes/no"` (INI v1.1)  
   Set to `yes` for downloading Text-Based Pictures  
   Set to `no` for skipping the download of Text-Based Pictures **<= default**  
   
-* Option `CONTRAST` (INI v1.2)  
+* Option `CONTRAST="0..255"` (INI v1.2)  
   Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 100**  
   
-* Option `USE_US_PICTURE` (INI v1.3)  
+* Option `USE_US_PICTURE="yes/no"` (INI v1.3)  
   Set to `yes` for downloading US Pictures  
   Set to `no` for skipping the download of US Pictures **<= default**  
   
-* Option `ROTATE` (INI v1.4)  
+* Option `ROTATE="yes/no"` (INI v1.4)  
   Set to `yes` for Display Rotation by 180 degress  
   Set to `no` for no Rotation **<= default**  
   
-* Option `SCRIPT_UPDATE` (INI v1.4)  
+* Option `SCRIPT_UPDATE="yes/no"` (INI v1.4)  
   Set to `yes` if you want to enable updates of the tty2oled scripts done by the **"Updater"** **<= default**  
   Set to `no` for no script updates  
   This option let's you stay at your actual script version.  
   An script update may need your ESP to be updated as well.  
   
-* Option `USE_GSC_PICTURE` (INI v1.8)  
+* Option `USE_GSC_PICTURE="yes/no"` (INI v1.8)  
   Set to `yes` if you want to use the Grayscale Version of the Pictures **<= default**  
   Set to `no` for no Greyscale Pictures usage  
   
-* Option `USE_RANDOM_ALT` (INI v1.8)  
+* Option `USE_RANDOM_ALT="yes/no"` (INI v1.8)  
   Set to `yes` and there're xxx_alt* pictures, they'll be diced **<= default**  
   Set to `no` for no xxx_alt* Picture Support  
   
-* Option `TTY2OLED_UPDATE` (INI v1.9)  
+* Option `TTY2OLED_UPDATE="yes/no"` (INI v1.9)  
   Set to `yes` if you want to enable updates of the tty2oled firmware done by the **"Updater"** **<= default**  
   Set to `no` for no firmware updates  
   This option let's you stay at your actual firmware version.  
   
-* Option `SCREENSAVER` (INI v2.0)  
+* Option `SCREENSAVER="yes/no"` (INI v2.0)  
   Set to `yes` if you want to enable the tty2oled ScreenSaver  
   Set to `no` for no ScreenSaver functionality  **<= default**  
   The Core-Logo is shown for the Time of the Value `SCREENSAVER_START` and then 
   the ScreenSaver Logo is jumping around with the Interval of `SCREENSAVER_IVAL`.  
   
-* Option `SCREENSAVER_LEVEL` (INI v2.0)  
+* Option `SCREENSAVER_LEVEL="1..15"` (INI v2.0)  
   Set the ScreenSaver Color-Level, Value from 1 to 15 **<= default:1**   
   
-* Option `SCREENSAVER_IVAL` (INI v2.0)  
+* Option `SCREENSAVER_IVAL="10..600"` (INI v2.0)  
   Set the ScreenSaver Jumping-Interval, Value from 10 to 600 (in Seconds) **<= default:10**  
   
-* Option `SCREENSAVER_START` (INI v2.0)  
+* Option `SCREENSAVER_START="10..600"` (INI v2.0)  
   Set the ScreenSaver Start-Time, Value from 10 to 600 (in Seconds) **<= default:60**  
   
-* **OPTIONAL Option** `TTY2OLED_FW_TESTING` (INI v1.9)  
+* **OPTIONAL Option** `TTY2OLED_FW_TESTING="yes/no"` (INI v1.9)  
   You need to add this Variable **manually** to `/media/fat/tty2oled/tty2oled-user.ini`.  
   Set to `yes` if you want to enable the **Testing Firmware** for your tty2oled device  
   Set to `no` for stable firmware  
