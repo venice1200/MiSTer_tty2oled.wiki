@@ -47,7 +47,8 @@ INI File User Options:
   Set to `no` for skipping the download of Text-Based Pictures **<= default**  
   
 * Option `CONTRAST="0..255"` (INI v1.2)  
-  Set your Display's Contrast Value from "0..255" for USB and SD Version **<= default: 100**  
+  Set your Display's Contrast.  
+  Value from "0..255" for USB and SD Version **<= default: 100**  
   
 * Option `USE_US_PICTURE="yes/no"` (INI v1.3)  
   Set to `yes` for downloading US Pictures  
@@ -83,13 +84,16 @@ INI File User Options:
   the ScreenSaver Logo is jumping around with the Interval of `SCREENSAVER_IVAL`.  
   
 * Option `SCREENSAVER_LEVEL="1..15"` (INI v2.0)  
-  Set the ScreenSaver Color-Level, Value from 1 to 15 **<= default:1**   
+  Set the ScreenSaver Color-Level. 
+  Value from 1 to 15 **<= default:1**   
   
 * Option `SCREENSAVER_IVAL="10..600"` (INI v2.0)  
-  Set the ScreenSaver Jumping-Interval, Value from 10 to 600 (in Seconds) **<= default:10**  
+  Set the ScreenSaver Jumping-Interval.  
+  Value from 10 to 600 (in Seconds) **<= default:10**  
   
 * Option `SCREENSAVER_START="10..600"` (INI v2.0)  
-  Set the ScreenSaver Start-Time, Value from 10 to 600 (in Seconds) **<= default:60**  
+  Set the ScreenSaver Start-Time. 
+  Value from 10 to 600 (in Seconds) **<= default:60**  
   
 * **OPTIONAL Option** `TTY2OLED_FW_TESTING="yes/no"` (INI v1.9)  
   You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini`!  
