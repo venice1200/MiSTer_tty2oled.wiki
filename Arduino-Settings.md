@@ -13,7 +13,9 @@ Use the Link https://github.com/venice1200/SSD1322_for_Adafruit_GFX/releases and
 Unpack the ZIP content to your Arduino Library folder.
 5) If you use the TTGO-T8 or d.ti Board you need to add **manually** the Library for the MIC184 Temperature Sensor.  
 Use the Link https://github.com/venice1200/MIC184_Temperature_Sensor/releases and Download the latest "Release".    
-Unpack the ZIP content to your Arduino Library folder.
+Unpack the ZIP content to your Arduino Library folder.  
+6) If you use the TTGO-T8 or d.ti Board you need to add the [FastLED Library ](https://github.com/FastLED/FastLED) to your Arduino System.  
+Use the Arduino IDE Library Manager (Sketch > Include Library > Manage Libraries) and search for **FastLed**.  
   
 ### Libraries for the old Monochrome Version  
 You need to add the [U8g2 Library](https://github.com/olikraus/u8g2) from Oli Kraus to your Arduino System.  
