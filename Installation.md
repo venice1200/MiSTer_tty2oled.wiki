@@ -92,7 +92,7 @@ System/User INI File Options:
   
 * Option `SCREENSAVER_IVAL="5..600"` (INI v2.0)  
   Set the ScreenSaver Jumping-Interval.  
-  Value from 10 to 600 (in Seconds) **<= default:10**  
+  Value from 5 to 600 (in Seconds) **<= default:10**  
   
 * Option `SCREENSAVER_START="10..600"` (INI v2.0)  
   Set the ScreenSaver Start-Time. 
