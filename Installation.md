@@ -29,7 +29,7 @@ The INI File contains variables and options.
 
 **Waiting for release:**  
 If you want to **override** the default values (see below Options) in `/media/fat/tty2oled/tty2oled-system.ini`  
-add and set you preferred value into `/media/fat/tty2oled/tty2oled-user.ini`.  
+add and set you preferred value into the file `/media/fat/tty2oled/tty2oled-user.ini`.  
   
 System/User INI File Options:  
 * Option `TTYDEV="/dev/ttyXXX`  
