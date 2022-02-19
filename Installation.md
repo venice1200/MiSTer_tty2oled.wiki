@@ -23,12 +23,14 @@
   
  
 ## INI File
-The **Updater** Script uses the INI File `/media/fat/tty2oled/tty2oled-user.ini`.  
+The **Updater** Script uses the INI File `/media/fat/tty2oled/tty2oled-system.ini`.  
 The INI File is downloaded by the Updater/Installer Script automatically if you start it for the first time.  
-ℹ️ You will be asked what to do if an INI File update is available.  
-The File contains variables and options.  
+**Wait for release** If you want to **override** the default values (see below Options) in `/media/fat/tty2oled/tty2oled-system.ini`  
+add and set you preferred value into `/media/fat/tty2oled/tty2oled-user.ini`.  
   
-INI File User Options:  
+The INI File contains variables and options.  
+  
+System/User INI File Options:  
 * Option `TTYDEV="/dev/ttyXXX`  
   This is the communication Interface used by the MiSTer.  
   Set to `TTYDEV="/dev/ttyUSBx"` if your Microcontroller uses a CP210x USB-Serial Chip **<= default**  
