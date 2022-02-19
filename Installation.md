@@ -87,7 +87,7 @@ INI File User Options:
   Set the ScreenSaver Color-Level. 
   Value from 1 to 15 **<= default:1**   
   
-* Option `SCREENSAVER_IVAL="10..600"` (INI v2.0)  
+* Option `SCREENSAVER_IVAL="5..600"` (INI v2.0)  
   Set the ScreenSaver Jumping-Interval.  
   Value from 10 to 600 (in Seconds) **<= default:10**  
   
