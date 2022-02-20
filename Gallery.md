@@ -1,5 +1,3 @@
-You will find all and some more Pictures here => https://misterfpga.org/viewtopic.php?f=9&t=1887 .  
-  
 Three of a kind...  
 ![Three](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/ThreeColor_small.jpeg)  
   
