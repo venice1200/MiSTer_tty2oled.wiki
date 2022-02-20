@@ -11,6 +11,13 @@ We moved the files to another location which fixes the issue.
   
 ***
 ### Updates  
+**2022-02-10/19**  
+💥 tty2oled **"ScreenSaver-Update"** 💥  
+https://misterfpga.org/viewtopic.php?p=43804#p43804  
+  
+**2021-12/2022-01**  
+Some Command Update Releases  
+  
 **2021-11-30**  
 💥 The **pixviewer** 💥 by mr-fitzie  
 https://venice1200.github.io/MiSTer_tty2oled_Pictures/#  
