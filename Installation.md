@@ -27,9 +27,8 @@ The **Updater** Script uses the INI File `/media/fat/tty2oled/tty2oled-system.in
 The INI File is downloaded by the Updater/Installer Script automatically if you start it for the first time.  
 The INI File contains variables and options.  
 
-**Waiting for release:**  
-If you want to **override** the default values (see below Options) in `/media/fat/tty2oled/tty2oled-system.ini`  
-add and set you preferred value into the file `/media/fat/tty2oled/tty2oled-user.ini`.  
+If you want to **override** the default values (see below Options) in `/media/fat/tty2oled/tty2oled-system.ini`,  
+add and set your preferred options and values into the file `/media/fat/tty2oled/tty2oled-user.ini`.  
   
 System/User INI File Options:  
 * Option `TTYDEV="/dev/ttyXXX`  
