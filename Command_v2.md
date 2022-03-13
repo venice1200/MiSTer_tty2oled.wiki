@@ -10,7 +10,7 @@ The only Command which needs additional Data, sent after the Command himself, is
   
 For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.  
   
-**All Commands:**  
+**All Commands (Details below):**  
 |Command|Function|
 |:---|:---|
 |CMDAPD|Command to announce Picture Data|  
