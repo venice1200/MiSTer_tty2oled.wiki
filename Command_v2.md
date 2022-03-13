@@ -8,7 +8,38 @@ The only Command which needs additional Data, sent after the Command himself, is
   
 ❗ The Serial Interface on the Host must be correctly configured before you can use the "Command-Mode". ❗  
   
-For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.
+For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev/ttyUSB0**.  
+  
+**All Commands:**  
+|Command|Function|
+|:---|:---|
+|CMDAPD|Command to announce Picture Data|  
+|CMDBYE|Show Sorgelig's Cat Icon|  
+|CMDCLS|Clear and Update the Display|  
+|CMDCLST|Clear/Fill the Display with Transition|  
+|CMDCLSWU|Clear the internal Display Buffer without Updating the Display's Content|  
+|CMDCON|Set Display Contrast| 
+|CMDCOR|Command to announce Corechange|  
+|CMDDOFF|Switch Display off|  
+|CMDDON|Power Display on|  
+|CMDDUPD|Update Display Content|  
+|CMDENOTA|Enable Over The Air Update on the ESP32|  
+|CMDGEO|Show Geometric Figures|  
+|CMDHWINF|Send this command to receive Infos about Hardware and Software|  
+|CMDPFREQ|WIP, DTI Board 1.2 only|  
+|CMDPLED|Switch the Power Control LED on/off, DTI Board 1.2 only|  
+|CMDPTONE|WIP, DTI Board 1.2 only|  
+|CMDRESET|Reboot/Reset ESP32|  
+|CMDROT|Disable or Enable Display Rotation|  
+|CMDSAVER|Disable or Enable the ScreenSaver|  
+|CMDSNAM|Show actual loaded Corename|  
+|CMDSORG|Show Startup Text|  
+|CMDSPIC|Show actual loaded Picture|  
+|CMDSTEMP|Shows and refresh the actual Temperature, DTI Boards only|  
+|CMDTEST|Show a full screen test picture|  
+|CMDTXT|Send Text to the Display|  
+|CMDTZONE|Switch Temperatur Sensor Zone, DTI Boards only|  
+|CMDULED|Switch User LED, DTI Boards only|  
   
 ### Command "CMDAPD"  
 Command to announce Picture Data which will be send after this Command.  
@@ -191,7 +222,7 @@ Command: echo "CMDRESET" > /dev/ttyUSB[x]
 Example: echo "CMDRESET" > /dev/ttyUSB0  
   
 ### Command "CMDROT"  
-Set Display Rotation.  
+Disable or Enable Display Rotation.  
 Command: echo "CMDROT,r"    
 | Parameter | Function |  
 |:---:|:---|  
@@ -200,7 +231,7 @@ Command: echo "CMDROT,r"
 Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
   
 ### Command "CMDSAVER"    
-Disable or enable the little ScreenSaver function.  
+Disable or Enable the little ScreenSaver function.  
 You can configure the used greyscale level and the re-draw-interval (in seconds).  
 Command: echo "CMDSAVER,m,i,l" > /dev/ttyUSB[x]  
 | Parameter | Function |  
@@ -254,7 +285,7 @@ Command: echo "CMDTEST" > /dev/ttyUSB[x]
 Example: echo "CMDTEST" > /dev/ttyUSB0  
   
 ### Command "CMDTXT"  
-Send Text to be shown on Display.  
+Send Text to the Display.  
 Command: echo "CMDTXT,f,c,b,x,y,[Text]" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
