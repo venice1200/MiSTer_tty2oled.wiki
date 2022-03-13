@@ -166,11 +166,11 @@ Example: echo "CMDHWINF" > /dev/ttyUSB0
 You should receive something similar to `"HWESP32DE;211107;"`  
   
 ### Command "CMDPFREQ" (testing)  
-Only for DTI Boards (up from Version 1.2).  
+**Only for DTI Boards (up from Version 1.2).**  
 WIP  
   
 ### Command "CMDPLED" (testing)  
-Only for DTI Boards (up from Version 1.2).  
+**Only for DTI Boards (up from Version 1.2).**  
 Switch the Power Control LED on d.ti Board on/off  
 Command: echo "CMDPLED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
@@ -182,7 +182,7 @@ Power on Power Control LED's: echo "CMDPLED,1" > /dev/ttyUSB0
 Power off Power Control LED's: echo "CMDPLED,0" > /dev/ttyUSB0  
   
 ### Command "CMDPTONE" (testing)  
-Only for DTI Boards (up from Version 1.2).  
+**Only for DTI Boards (up from Version 1.2).**  
 WIP  
   
 ### Command "CMDRESET"  
@@ -243,7 +243,7 @@ If **t** is not given or set to **-1** the Transition Effect is randomly chosen.
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
 ### Command "CMDSTEMP"  
-Only for DTI Boards.  
+**Only for DTI Boards.**  
 Shows and refresh regulary the actual MIC145 Sensor Temperature on the Display Screen.  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
@@ -295,7 +295,7 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 | 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font |  
 
 ### Command "CMDTZONE"    
-Only for DTI Boards.  
+**Only for DTI Boards.**  
 Switch Temperatur Sensor Zone to internal/external.  
 Command: echo "CMDTZONE,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
@@ -311,7 +311,7 @@ If you want to use the external Zone, you need an external PNP Transitor, like t
 MIC184 Datasheet: https://ww1.microchip.com/downloads/en/DeviceDoc/MIC184-Local-Remote-Thermal-Supervisor-DS20006457A.pdf  
   
 ### Command "CMDULED"  
-Only for DTI Boards.  
+**Only for DTI Boards.**  
 Switch User LED on d.ti Board on/off (Board Version 1.1).  
 Switch User RGB LED off or on with Color (up from Board Version 1.2). (testing)  
 Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
