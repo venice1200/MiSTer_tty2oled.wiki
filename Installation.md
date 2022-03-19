@@ -84,7 +84,7 @@ System/User INI File Options:
 * Option `SCREENSAVER="yes/no"` (INI v2.0)  
   Set to `yes` if you want to enable the tty2oled ScreenSaver.  
   Set to `no` for no ScreenSaver functionality  **<= default**  
-  The Core-Logo is shown for the Time of the Value `SCREENSAVER_START` and then 
+  The Core-Logo is shown for the Time of the Value `SCREENSAVER_START` and then  
   the ScreenSaver Logo is jumping around with the Interval of `SCREENSAVER_IVAL`.  
   
 * Option `SCREENSAVER_LEVEL="1..15"` (INI v2.0)  
