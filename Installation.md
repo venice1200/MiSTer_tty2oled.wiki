@@ -98,7 +98,8 @@ System/User INI File Options:
 * Option `SCREENSAVER_START="10..600"` (INI v2.0)  
   Set the ScreenSaver Start-Time. 
   Value from 10 to 600 (in Seconds) **<= default:60**  
-  
+
+### Testing/Optional
 * **OPTIONAL Option** `TTY2OLED_FW_TESTING="yes/no"` (INI v1.9)  
   You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini`!  
   Set to `TTY2OLED_FW_TESTING="yes"` if you want to enable the **Testing Firmware** for your tty2oled device.  
