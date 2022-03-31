@@ -274,8 +274,7 @@ Info:
 If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
-### Command "CMDSSCP"  
-### Command "CMDSSCP2" (will be deleted in next version)  
+### Command "CMDSSCP"/"CMDSSCP2" (will be deleted in next version)  
 Show Small (1/4) Core Picture  
   
 ### Command "CMDSTEMP"  
