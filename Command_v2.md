@@ -35,7 +35,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDSNAM|Show actual loaded Corename|  
 |CMDSORG|Show Startup Text|  
 |CMDSPIC|Show actual loaded Picture|  
-|CMDSSCP|Show Small Core Picture, WIP|  
+|CMDSSCP/CMDSSCP2|Show Small (1/4) Core Picture, WIP|  
 |CMDSTEMP|Shows and refresh the actual Temperature, DTI Boards only|  
 |CMDTEST|Show a full screen test picture|  
 |CMDTXT|Send Text to the Display|  
