@@ -35,7 +35,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDSNAM|Show actual loaded Corename|  
 |CMDSORG|Show Startup Text|  
 |CMDSPIC|Show actual loaded Picture|  
-|CMDSSCP/CMDSSCP2|Show Small (1/4) Core Picture, WIP|  
+|CMDSSCP|Show small Version of actual loaded Core Picture|  
 |CMDSTEMP|Shows and refresh the actual Temperature, DTI Boards only|  
 |CMDTEST|Show a full screen test picture|  
 |CMDTXT|Send Text to the Display|  
@@ -274,8 +274,11 @@ Info:
 If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
   
-### Command "CMDSSCP"/"CMDSSCP2" (will be deleted in next version)  
-Show Small (1/4) Core Picture  
+### Command "CMDSSCP"  
+Show small Version (1/4) of the actual loaded Core Picture.  
+Used for the ScreeSaver function.  
+Command: echo "CMDSSCP" > /dev/ttyUSB[x]  
+Example: echo "CMDSSCP" > /dev/ttyUSB0  
   
 ### Command "CMDSTEMP"  
 **Only for DTI Boards.**  
