@@ -277,8 +277,13 @@ If **t** is not given or set to **-1** the Transition Effect is randomly chosen.
 ### Command "CMDSSCP"  
 Show small Version (1/4) of the actual loaded Core Picture.  
 Used for the ScreeSaver function.  
-Command: echo "CMDSSCP" > /dev/ttyUSB[x]  
-Example: echo "CMDSSCP" > /dev/ttyUSB0  
+Command: echo "CMDSSCP,x,y" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| x | X-Position 0..255 |
+| y | Y-Position 0..63 |  
+
+Example: echo "CMDSSCP,64,16" > /dev/ttyUSB0  
   
 ### Command "CMDSTEMP"  
 **Only for DTI Boards.**  
