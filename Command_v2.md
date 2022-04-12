@@ -233,6 +233,12 @@ Command: echo "CMDROT,r"
   
 Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
   
+### Command "CMDSECD"  
+WIP    
+  
+### Command "CMDSHCD"  
+WIP  
+  
 ### Command "CMDSAVER"    
 Disable or Enable the little ScreenSaver function.  
 You can configure the used greyscale level and the re-draw-interval (in seconds).  
