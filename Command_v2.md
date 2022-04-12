@@ -32,6 +32,8 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDRESET|Reboot/Reset ESP32|  
 |CMDROT|Disable or Enable Display Rotation|  
 |CMDSAVER|Disable or Enable the ScreenSaver|  
+|CMDSECD|WIP, set command delay|  
+|CMDSHCD|WIP, show command delay "On Screen"|  
 |CMDSNAM|Show actual loaded Corename|  
 |CMDSORG|Show Startup Text|  
 |CMDSPIC|Show actual loaded Picture|  
