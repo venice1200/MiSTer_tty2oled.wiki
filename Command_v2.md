@@ -13,7 +13,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 **Command List (find Details below):**  
 |Command|Function|
 |:---|:---|
-|CMDAPD|Command to announce Picture Data|  
+|[CMDAPD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdapd)|Command to announce Picture Data|  
 |CMDBYE|Show Sorgelig's Cat Icon|  
 |CMDCLS|Clear and Update the Display|  
 |CMDCLST|Clear/Fill the Display with Transition|  
