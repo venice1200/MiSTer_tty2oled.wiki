@@ -65,7 +65,7 @@ You need to copy the XBM/GSC Pictures to the MiSTer into the folder `/media/fat/
 If the Corename has changed the `tty2oled.sh` script checks at first the folder `/media/fat/tty2oled/pics/[XBM/GSC] `.  
 If the folder doesn't exist it's assumed that the SD-Version is used and only the Corename is sent.  
 If the folder exists the script searches for an corresponding GSC/XBM file in `/media/fat/tty2oled/pics/[XBM/GSC]`.  
-For your Personal Pictures use the folder `/media/fat/tty2oled/pics/pri`.  
+For your Personal Pictures use the folder `/media/fat/tty2oled/pics_pri`.  
 Pictures in this folder are used with priority.  
   
 The next steps depends on which command mode is used.  
