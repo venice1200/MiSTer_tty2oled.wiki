@@ -19,7 +19,7 @@
   
 4. The **Updater** asks an few questions which you can answer using a keyboard or a gamepad. All needed files and pictures are downloaded to the right places and the correct permissions are set.  
   
-5. If needed set your own **tty2oled** configuration Options. Check the "INI File" Section below.  
+5. If you want/need set your own **tty2oled** configuration Options. Check the "INI File" Section below.  
   
 6. Run the **Updater** from time to time to check for new pictures, script & tty2oled firmware updates.  
   
