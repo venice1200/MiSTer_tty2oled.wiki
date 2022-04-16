@@ -29,14 +29,14 @@ The **Updater** Script uses the INI File `/media/fat/tty2oled/tty2oled-system.in
 The INI File is downloaded by the Updater/Installer Script automatically if you start it for the first time.  
 The INI File contains variables and options.  
 
-If you want to **override** the default values (see below Options) in `/media/fat/tty2oled/tty2oled-system.ini`,  
+If you want/need to **override** the default values (see below Options) in `/media/fat/tty2oled/tty2oled-system.ini`,  
 add and set your preferred options and values into the file `/media/fat/tty2oled/tty2oled-user.ini`.  
   
 System/User INI File Options:  
 * Option `TTYDEV="/dev/ttyXXX`  
   This is the communication Interface used by the MiSTer.  
-  Set to `TTYDEV="/dev/ttyUSBx"` if your Microcontroller uses a CP210x USB-Serial Chip **<= default**  
-  Set to `TTYDEV="/dev/ttyACMx"` if your Microcontroller uses a CH34x or CH9102 USB-Serial Chip  
+  Set to `TTYDEV="/dev/ttyUSBx"` if your Microcontroller uses a CP210x or CH34x USB-Serial Chip **<= default**  
+  Set to `TTYDEV="/dev/ttyACMx"` if your Microcontroller uses a CH9102 USB-Serial Chip  
   
 * Option `USBMODE="yes/no"`  
   Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer) **<= default**  
