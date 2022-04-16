@@ -80,7 +80,7 @@ The command `tail -n +4 "${picturefolder}/${1}.xbm" | xxd -r -p > ${TTYDEV}` is 
 If no XBM file is found only the Corename is sent.  
 ▶️ You can use now the MiSTer's SMB Share to copy new Pictures to the MiSTer's Filesystem.  
 No need to modify the code or to remove the SD Card.  
-▶️ With the new [USB-Version Installer/Updater](https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation) you can install and update the tty2oled Scripts and Pictures from the MiSTer's Script Menu.  
+▶️ With the new [USB-Version Installer/Updater](https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation) you can install and update the tty2oled Scripts, Pictures **and the Device Firmware** from the MiSTer's Script Menu.  
 The requirements for the XBM Pictures are the same as for the SD-Version.  
 ▶️ With an later Version we introduced GSC Pictures which allows the usage of 16 Greyscale Level Pictures.  
 See https://github.com/venice1200/MiSTer_tty2oled/wiki/Build_GSC_Gimp     
