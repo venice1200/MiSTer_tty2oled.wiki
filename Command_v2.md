@@ -29,10 +29,11 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDPLED|Switch the Power Control LED on/off, DTI Board 1.2 only|  
 |CMDPNOTE|WIP, using the Piezo Beeper on DTI Board 1.2 only|  
 |CMDPTONE|WIP, using the Piezo Beeper on DTI Board 1.2 only|  
-|CMDRESET|Reboot/Reset ESP32|  
+|CMDRESET|Reboot/Reset ESP32 only|  
 |CMDROT|Disable or Enable Display Rotation|  
 |CMDSAVER|Disable or Enable the ScreenSaver|  
 |CMDSECD|WIP, set command delay|  
+|CMDSETIME|WIP, set clock, ESP32 only|  
 |CMDSHCD|WIP, show command delay "On Screen"|  
 |CMDSNAM|Show actual loaded Corename|  
 |CMDSORG|Show Startup Text|  
