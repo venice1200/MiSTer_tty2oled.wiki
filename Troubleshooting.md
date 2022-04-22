@@ -9,11 +9,10 @@ Content:
 ### Needed Information  
 * Used Serial Port.
 * ESP32 or ESP8266? 
-* If you sell it, we need technical information about the device, internet Links etc.
+* If you bought it, we need technical information about the device, internet Links etc.
 * 
   
 ### Serial Port  
-
 If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should see output similar to the below:
   
 `[    1.118601] usb 1-1.1: New USB device found, idVendor=10c4, idProduct=ea60, bcdDevice= 1.00`  
