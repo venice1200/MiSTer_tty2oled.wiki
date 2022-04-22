@@ -18,11 +18,11 @@ If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should
 `[    1.122272] usb 1-1.1: cp210x converter now attached to ttyUSB0`  
   
 If you have **only one Device** connected to the MiSTer which creates an ttyUSBx Device  
-the last line shows the `ttyUSBx` Interface which is connected to your ESP.  
+then the line containing `now attached` shows the Interface which is used by your Device.  
   
 The **CP2104 USB to UART Bridge** is the USB-Serial Chip on the ESP (TTGO-T8 here).  
 Other **UART Bridge** possibilities, depending on your Hardware, are **FTDI232** or **CH340**.  
-❗**NOTE**❗ The **CH340** is currently (05/2021) not supported by the MISTer.  
+Another possibility is the device Name `ttyACMx`.  
   
 ### OLED Solder Points  
 Make sure you solder OLED Pin 1 😉 to GND and Pins 7-13 as well.  
