@@ -6,13 +6,13 @@ Content:
 * [[Installer Problems|Troubleshooting#installer-problems]]  
 
   
-### Needed Information  
+## Needed Information  
 * Used Serial Port.
 * ESP32 or ESP8266? 
 * If you bought it, we need technical information about the device, internet Links etc.
 * 
   
-### Serial Port  
+## Serial Port  
 If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should see output similar to the below:
   
 `[    1.118601] usb 1-1.1: New USB device found, idVendor=10c4, idProduct=ea60, bcdDevice= 1.00`  
@@ -30,15 +30,15 @@ The **CP2104 USB to UART Bridge** is the USB-Serial Chip on the ESP (TTGO-T8 her
 Other **UART Bridge** possibilities, depending on your Hardware, are **FTDI232** or **CH340**.  
 Another possibility is the device Name `ttyACMx`.  
   
-### OLED Solder Points  
+## OLED Solder Points  
 Make sure you solder OLED Pin 1 😉 to GND and Pins 7-13 as well.  
 See [[Electrical-Connection|Electrical#connection-scheme-ttgo-t8-and-ssd1322-oled]].  
   
-### 4SPI  
+## 4SPI  
 Make sure your Display supports the 4-SPI Mode.  
 See [[Electrical-4SPI|Electrical#4spi]].  
   
-### Installer Problems  
+## Installer Problems  
 If you run into Problems try to re-install from scratch.  
 Use the command  
 `rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini; rm -R /media/fat/tty2oled/;`  
