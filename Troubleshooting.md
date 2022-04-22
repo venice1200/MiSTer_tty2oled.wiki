@@ -7,10 +7,16 @@ Content:
 
   
 ## Needed Information  
-* Used Serial Port.
-* ESP32 or ESP8266? 
-* If you bought it, we need technical information about the device, internet Links etc.
-* 
+* The used Serial Port.
+* ESP32 or ESP8266?
+* Build or bought?
+* If build, which Dev-Board did you use?
+* If you flashed it with Arduino, which Device is set?
+* If bought, we need technical information about the device, Internet Links etc.
+* Did you see the tty2oled Start-UP Screen?
+* Did you see the MENU Picture after MiSTer's start?
+* We need information about your MiSTer Hardware (Power Supply, used IO Board etc.)
+* Make some **good quality** pictures or a video.
   
 ## Serial Port  
 If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should see output similar to the below:
