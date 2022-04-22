@@ -1,11 +1,11 @@
 Content:
-* [[ttyUSBx Serial Port|Troubleshooting#ttyusbx-serial-port]]
+* [[Which Serial Port|Troubleshooting#serial-port]]
 * [[OLED Solder Points|Troubleshooting#oled-solder-points]]  
 * [[4-SPI Mode|Troubleshooting#4spi]]  
 * [[Installer Problems|Troubleshooting#installer-problems]]  
 
   
-### tty Serial Port  
+### Serial Port  
 
 If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should see output similar to the below:
   
