@@ -5,7 +5,7 @@ Content:
 * [[Installer Problems|Troubleshooting#installer-problems]]  
 
   
-### ttyUSBx Serial Port  
+### tty Serial Port  
 
 If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should see output similar to the below:
   
