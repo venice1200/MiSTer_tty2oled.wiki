@@ -23,8 +23,8 @@ If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should
 `[    1.119909] cp210x 1-1.1:1.0: cp210x converter detected`  
 `[    1.122272] usb 1-1.1: cp210x converter now attached to ttyUSB0`  
   
-If you have **only one Device** connected to the MiSTer which creates an ttyUSBx Device  
-then the line containing `now attached` shows the Interface which is used by your Device.  
+If you have **only one Device** connected to the MiSTer, which creates an tty Device,  
+then the line containing `now attached` should show the Interface which is used by your tty2oled Device.  
   
 The **CP2104 USB to UART Bridge** is the USB-Serial Chip on the ESP (TTGO-T8 here).  
 Other **UART Bridge** possibilities, depending on your Hardware, are **FTDI232** or **CH340**.  
