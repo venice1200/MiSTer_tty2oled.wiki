@@ -7,7 +7,7 @@ Content:
   
 ### ttyUSBx Serial Port  
 
-If you run dmesg on the MiSTer's command line (cli, ssh) you should see output similar to the below:
+If you run `dmesg | grep tty` on the MiSTer's command line (cli, ssh) you should see output similar to the below:
   
 `[    1.118601] usb 1-1.1: New USB device found, idVendor=10c4, idProduct=ea60, bcdDevice= 1.00`  
 `[    1.118612] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3`  
