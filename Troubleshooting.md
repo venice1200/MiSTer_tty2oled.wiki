@@ -1,9 +1,16 @@
 Content:
+* [[Needed Information]]
 * [[Which Serial Port|Troubleshooting#serial-port]]
 * [[OLED Solder Points|Troubleshooting#oled-solder-points]]  
 * [[4-SPI Mode|Troubleshooting#4spi]]  
 * [[Installer Problems|Troubleshooting#installer-problems]]  
 
+  
+### Needed Information  
+* Used Serial Port.
+* ESP32 or ESP8266? 
+* If you sell it, we need technical information about the device, internet Links etc.
+* 
   
 ### Serial Port  
 
