@@ -15,7 +15,7 @@ Content:
 * If bought, we need technical information about the device, Internet Links etc.
 * Did you see the tty2oled Start-UP Screen?
 * Did you see one of the [MENU](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/MENU1.gif) [Pictures](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/MENU2.gif) after MiSTer's start?
-* We need information about your MiSTer Hardware (Power Supply, used IO Board etc.)
+* We need detailed informations about your MiSTer Hardware (Power Supply, used IO Board etc.)
 * Make some **good quality** pictures or a video.
   
 ## Serial Port  
