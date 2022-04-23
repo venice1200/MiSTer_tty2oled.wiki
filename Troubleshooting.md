@@ -13,7 +13,7 @@ Content:
 * If build, which Dev-Board did you use?
 * If you flashed it with the Arduino IDE, which device and settings are set?
 * If bought, we need technical information about the device, Internet Links etc.
-* Did you see the tty2oled Start-UP Screen?
+* Did you see the tty2oled [Start-UP Screen](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/startup.mp4)?
 * Did you see one of the [MENU](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/MENU1.gif) [Pictures](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/MENU2.gif) after MiSTer's start?
 * We need detailed informations about your MiSTer Hardware (Power Supply, used IO Board etc.)
 * Make some **good quality** pictures or a video.
