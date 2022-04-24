@@ -34,8 +34,8 @@ If you have **only one Device** connected to the MiSTer, which creates a tty Dev
 the line containing `now attached` should show the Interface which is used by your tty2oled Device.  
   
 The **CP2104 USB to UART Bridge** is the USB-Serial Chip on the ESP (TTGO-T8 here).  
-Other **UART Bridge** possibilities, depending on your Hardware, are **FTDI232** or **CH340**.  
-Another possibility is the device Name `ttyACMx`.  
+Other **UART Bridges**, depending on your Hardware, van be **FTDI232** or **CH340**.  
+Another possibility for the device Name is `ttyACMx`.  
   
 ## OLED Solder Points  
 Make sure you solder OLED Pin 1 😉 to GND and Pins 7-13 as well.  
