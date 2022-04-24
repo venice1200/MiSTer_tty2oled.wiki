@@ -42,7 +42,7 @@ Make sure you solder OLED Pin 1 😉 to GND and Pins 7-13 as well.
 See [[Electrical-Connection|Electrical#connection-scheme-ttgo-t8-and-ssd1322-oled]].  
   
 ## 4SPI  
-Make sure your Display supports the 4-SPI Mode.  
+Make sure your Display supports or is set to the 4-SPI Mode.  
 See [[Electrical-4SPI|Electrical#4spi]].  
   
 ## Installer Problems  
