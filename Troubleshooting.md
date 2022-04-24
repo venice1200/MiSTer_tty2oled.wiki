@@ -7,7 +7,7 @@ Content:
 
   
 ## Needed Information  
-* The used Serial Port.
+* The used Serial Port (see below)!
 * ESP32 or ESP8266?
 * Build or bought?
 * If build, which Dev-Board did you use?
