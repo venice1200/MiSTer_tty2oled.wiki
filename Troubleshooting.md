@@ -11,7 +11,7 @@ Content:
 * ESP32 or ESP8266?
 * Build or bought?
 * If build, which Dev-Board did you use?
-* If you flashed it with the Arduino IDE, which device and settings are set?
+* If you flashed it with the Arduino IDE, which device and settings are used?
 * If bought, we need technical information about the device, Internet Links etc.
 * Did you see the tty2oled [Start-UP Screen](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/startup.mp4)?
 * Did you see one of the [MENU](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/MENU1.gif) [Pictures](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/MENU2.gif) after MiSTer's start?
