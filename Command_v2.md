@@ -39,7 +39,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDSORG|Show Startup Text|  
 |CMDSPIC|Show actual loaded Picture|  
 |CMDSSCP|Show small Version of actual loaded Core Picture|  
-|CMDSTEMP|Shows and refresh the actual Temperature, DTI Boards only|  
+|CMDSHTEMP|Show once the actual MIC184 Temperature, DTI Boards only|  
 |CMDTEST|Show a full screen test picture|  
 |CMDTXT|Send Text to the Display|  
 |CMDTZONE|Switch Temperatur Sensor Zone, DTI Boards only|  
@@ -294,9 +294,9 @@ Command: echo "CMDSSCP,x,y" > /dev/ttyUSB[x]
 
 Example: echo "CMDSSCP,64,16" > /dev/ttyUSB0  
   
-### Command "CMDSTEMP"  
+### Command "CMDSHTEMP"  
 **Only for DTI Boards.**  
-Shows and refresh regulary the actual MIC145 Sensor Temperature on the Display Screen.  
+Show once the actual MIC145 Sensor Temperature on the Display Screen.  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
   
