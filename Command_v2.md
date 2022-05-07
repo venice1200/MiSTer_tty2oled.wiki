@@ -26,6 +26,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDENOTA|Enable Over The Air Update on the ESP32|  
 |CMDGEO|Show Geometric Figures|  
 |CMDHWINF|Send this command to receive Infos about Hardware and Software|  
+|CMDNULL|Null Command for testing|  
 |CMDPLED|Switch the Power Control LED on/off, DTI Board 1.2 only|  
 |CMDPNOTE|WIP, using the Piezo Beeper on DTI Board 1.2 only|  
 |CMDPTONE|WIP, using the Piezo Beeper on DTI Board 1.2 only|  
@@ -36,7 +37,6 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDSETIME|WIP, set clock, ESP32 only|  
 |CMDSHCD|WIP, show command delay "On Screen"|  
 |CMDSNAM|Show actual loaded Corename|  
-|CMDNULL|Null Command for testing|  
 |CMDSORG|Show Startup Text|  
 |CMDSPIC|Show actual loaded Picture|  
 |CMDSSCP|Show small Version of actual loaded Core Picture|  
