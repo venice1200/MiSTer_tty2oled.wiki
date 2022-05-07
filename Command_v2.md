@@ -36,6 +36,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |CMDSETIME|WIP, set clock, ESP32 only|  
 |CMDSHCD|WIP, show command delay "On Screen"|  
 |CMDSNAM|Show actual loaded Corename|  
+|CMDNULL|Null Command for testing|  
 |CMDSORG|Show Startup Text|  
 |CMDSPIC|Show actual loaded Picture|  
 |CMDSSCP|Show small Version of actual loaded Core Picture|  
