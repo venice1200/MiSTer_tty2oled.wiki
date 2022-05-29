@@ -20,8 +20,8 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDCLSWU](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdclswu)|Clear the internal Display Buffer without Updating the Display's Content|  
 |[CMDCON](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdcon)|Set Display Contrast| 
 |[CMDCOR](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdcor)|Command to announce Corechange|  
-|[CMDDOFF](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdoff)|Switch Display off|  
-|[CMDDON](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdon)|Power Display on|  
+|[CMDDOFF](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmddoff)|Switch Display off|  
+|[CMDDON](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmddon)|Power Display on|  
 |[CMDDUPD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmddupd)|Update Display Content|  
 |[CMDENOTA](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdenota)|Enable Over The Air Update on the ESP32|  
 |[CMDGEO](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdgeo)|Show Geometric Figures|  
@@ -45,7 +45,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDTXT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtxt)|Send Text to the Display|  
 |[CMDTZONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtzone)|Switch Temperatur Sensor Zone, DTI Boards only|  
 |[CMDULED](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmduled)|Switch User LED, DTI Boards only|  
-    
+      
 ### Command "CMDAPD"  
 Command to announce Picture Data which will be send after this Command.  
 You can use CMDSPIC after this Command to show the loaded Picture.  
