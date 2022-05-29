@@ -34,7 +34,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDROT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdrot)|Disable or Enable Display Rotation|  
 |[CMDSAVER](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsaver)|Disable or Enable the ScreenSaver|  
 |[CMDSECD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsecd)|WIP, set command delay|  
-|[CMDSETTIME](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsettime)|WIP, set clock, ESP32 only|  
+|[CMDSETTIME](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsettime)|Set MCU clock, ESP32 only|  
 |[CMDSHCD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshcd)|WIP, show command delay "On Screen"|  
 |[CMDSNAM](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsnam)|Show actual loaded Corename|  
 |[CMDSORG](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsorg)|Show Startup Text|  
@@ -202,6 +202,11 @@ Command: echo "CMDHWINF" > /dev/ttyUSB[x]
 Example: echo "CMDHWINF" > /dev/ttyUSB0  
 You should receive something similar to `"HWESP32DE;211107;"`  
   
+### Command "CMDNULL"  
+Null Command for testing! 
+Info:  
+This Command does nothing 😃  
+  
 ### Command "CMDPLED"  
 **Only for DTI Boards (up from Version 1.2).**  
 Switch the Power Control LED on d.ti Board on/off  
@@ -237,9 +242,24 @@ Command: echo "CMDROT,r"
 Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
   
 ### Command "CMDSECD"  
+Show Command Delay.  
 WIP    
   
+### Command "CMDSETTIME"  
+Send the actual time to the MCU. ESP32 only!  
+Command: echo "CMDSETTIME,t" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| t | Time Value |  
+  
+Example:
+Use the following code in your Script.  
+`timeoffset=$(date +%:::z)`  
+`localtime=$(date '-d now '${timeoffset}' hour' +%s)`  
+`echo "CMDSETTIME,${localtime}" > /dev/ttyUSB0`  
+  
 ### Command "CMDSHCD"  
+Set Command Delay.  
 WIP  
   
 ### Command "CMDSAVER"    
