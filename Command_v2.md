@@ -202,7 +202,7 @@ Command: echo "CMDHWINF" > /dev/ttyUSB[x]
 Example: echo "CMDHWINF" > /dev/ttyUSB0  
 You should receive something similar to `"HWESP32DE;211107;"`  
   
-### Command "CMDPLED" (testing)  
+### Command "CMDPLED"  
 **Only for DTI Boards (up from Version 1.2).**  
 Switch the Power Control LED on d.ti Board on/off  
 Command: echo "CMDPLED,x" > /dev/ttyUSB[x]  
@@ -214,11 +214,11 @@ Examples
 Power on Power Control LED's: echo "CMDPLED,1" > /dev/ttyUSB0  
 Power off Power Control LED's: echo "CMDPLED,0" > /dev/ttyUSB0  
   
-### Command "CMDPNOTE" (testing)  
+### Command "CMDPNOTE"  
 **Only for DTI Boards (up from Version 1.2).**  
 WIP  
   
-### Command "CMDPTONE" (testing)  
+### Command "CMDPTONE"  
 **Only for DTI Boards (up from Version 1.2).**  
 WIP  
   
