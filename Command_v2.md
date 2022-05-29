@@ -26,7 +26,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDENOTA](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdenota)|Enable Over The Air Update on the ESP32|  
 |[CMDGEO](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdgeo)|Show Geometric Figures|  
 |[CMDHWINF](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdhwinf)|Send this command to receive Infos about Hardware and Software|  
-|[CMDNULL](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdnull)|Null Command for testing|  
+|[CMDNULL](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdnull)|WIP, Null Command for testing|  
 |[CMDPLED](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdpled)|Switch the Power Control LED on/off, DTI Board 1.2 only|  
 |[CMDPNOTE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdpnote)|WIP, using the Piezo Beeper on DTI Board 1.2 only|  
 |[CMDPTONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdptone)|WIP, using the Piezo Beeper on DTI Board 1.2 only|  
