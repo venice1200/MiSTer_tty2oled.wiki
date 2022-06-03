@@ -101,6 +101,7 @@ System/User INI File Options:
   
 * Option `Transition="-1/0/1..23"` (INI v2.3)  
   Set the Picture-Transition Effect.  
+  "-1" **(default)** = Random Effect, "0" = no Effect, "1.." = the chosen Effect.  
   See: https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#transition-effect-list  
   
 ### Testing/Optional
