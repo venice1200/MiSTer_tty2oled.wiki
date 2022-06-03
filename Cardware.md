@@ -3,6 +3,7 @@ with an nice picture of your City/Area/Location/Country/Continent/Planet.
 Drop me an PM from the MiSTer-FPGA or Circuit-Board Forum with the Subject "Cardware" and I will answer.  
   
 📯 Card's arrived  
+* 2022-06-02 from Barcelona/ESP 🇪🇸
 * 2021-12-18 from Tampere/FIN 🇫🇮    
 * 2021-12-11 from Menorca/ESP 🇪🇸   
 * 2021-07-01 from Bremen/DE 🇩🇪  
