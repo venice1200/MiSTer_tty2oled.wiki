@@ -98,7 +98,11 @@ System/User INI File Options:
 * Option `SCREENSAVER_START="10..600"` (INI v2.0)  
   Set the ScreenSaver Start-Time. 
   Value from 10 to 600 (in Seconds) **<= default:60**  
-
+  
+* Option `Transition="-1/0/1..23"` (INI v2.3)  
+  Set the Picture-Transition Effect.  
+  See: https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#transition-effect-list  
+  
 ### Testing/Optional
 * **OPTIONAL Option** `TTY2OLED_FW_TESTING="yes/no"` (INI v1.9)  
   You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini`!  
