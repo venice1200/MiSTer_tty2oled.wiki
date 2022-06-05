@@ -21,6 +21,6 @@ tty2oled User-Map: https://umap.openstreetmap.de/de/map/tty2oled_19436
 mr-fitzie's pixviewer: https://venice1200.github.io/MiSTer_tty2oled_Pictures/  
 The Core Google-Sheet: https://docs.google.com/spreadsheets/d/1GR_8nBq3vY_SGQZ5pxLnU1XFWek1uq8uxNAnj0a4RCU/  
   
-i2c2oled Display Project: https://github.com/venice1200/MiSTer_i2c2oled
-tty2tft Display Project: https://github.com/ojaksch/MiSTer_tty2tft
-tty2epaper Display Project: https://github.com/kconger/MiSTer_tty2epaper
+i2c2oled Display Project: https://github.com/venice1200/MiSTer_i2c2oled  
+tty2tft Display Project: https://github.com/ojaksch/MiSTer_tty2tft  
+tty2epaper Display Project: https://github.com/kconger/MiSTer_tty2epaper  
