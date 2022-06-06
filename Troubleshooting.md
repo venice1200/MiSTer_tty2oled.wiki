@@ -58,7 +58,7 @@ to remove any tty2oled related files and folders.
 `cd /media/fat/tty2oled`  
 Download the installer:  
 `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/installer.sh`  
-Run Installer:  
+Run the Installer with the "FORCE" Parameter and your "MCUType":  
 `./installer.sh FORCE HWESP32DEV|HWLOLIN32|HWESP8266`  
 
 
