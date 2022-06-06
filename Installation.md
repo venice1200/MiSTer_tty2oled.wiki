@@ -111,10 +111,5 @@ System/User INI File Options:
   Set to `TTY2OLED_FW_TESTING="no"` for stable firmware.  
   ❗ **Be aware, the testing firmware can be unstable!** ❗   
   
-* **OPTIONAL Option** `MCUType="HWESP32DEV/HWLOLIN32/HWESP8266"`  
-  You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini`!  
-  This Option is used by the FW Installer to override the MCU Detection **if a device was flashed with the wrong FW**.  
-  ❗ **Be aware, adding this Option with the wrong value can cause issues with your tty2oled device!** ❗   
-  
 ## Report Problems  
 Report Problems in the [Forum's Add-On Thread](https://misterfpga.org/viewtopic.php?f=9&t=1887).  
