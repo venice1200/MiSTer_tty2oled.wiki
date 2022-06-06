@@ -60,5 +60,6 @@ Download the installer:
 `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/installer.sh`  
 Run the Installer with the "FORCE" Parameter and your "MCUType":  
 `./installer.sh FORCE HWESP32DEV|HWLOLIN32|HWESP8266`  
+Without the "MCUType" Value your device will be just **reflashed**.  
 
 
