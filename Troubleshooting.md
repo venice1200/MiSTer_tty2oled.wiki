@@ -1,12 +1,13 @@
 Content:
-* [[Needed Information|Troubleshooting#needed-information]]
+* [[Needed Support Information|Troubleshooting#needed-support-information]]
 * [[Which Serial Port|Troubleshooting#serial-port]]
 * [[OLED Solder Points|Troubleshooting#oled-solder-points]]  
 * [[4-SPI Mode|Troubleshooting#4spi]]  
 * [[Installer Problems|Troubleshooting#installer-problems]]  
+* [[Re-Flash your tty2oled device|Troubleshooting#re-flash-the-tty2oled-device]]
 
   
-## Needed Information  
+## Needed Support Information  
 * The used Serial Port (see below)!
 * ESP32 or ESP8266?
 * Build or bought?
@@ -50,3 +51,14 @@ If you run into Problems try to re-install from scratch.
 Use the command  
 `rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini; rm -R /media/fat/tty2oled/;`  
 to remove any tty2oled related files and folders.  
+  
+## Re-Flash the tty2oled device  
+❗ Attention ❗  
+**cd** into the tty2oled folder:  
+`cd /media/fat/tty2oled`  
+Download the installer:  
+`wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/installer.sh`  
+Run Installer:  
+`./installer.sh FORCE HWESP32DEV|HWLOLIN32|HWESP8266`  
+
+
