@@ -4,7 +4,7 @@ Content:
 * [[OLED Solder Points|Troubleshooting#oled-solder-points]]  
 * [[4-SPI Mode|Troubleshooting#4spi]]  
 * [[Installer Problems|Troubleshooting#installer-problems]]  
-* [[Re-Flash your tty2oled device|Troubleshooting#re-flash-the-tty2oled-device]]
+* [[Re-Flash your tty2oled device|Troubleshooting#re-flash-your-tty2oled-device]]
 
   
 ## Needed Support Information  
@@ -52,7 +52,7 @@ Use the command
 `rm /etc/init.d/S60tty2oled; rm /usr/bin/tty2oled; rm -R /media/fat/tty2oledpics/; rm /media/fat/Scripts/update_tty2oled.sh; rm /media/fat/Scripts/tty2oled.ini; rm -R /media/fat/tty2oled/;`  
 to remove any tty2oled related files and folders.  
   
-## Re-Flash the tty2oled device  
+## Re-Flash your tty2oled device  
 ❗ Attention ❗  
 **cd** into the tty2oled folder:  
 `cd /media/fat/tty2oled`  
