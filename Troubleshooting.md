@@ -54,11 +54,12 @@ to remove any tty2oled related files and folders.
   
 ## Re-Flash your tty2oled device  
 ❗ Attention ❗  
-**cd** into the tty2oled folder: `cd /media/fat/tty2oled`  
+Login to your MiSTer System via SSH or CLI.  
+Jump into  into the tty2oled folder: `cd /media/fat/tty2oled`  
 Download the installer: `wget https://raw.githubusercontent.com/venice1200/MiSTer_tty2oled/main/installer.sh`  
-* Re-Flash/Update your Device with the **same** MCU-Type Firmware:  
-  `./installer.sh FORCE`  
-* Re-Flash/Update your Device with **another** MCU-Type Firmware:  
-  `./installer.sh FORCE [HWESP32DE|HWLOLIN32|HWESP8266]`  
+* If you want to Re-Flash/Update your Device with the **same** MCU-Type Firmware run: `./installer.sh FORCE`  
+* If you need to Re-Flash/Update your Device with **another** MCU-Type Firmwarerun :  `./installer.sh FORCE [HWESP32DE|HWLOLIN32|HWESP8266]`  
+  Choose one of the current supported MCU Types HWESP32DE (TTGO), HWLOLIN32 (Wemos Lolin32) or HWESP8266 (NodeMCU) as second Parameter.  
+  Example: `./installer.sh FORCE HWESP32DE`  
 
 
