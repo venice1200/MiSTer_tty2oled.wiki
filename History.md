@@ -11,7 +11,7 @@ We moved the files to another location which fixes the issue.
   
 ***
 ### Updates  
-Minor Updates..  
+Minor Updates and fixes..  
   
 **2022-02-10/19**  
 💥 tty2oled **"ScreenSaver-Update"** 💥  
