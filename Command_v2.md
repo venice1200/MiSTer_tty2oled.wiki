@@ -81,7 +81,7 @@ Clear the Display with Transition 15: echo "CMDCLST,15,0" > /dev/ttyUSB0
 Info:  
 If **"t"** is set to **-1** the transition will be chosen randomly.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
-After using "CMDCLST" the command "CMDSPIC" is (currently) not working as the Picture Buffer was cleared!  
+❗ After using "CMDCLST" the command "CMDSPIC" is not working as the Picture Buffer was cleared ❗  
   
 ### Command "CMDCLSWU" 
 Clear the internal Display Buffer without Updating the Display's Content.  
@@ -301,9 +301,11 @@ Command: echo "CMDSPIC,t" > /dev/ttyUSB[x]
 Examples:  
 echo "CMDSPIC" > /dev/ttyUSB0  
 echo "CMDSPIC,19" > /dev/ttyUSB0  
+  
 Info:  
 If **t** is not given or set to **-1** the Transition Effect is randomly chosen.  
 **0** for **t** means "no transition", values **>0** are the effect Number himself.  
+❗ "CMDSPIC" is not working after "CMDCLST" ❗  
   
 ### Command "CMDSSCP"  
 Show small Version (1/4) of the actual loaded Core Picture.  
