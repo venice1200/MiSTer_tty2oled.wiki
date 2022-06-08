@@ -1,5 +1,5 @@
 Content:
-* [Needed Support Information|Troubleshooting#needed-support-information]
+* [[Needed Support Information|Troubleshooting#needed-support-information]]
 * [[Which Serial Port|Troubleshooting#serial-port]]
 * [[OLED Solder Points|Troubleshooting#oled-solder-points]]  
 * [[4-SPI Mode|Troubleshooting#4spi]]  
