@@ -369,7 +369,9 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 | 6 | u8g2_font_lucasarts_scumm_subtitle_o_tf | Nice 12 Pixel Font, Transparent |  
 | 7/default | u8g2_font_tenfatguys_tr | 10 Pixel Font used if Corename is shown as Text |
 | 8 | u8g2_font_7Segments_26x42_mn | 42 Pixel LCD Style Font |  
-
+  
+Fonts can be checke here: https://github.com/olikraus/u8g2/wiki/fntlistall  
+  
 ### Command "CMDTZONE"    
 **Only for DTI Boards.**  
 Switch Temperatur Sensor Zone to internal/external.  
