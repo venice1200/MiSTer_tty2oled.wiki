@@ -22,10 +22,10 @@ mr-fitzie's pixviewer: https://venice1200.github.io/MiSTer_tty2oled_Pictures/
 The Core Google-Sheet: https://docs.google.com/spreadsheets/d/1GR_8nBq3vY_SGQZ5pxLnU1XFWek1uq8uxNAnj0a4RCU/  
   
 ### Other Second Screen Projects
-|Project Name|Link|
-|:---|:---|
-|i2c2oled|https://github.com/venice1200/MiSTer_i2c2oled|
-|tty2tft|https://github.com/ojaksch/MiSTer_tty2tft|
-|tty2epaper|https://github.com/kconger/MiSTer_tty2epaper|
-|tty2pico|https://github.com/neil-morrison44/MiSTer_tty2pico|
-|tty2rgbmatrix|https://github.com/h3llb3nt/tty2rgbmatrix|
+|Project Name|Project Link|MiSTer Forum|
+|:---|:---|:---|
+|i2c2oled|https://github.com/venice1200/MiSTer_i2c2oled|https://misterfpga.org/viewtopic.php?t=2476|
+|tty2tft|https://github.com/ojaksch/MiSTer_tty2tft|https://misterfpga.org/viewtopic.php?t=4843|
+|tty2epaper|https://github.com/kconger/MiSTer_tty2epaper|https://misterfpga.org/viewtopic.php?p=39941#p39941|
+|tty2pico|https://github.com/neil-morrison44/MiSTer_tty2pico||
+|tty2rgbmatrix|https://github.com/h3llb3nt/tty2rgbmatrix|https://misterfpga.org/viewtopic.php?t=5078|
