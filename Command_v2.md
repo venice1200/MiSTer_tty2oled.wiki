@@ -71,7 +71,7 @@ Clear/Fill the Display with Transition **and clears the Picture Buffer**.
 Command: echo "CMDCLST,t,c" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| t | Picture Transition |  
+| t | Picture Transition, Scroll down for transition list |  
 | c | Grayscale Color Level 0=Black...15=Full Color |  
 
 Examples:  
@@ -112,7 +112,7 @@ or with the optional Parameter **t**
 Command: echo "CMDCOR,[Corename],t" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| t | Transition Effect (Optional) |  
+| t | Transition Effect (Optional, Scroll down for transition list) |  
 
 Examples:  
 Without Parameter: echo "CMDCOR,llander" > /dev/ttyUSB0  
@@ -296,7 +296,7 @@ or with the optional Parameter **t**
 Command: echo "CMDSPIC,t" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| t | Transition Effect (Optional) |  
+| t | Transition Effect (Optional), Scroll down for transition list |  
 
 Examples:  
 echo "CMDSPIC" > /dev/ttyUSB0  
