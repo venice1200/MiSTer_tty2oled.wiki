@@ -25,5 +25,5 @@ The Core Google-Sheet: https://docs.google.com/spreadsheets/d/1GR_8nBq3vY_SGQZ5p
 i2c2oled Display Project: https://github.com/venice1200/MiSTer_i2c2oled  
 tty2tft Display Project: https://github.com/ojaksch/MiSTer_tty2tft  
 tty2epaper Display Project: https://github.com/kconger/MiSTer_tty2epaper  
-tty2pico Display Project: https://github.com/neil-morrison44/MiSTer_tty2pico
-tty2rgbmatrix Display Project: https://github.com/h3llb3nt/tty2rgbmatrix
+tty2pico Display Project: https://github.com/neil-morrison44/MiSTer_tty2pico  
+tty2rgbmatrix Display Project: https://github.com/h3llb3nt/tty2rgbmatrix  
