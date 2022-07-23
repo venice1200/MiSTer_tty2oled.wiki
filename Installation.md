@@ -87,7 +87,7 @@ System/User INI File Options:
   The Core-Logo is shown for the Time of the Value `SCREENSAVER_START` and then  
   the ScreenSaver Logo is jumping around with the Interval of `SCREENSAVER_IVAL`.  
   
-* Option `SCREENSAVER_LEVEL="1..15"` (INI v2.0)  
+* **DEPRECATED** Option `SCREENSAVER_LEVEL="1..15"` (INI v2.0)    
   Set the ScreenSaver Color-Level. 
   Value from 1 to 15 **<= default:1**   
   
@@ -98,6 +98,21 @@ System/User INI File Options:
 * Option `SCREENSAVER_START="10..600"` (INI v2.0)  
   Set the ScreenSaver Start-Time. 
   Value from 10 to 600 (in Seconds) **<= default:60**  
+  
+* Option `SCREENSAVER_SCREEN_TTY2OLED="yes/no"` (INI v2.4)  
+  Enable/Disable the Screensaver "Screen" which shows the tty2oled Logo. 
+  
+* Option `SCREENSAVER_SCREEN_MISTER="yes/no"` (INI v2.4)  
+  Enable/Disable the Screensaver "Screen" which shows the MiSTer Logo. 
+  
+* Option `SCREENSAVER_SCREEN_CORE="yes/no"` (INI v2.4)  
+  Enable/Disable the Screensaver "Screen" which shows the Core Logo. 
+  
+* Option `SCREENSAVER_SCREEN_TIME="yes/no"` (INI v2.4)  
+  Enable/Disable the Screensaver "Screen" which shows the Time. 
+  
+* Option `SCREENSAVER_SCREEN_DATE="yes/no"` (INI v2.4)  
+  Enable/Disable the Screensaver "Screen" which shows the Date. 
   
 * Option `Transition="-1/0/1..23"` (INI v2.3)  
   Set the Picture-Transition Effect.  
