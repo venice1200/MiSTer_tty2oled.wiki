@@ -102,23 +102,23 @@ System/User INI File Options:
   
 * Option `SCREENSAVER_SCREEN_TTY2OLED="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the tty2oled Logo.  
-  If you like to disable this "Screen" `SCREENSAVER_SCREEN_TTY2OLED="no"` to your tty2oled-user.ini file.  
+  If you like to disable this "Screen" add `SCREENSAVER_SCREEN_TTY2OLED="no"` to your tty2oled-user.ini file.  
   
 * Option `SCREENSAVER_SCREEN_MISTER="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the MiSTer Logo.  
-  If you like to disable this "Screen" `SCREENSAVER_SCREEN_MISTER="no"` to your tty2oled-user.ini file.  
+  If you like to disable this "Screen" add `SCREENSAVER_SCREEN_MISTER="no"` to your tty2oled-user.ini file.  
   
 * Option `SCREENSAVER_SCREEN_CORE="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the Core Logo.  
-  If you like to disable this "Screen" `SCREENSAVER_SCREEN_CORE="no"` to your tty2oled-user.ini file.  
+  If you like to disable this "Screen" add `SCREENSAVER_SCREEN_CORE="no"` to your tty2oled-user.ini file.  
   
 * Option `SCREENSAVER_SCREEN_TIME="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the Time.  
-  If you like to disable this "Screen" `SCREENSAVER_SCREEN_TIME="no"` to your tty2oled-user.ini file.  
+  If you like to disable this "Screen" add `SCREENSAVER_SCREEN_TIME="no"` to your tty2oled-user.ini file.  
   
 * Option `SCREENSAVER_SCREEN_DATE="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the Date.  
-  If you like to disable this "Screen" `SCREENSAVER_SCREEN_DATE="no"` to your tty2oled-user.ini file.  
+  If you like to disable this "Screen" add `SCREENSAVER_SCREEN_DATE="no"` to your tty2oled-user.ini file.  
   
 * Option `Transition="-1/0/1..23"` (INI v2.3)  
   Set the Picture-Transition Effect.  
