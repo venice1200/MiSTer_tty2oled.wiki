@@ -13,6 +13,11 @@ We moved the files to another location which fixes the issue.
 ### Updates  
 Minor Updates and fixes..  
   
+**2022-07-23**  
+💥 tty2oled **"ScreenSaver-Update Update"** 💥  
+https://misterfpga.org/viewtopic.php?p=56823#p56823  
+You can enable/disable the different Screensaver "Screens" separately.  
+    
 **2022-02-10/19**  
 💥 tty2oled **"ScreenSaver-Update"** 💥  
 https://misterfpga.org/viewtopic.php?p=43804#p43804  
