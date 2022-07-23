@@ -37,6 +37,7 @@ System/User INI File Options:
   This is the communication Interface used by the MiSTer.  
   Set to `TTYDEV="/dev/ttyUSBx"` if your Microcontroller uses a CP210x or CH34x USB-Serial Chip **<= default**  
   Set to `TTYDEV="/dev/ttyACMx"` if your Microcontroller uses a CH9102 USB-Serial Chip  
+  See also https://github.com/venice1200/MiSTer_tty2oled/wiki/Troubleshooting#serial-port  
   
 * Option `USBMODE="yes/no"`  
   Set to `yes` for the USB Version (Pictures are downloaded automatically to the MiSTer) **<= default**  
