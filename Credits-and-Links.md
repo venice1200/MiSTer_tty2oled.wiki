@@ -29,3 +29,4 @@ The Core Google-Sheet: https://docs.google.com/spreadsheets/d/1GR_8nBq3vY_SGQZ5p
 |tty2epaper|https://github.com/kconger/MiSTer_tty2epaper|https://misterfpga.org/viewtopic.php?p=39941#p39941|
 |tty2pico|https://github.com/neil-morrison44/MiSTer_tty2pico||
 |tty2rgbmatrix|https://github.com/h3llb3nt/tty2rgbmatrix|https://misterfpga.org/viewtopic.php?t=5078|
+|web2rgbmatrix|https://github.com/kconger/MiSTer_web2rgbmatrix||
