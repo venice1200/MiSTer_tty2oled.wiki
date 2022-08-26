@@ -268,7 +268,7 @@ You can configure the used greyscale level and the re-draw-interval (in seconds)
 Command: echo "CMDSAVER,m,i,l" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| m | Mode: 0=ScreenSaver off, 1..15 ScreenSaver Mode |  
+| m | Mode: 0=ScreenSaver off, 1..31 ScreenSaver Mode |  
 | i | Interval: 10..600 [seconds]|  
 | l | Logo-Time: 10..600 [seconds]|  
 
