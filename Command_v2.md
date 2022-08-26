@@ -347,7 +347,7 @@ Write (overwrite) with "Black" Color: echo "CMDTXT,1,0,0,50,30,Hello World" > /d
 Write only to Buffer: echo "CMDTXT,101,15,0,50,30,Hello World" > /dev/ttyUSB0  
 Show Temperature (DTI Board): echo "CMDTXT,1,15,0,50,30,TEP184" > /dev/ttyUSB0 [**]  
   
-❗ The text starts at the bottom left of the pixel grid coordinates.  
+❗ The text starts at bottom left of the pixel grid coordinates.  
   
 [*] If you add 100 to the Font Number, the given Text will be written only into the Display Buffer.  
 Means you don't see the change immediately. You will see the result after the next Text or Geo Output.  
@@ -372,7 +372,10 @@ If you send "TEP184" as Text the Text will be replaced with the Actual Temperatu
 | 9/default | u8g2_font_commodore64_tr | 14x14 Pixel Font, used if Corename is shown as Text |  
 | 10 | u8g2_font_8bitclassic_tf | 15x16 Pixel Font |  
   
-Fonts can be checke here: https://github.com/olikraus/u8g2/wiki/fntlistall  
+Fonts can be checked here: https://github.com/olikraus/u8g2/wiki/fntlistall  
+  
+Tip:  
+The absolute easiest way to get something written on the display is to use `echo "text" > /tmp/CORENAME`. Try it.  
   
 ### Command "CMDTZONE"    
 **Only for DTI Boards.**  
