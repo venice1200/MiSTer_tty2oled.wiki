@@ -162,6 +162,8 @@ Command: echo "CMDGEO,g,c,x,y,i,j,k,l" > /dev/ttyUSB[x]
 | k | Variable Parameter 3 (Function depends on Geometric Figure) |  
 | l | Variable Parameter 3 (Function depends on Geometric Figure) |  
   
+Unused Parameter should be set to 0.  
+
 Examples: 
 Draw Rectangle: echo "CMDGEO,3,15,10,20,100,20,0,0" > /dev/ttyUSB0  
 Clear Rectangle: echo "CMDGEO,3,0,10,20,100,20,0,0" > /dev/ttyUSB0  
