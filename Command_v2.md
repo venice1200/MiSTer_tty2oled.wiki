@@ -205,9 +205,7 @@ Example: echo "CMDHWINF" > /dev/ttyUSB0
 You should receive something similar to `"HWESP32DE;211107;"`  
   
 ### Command "CMDNULL"  
-Null Command for testing! 
-Info:  
-This Command does nothing 😃  
+This Command does absolute nothing 😃  
   
 ### Command "CMDPLED"  
 **Only for DTI Boards (up from Version 1.2).**  
