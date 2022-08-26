@@ -242,8 +242,8 @@ Command: echo "CMDROT,r"
 Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
   
 ### Command "CMDSECD"  
-Show Command Delay.  
-WIP    
+Set Command Delay.  
+**WIP**    
   
 ### Command "CMDSETTIME"  
 Send the actual time to the MCU. ESP32 only!  
@@ -259,8 +259,8 @@ Use the following code in your Script.
 `echo "CMDSETTIME,${localtime}" > /dev/ttyUSB0`  
   
 ### Command "CMDSHCD"  
-Set Command Delay.  
-WIP  
+Show Command Delay.  
+**WIP**  
   
 ### Command "CMDSAVER"    
 Disable or Enable the little ScreenSaver function.  
