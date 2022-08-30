@@ -41,6 +41,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDSPIC](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdspic)|Show actual loaded Picture|  
 |[CMDSSCP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsscp)|Show small Version of actual loaded Core Picture|  
 |[CMDSHTEMP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshtemp)|Show once the actual MIC184 Temperature, DTI Boards only|  
+|[CMDSHSYSHW](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshsyshw)|Show Hardware Infos|  
 |[CMDTEST](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtest)|Show a full screen test picture|  
 |[CMDTXT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtxt)|Send Text to the Display|  
 |[CMDTZONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtzone)|Switch Temperatur Sensor Zone, DTI Boards only|  
@@ -326,6 +327,11 @@ Example: echo "CMDSSCP,64,16" > /dev/ttyUSB0
 Show once the actual MIC145 Sensor Temperature on the Display Screen.  
 Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
 Example: echo "CMDSTEMP" > /dev/ttyUSB0  
+  
+### Command "CMDSHSYSHW"  
+Shows Infopamtion about the hardware on the Display.  
+Command: echo "CMDSHSYSHW" > /dev/ttyUSB[x]  
+Example: echo "CMDSHSYSHW" > /dev/ttyUSB0  
   
 ### Command "CMDTEST"  
 Show a full screen test picture which is included in the Arduino Code.  
