@@ -10,8 +10,8 @@ lbernstone for his code to load XBM from Filesystem
 https://github.com/lbernstone/eyes  
 
 ### Contributors
-ojaksch, Jukk@M, jawler, gojira54, stefer09, d.ti, mr-fitzie, slamantecas    
-and all those I have forgotten.  
+ojaksch, Jukk@M, jawler, gojira54, stefer09, d.ti, mr-fitzie, salamantecas    
+and all those I have forgotten (Sorry).  
   
 ### Links
 MiSTer Forum: https://misterfpga.org  
