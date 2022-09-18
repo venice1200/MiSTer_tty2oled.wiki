@@ -104,23 +104,18 @@ System/User INI File Options:
   
 * Option `SCREENSAVER_SCREEN_TTY2OLED="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the tty2oled Logo **<= default:yes**  
-  Add to ScreenSaverMode Parameter: +1
-    
+      
 * Option `SCREENSAVER_SCREEN_MISTER="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the MiSTer Logo **<= default:yes**  
-  Add to ScreenSaverMode Parameter: +2
   
 * Option `SCREENSAVER_SCREEN_CORE="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the Core Logo **<= default:yes**  
-  Add to ScreenSaverMode Parameter: +4
   
 * Option `SCREENSAVER_SCREEN_TIME="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the Time **<= default:yes**  
-  Add to ScreenSaverMode Parameter: +8
   
 * Option `SCREENSAVER_SCREEN_DATE="yes/no"` (INI v2.4)  
   Enable/Disable the Screensaver "Screen" which shows the Date **<= default:yes** 
-  Add to ScreenSaverMode Parameter: +16
   
 * Option `Transition="-1/0/1..23"` (INI v2.3)  
   Set the Picture-Transition Effect.  
