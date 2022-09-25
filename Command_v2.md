@@ -265,7 +265,7 @@ Show Command Delay.
   
 ### Command "CMDSAVER"    
 Disable or Enable the little ScreenSaver function.  
-You can configure the used greyscale level and the re-draw-interval (in seconds).  
+You can configure the Mode and the re-draw-interval (in seconds).  
 Command: echo "CMDSAVER,m,i,l" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
@@ -280,6 +280,7 @@ and Mode 1: echo "CMDSAVER,1,10,120" > /dev/ttyUSB0
 Mode:  
 The ScreenSaver Mode is calculated out of the ScreenSaver Screen Options.  
 See: https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation#ini-file  
+The Mode is calculated from the Daemon Script, no need for the User to do anything.  
   
 ### Command "CMDSNAM"  
 Show actual loaded Corename on Display.  
