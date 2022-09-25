@@ -242,6 +242,25 @@ Command: echo "CMDROT,r"
   
 Example, rotate the Screen for 180 Degrees: echo "CMDROT,1" > /dev/ttyUSB0  
   
+### Command "CMDSAVER"    
+Disable or Enable the little ScreenSaver function.  
+You can configure the Mode and the re-draw-interval (in seconds).  
+Command: echo "CMDSAVER,m,i,l" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| m | Mode: 0=ScreenSaver off, 1..31 ScreenSaver Mode |  
+| i | Interval: 10..600 [seconds]|  
+| l | Logo-Time: 10..600 [seconds]|  
+
+Examples:  
+Disable ScreenSaver: echo "CMDSAVER,0,0,0" > /dev/ttyUSB0  
+Enable ScreenSaver after showing the Logo for 120 seconds with the interval of 10 seconds  
+and Mode 1: echo "CMDSAVER,1,10,120" > /dev/ttyUSB0  
+Mode:  
+The ScreenSaver Mode is calculated out of the ScreenSaver Screen Options.  
+See: https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation#ini-file  
+The Mode is calculated from the Daemon Script, no need for the User to do anything.  
+  
 ### Command "CMDSECD"  
 Set Command Delay.  
 **WIP**    
@@ -262,25 +281,6 @@ Use the following code in your Script.
 ### Command "CMDSHCD"  
 Show Command Delay.  
 **WIP**  
-  
-### Command "CMDSAVER"    
-Disable or Enable the little ScreenSaver function.  
-You can configure the Mode and the re-draw-interval (in seconds).  
-Command: echo "CMDSAVER,m,i,l" > /dev/ttyUSB[x]  
-| Parameter | Function |  
-|:---:|:---|  
-| m | Mode: 0=ScreenSaver off, 1..31 ScreenSaver Mode |  
-| i | Interval: 10..600 [seconds]|  
-| l | Logo-Time: 10..600 [seconds]|  
-
-Examples:  
-Disable ScreenSaver: echo "CMDSAVER,0,0,0" > /dev/ttyUSB0  
-Enable ScreenSaver after showing the Logo for 120 seconds with the interval of 10 seconds  
-and Mode 1: echo "CMDSAVER,1,10,120" > /dev/ttyUSB0  
-Mode:  
-The ScreenSaver Mode is calculated out of the ScreenSaver Screen Options.  
-See: https://github.com/venice1200/MiSTer_tty2oled/wiki/Installation#ini-file  
-The Mode is calculated from the Daemon Script, no need for the User to do anything.  
   
 ### Command "CMDSNAM"  
 Show actual loaded Corename on Display.  
@@ -314,7 +314,7 @@ If **t** is not given or set to **-1** the Transition Effect is randomly chosen.
   
 ### Command "CMDSSCP"  
 Show small Version (1/4) of the actual loaded Core Picture.  
-Used for the ScreeSaver function.  
+Used for the ScreenSaver function.  
 Command: echo "CMDSSCP,x,y" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
