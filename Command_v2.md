@@ -283,6 +283,17 @@ Use the following code in your Script.
 Show Command Delay.  
 **WIP**  
   
+### Command "CMDSHTEMP"  
+**Only for DTI Boards.**  
+Show once the actual MIC145 Sensor Temperature on the Display Screen.  
+Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
+Example: echo "CMDSTEMP" > /dev/ttyUSB0  
+  
+### Command "CMDSHSYSHW"  
+Shows Information about the tty2oled Software, Hardware and Options.  
+Command: echo "CMDSHSYSHW" > /dev/ttyUSB[x]  
+Example: echo "CMDSHSYSHW" > /dev/ttyUSB0  
+ 
 ### Command "CMDSNAM"  
 Show actual loaded Corename on Display.  
 Command: echo "CMDSORG" > /dev/ttyUSB[x]  
@@ -323,17 +334,6 @@ Command: echo "CMDSSCP,x,y" > /dev/ttyUSB[x]
 | y | Y-Position 0..63 |  
 
 Example: echo "CMDSSCP,64,16" > /dev/ttyUSB0  
-  
-### Command "CMDSHTEMP"  
-**Only for DTI Boards.**  
-Show once the actual MIC145 Sensor Temperature on the Display Screen.  
-Command: echo "CMDSTEMP" > /dev/ttyUSB[x]  
-Example: echo "CMDSTEMP" > /dev/ttyUSB0  
-  
-### Command "CMDSHSYSHW"  
-Shows Information about the tty2oled Software, Hardware and Options.  
-Command: echo "CMDSHSYSHW" > /dev/ttyUSB[x]  
-Example: echo "CMDSHSYSHW" > /dev/ttyUSB0  
   
 ### Command "CMDSWSAVER"    
 Switch the ScreenSaver on or off.  
