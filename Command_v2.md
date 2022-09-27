@@ -36,12 +36,12 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDSECD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsecd)|WIP, set command delay|  
 |[CMDSETTIME](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsettime)|Set MCU clock, ESP32 only|  
 |[CMDSHCD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshcd)|WIP, show command delay "On Screen"|  
+|[CMDSHTEMP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshtemp)|Show once the actual MIC184 Temperature, DTI Boards only|  
+|[CMDSHSYSHW](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshsyshw)|Show tty2oled System Infos|  
 |[CMDSNAM](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsnam)|Show actual loaded Corename|  
 |[CMDSORG](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsorg)|Show Startup Text|  
 |[CMDSPIC](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdspic)|Show actual loaded Picture|  
 |[CMDSSCP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsscp)|Show small Version of actual loaded Core Picture|  
-|[CMDSHTEMP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshtemp)|Show once the actual MIC184 Temperature, DTI Boards only|  
-|[CMDSHSYSHW](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshsyshw)|Show tty2oled System Infos|  
 |[CMDSWSAVER](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdswsaver)|Switch Screensaver on or off|  
 |[CMDTEST](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtest)|Show a full screen test picture|  
 |[CMDTXT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtxt)|Send Text to the Display|  
