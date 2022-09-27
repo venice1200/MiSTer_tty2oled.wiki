@@ -42,7 +42,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDSSCP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsscp)|Show small Version of actual loaded Core Picture|  
 |[CMDSHTEMP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshtemp)|Show once the actual MIC184 Temperature, DTI Boards only|  
 |[CMDSHSYSHW](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshsyshw)|Show tty2oled System Infos|  
-|CMDSWSAVER|WIP|  
+|[CMDSWSAVER](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdswsaver|Switch Screensaver on or off|  
 |[CMDTEST](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtest)|Show a full screen test picture|  
 |[CMDTXT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtxt)|Send Text to the Display|  
 |[CMDTZONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtzone)|Switch Temperatur Sensor Zone, DTI Boards only|  
@@ -334,6 +334,17 @@ Example: echo "CMDSTEMP" > /dev/ttyUSB0
 Shows Information about the tty2oled Software, Hardware and Options.  
 Command: echo "CMDSHSYSHW" > /dev/ttyUSB[x]  
 Example: echo "CMDSHSYSHW" > /dev/ttyUSB0  
+  
+### Command "CMDSWSAVER"    
+Switch the ScreenSaver on or off.  
+Command: echo "CMDSWSAVER,x" > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| x | 0=ScreenSaver off, 1=ScreenSaver on |  
+  
+Example:  
+Switch ScreenSaver on: echo "CMDSWSAVER,1" > /dev/ttyUSB0  
+Switch ScreenSaver off: echo "CMDSWSAVER,0" > /dev/ttyUSB0   
   
 ### Command "CMDTEST"  
 Show a full screen test picture which is included in the Arduino Code.  
