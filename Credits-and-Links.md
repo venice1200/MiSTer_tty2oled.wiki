@@ -9,6 +9,9 @@ https://github.com/olikraus/U8g2_for_Adafruit_GFX
 lbernstone for his code to load XBM from Filesystem  
 https://github.com/lbernstone/eyes  
 
+John Allen for his StarField
+https://github.com/sinoia/oled-starfield
+
 ### Contributors
 ojaksch, Jukk@M, jawler, gojira54, stefer09, d.ti, mr-fitzie, salamantecas    
 and all those I have forgotten (Sorry).  
