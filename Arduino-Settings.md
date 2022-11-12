@@ -32,17 +32,18 @@ Functionality tested with Arduino IDE 1.8.13/1.8.15, ESP32 Package 1.0.5/1.0.6, 
 ~~Uncomment only **Your** Board~~     
   
 ### Arduino IDE Settings for the TTGO-T8 v1.7.1  
-Choose **"ESP32 Dev Module"** as Board within the Arduino IDE  
+Choose **"ESP32 Dev Module"** as Board within the Arduino IDE.  
 ~~Uncomment ***#define USE_TTGOT8***~~  
 ![TTGO-T8 Settings](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_TTGO-T8_v1.7.1_Settings.jpg)
  
 ### Arduino IDE Settings for the (Wemos) Lolin32 and the DevKit_V4  
-Choose **"WEMOS LOLIN32"** as Board within the Arduino IDE  
+Choose **"WEMOS LOLIN32"** as Board within the Arduino IDE.  
 ~~Uncomment ***#define USE_LOLIN32W***~~  
 ![Wemos Lolin32](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_Lolin32_Settings.jpg)  
   
 ### Arduino IDE Settings for the ESP8266-NodeMCU v3  
-Choose **"NodeMCU 1.0 (ESP-12E Module)"** as Board within the Arduino IDE  
+Choose **"NodeMCU 1.0 (ESP-12E Module)"** as Board within the Arduino IDE.  
+Set the CPU Frequency to **160MHz**!!  
 ~~Uncomment ***#define USE_NODEMCU***~~  
 ![ESP8266-NodeMCU v3](https://github.com/venice1200/MiSTer_tty2oled/blob/main/Pictures/Arduino_1.8.13_ESP8266-NodeMCU_v3_Settings.png)  
   
