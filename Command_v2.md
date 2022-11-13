@@ -47,6 +47,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDTXT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtxt)|Send Text to the Display|  
 |[CMDTZONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtzone)|Switch Temperatur Sensor Zone, DTI Boards only|  
 |[CMDULED](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmduled)|Switch User LED, DTI Boards only|  
+|[CMDWREPR](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdwrepr)|Write EEPROM Value, DTI Boards only|  
       
 ### Command "CMDAPD"  
 Command to announce Picture Data which will be send after this Command.  
@@ -440,6 +441,9 @@ The **HSV** Color Model is used for the WS2812B RGB LED.
 **S**aturation and **V**alue are fixed set to 255.  
 **H**ue is the Command Parameter in the range 1..255.   
 See: https://github.com/FastLED/FastLED/wiki/FastLED-HSV-Colors  
+  
+### Command "CMDWREPR"  
+WIP  
   
 ### Transition Effect List  
 |Effect No.|Effect|
