@@ -13,6 +13,12 @@ We moved the files to another location which fixes the issue.
 ### Updates  
 Minor Updates and fixes..  
   
+**2022-10-15**  
+💥 tty2oled **New Animated Screensaver Flying Toasters** 💥  
+  
+**2022-09-30**  
+💥 tty2oled **New Animated Screensaver Starfield Simulation** 💥  
+  
 **2022-07-23**  
 💥 tty2oled **"ScreenSaver-Update 2"** 💥  
 https://misterfpga.org/viewtopic.php?p=56823#p56823  
