@@ -26,16 +26,16 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDENOTA](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdenota)|Enable Over The Air Update on the ESP32|  
 |[CMDGEO](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdgeo)|Show Geometric Figures|  
 |[CMDHWINF](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdhwinf)|Send this command to receive Infos about Hardware and Software|  
-|[CMDNULL](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdnull)|WIP, Null Command for testing|  
+|[CMDNULL](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdnull)|Null Command for testing|  
 |[CMDPLED](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdpled)|Switch the Power Control LED on/off, DTI Board >=1.2 only|  
-|[CMDPNOTE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdpnote)|WIP, using the Piezo Beeper on DTI Board >=1.2 only|  
-|[CMDPTONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdptone)|WIP, using the Piezo Beeper on DTI Board >=1.2 only|  
+|[CMDPNOTE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdpnote)|Using the Piezo Beeper on DTI Board >=1.2 only|  
+|[CMDPTONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdptone)|Using the Piezo Beeper on DTI Board >=1.2 only|  
 |[CMDRESET](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdreset)|Reboot/Reset ESP32 only|  
 |[CMDROT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdrot)|Disable or Enable Display Rotation|  
 |[CMDSAVER](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsaver)|Disable or Enable the ScreenSaver|  
-|[CMDSECD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsecd)|WIP, set command delay|  
+|[CMDSECD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsecd)|Set command delay|  
 |[CMDSETTIME](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsettime)|Set MCU clock, ESP32 only|  
-|[CMDSHCD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshcd)|WIP, show command delay "On Screen"|  
+|[CMDSHCD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshcd)|Show command delay "On Screen"|  
 |[CMDSHTEMP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshtemp)|Show once the actual MIC184 Temperature, DTI Boards only|  
 |[CMDSHSYSHW](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdshsyshw)|Show tty2oled System Infos|  
 |[CMDSNAM](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsnam)|Show actual loaded Corename|  
@@ -47,7 +47,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDTXT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtxt)|Send Text to the Display|  
 |[CMDTZONE](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtzone)|Switch Temperatur Sensor Zone, DTI Boards only|  
 |[CMDULED](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmduled)|Switch User LED, DTI Boards only|  
-|[CMDWREPR](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdwrepr)|WIP, Write EEPROM Value, DTI Boards only|  
+|[CMDWREPR](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdwrepr)|Write EEPROM Value, DTI Boards only|  
       
 ### Command "CMDAPD"  
 Command to announce Picture Data which will be send after this Command.  
