@@ -130,7 +130,7 @@ System/User INI File Options:
   
 ### Testing/Optional
 * **OPTIONAL Option** `TTY2OLED_FW_TESTING="yes/no"`  
-  You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini`!  
+  You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini` File!  
   Set to `TTY2OLED_FW_TESTING="yes"` if you want to enable the **Testing Firmware** for your tty2oled device.  
   Set to `TTY2OLED_FW_TESTING="no"` for stable firmware.  
   ❗ **Be aware, the testing firmware can be unstable!** ❗   
