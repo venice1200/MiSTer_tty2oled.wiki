@@ -224,10 +224,30 @@ Power off Power Control LED's: echo "CMDPLED,0" > /dev/ttyUSB0
   
 ### Command "CMDPNOTE"  
 **Only for DTI Boards (up from Version 1.2).**  
+Play one or more Music-Notes.  
+Command: echo "CMDPNOTE,n,o,d,p" > /dev/ttyUSB[x]  
+Command: echo "CMDPNOTE,n,o,d,p,n1,o1,d1,p1,n2,o2,d2,p2,.." > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| n | Note (C,CS,D,EB,E,F,FS,G,GS,A,BB,B) |  
+| o | Octave (Number) |
+| d | Play Duration (ms) |  
+| p | Pause after Playing (ms) |  
+  
 WIP  
   
 ### Command "CMDPTONE"  
 **Only for DTI Boards (up from Version 1.2).**  
+Command: echo "CMDPTONE,f,d,p" > /dev/ttyUSB[x]  
+Play one or more Music-Frequencies.  
+Command: echo "CMDPTONE,f,d,p" > /dev/ttyUSB[x]  
+Command: echo "CMDPTONE,f,d,p,f1,d1,p1,f2,d2,p2,.." > /dev/ttyUSB[x]  
+| Parameter | Function |  
+|:---:|:---|  
+| n | Freqency (Number) |  
+| d | Play Duration (ms) |  
+| p | Pause after Playing (ms) |  
+  
 WIP  
   
 ### Command "CMDRESET"  
