@@ -359,7 +359,7 @@ Example: echo "CMDSSCP,64,16" > /dev/ttyUSB0
   
 ### Command "CMDSTTYACK"
 Actula available in "testing"    
-Enable/Disable sending of "ttyack" back to the MiSTer after a CMD-Command is processed.  
+Enable (default)/disable sending of "ttyack" from the Display back to the MiSTer after a CMD-Command is processed.  
 Command: echo "CMDSTTYACK,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
