@@ -42,7 +42,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDSORG](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsorg)|Show Startup Text|  
 |[CMDSPIC](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdspic)|Show actual loaded Picture|  
 |[CMDSSCP](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsscp)|Show small Version of actual loaded Core Picture|  
-|[CMDSTTYACK](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsttyack)|Enable/Disable sending TTYACK|  
+|[CMDSTTYACK](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdsttyack)|Enable/Disable sending TTYACK, testing FW|  
 |[CMDSWSAVER](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdswsaver)|Switch Screensaver on or off|  
 |[CMDTEST](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtest)|Show a full screen test picture|  
 |[CMDTXT](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdtxt)|Send Text to the Display|  
@@ -357,12 +357,13 @@ Command: echo "CMDSSCP,x,y" > /dev/ttyUSB[x]
 
 Example: echo "CMDSSCP,64,16" > /dev/ttyUSB0  
   
-### Command "CMDSTTYACK"  
-Eanbel/Disable seding of "ttyack" byack to the MiSTer after a Command is processed.  
+### Command "CMDSTTYACK"
+Actula available in "testing"    
+Enable/Disable sending of "ttyack" back to the MiSTer after a CMD-Command is processed.  
 Command: echo "CMDSTTYACK,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| x | 0=Sending ttyack is disabled, 1=Sending ttyack is endabled |  
+| x | 0=Sending ttyack is **disabled**, 1=Sending ttyack is **enabled** |  
   
 ### Command "CMDSWSAVER"    
 Switch the ScreenSaver on or off.  
