@@ -452,8 +452,8 @@ Switch User RGB LED off or on with Color (up from Board Version 1.2). (testing)
 Command: echo "CMDULED,x" > /dev/ttyUSB[x]  
 | Parameter | Function |  
 |:---:|:---|  
-| x | d.ti Board 1.1: 0=LED off, 1=LED on |  
-| x | d.ti Board 1.2: 0=WS2812B LED off, 1..255=WS2812B LED Color |  
+| x | d.ti Board v1.1: 0=LED off, 1=LED on |  
+| x | d.ti Board >=v1.2: 0=WS2812B LED off, 1..255=WS2812B LED Color |  
   
 Examples:
 Switch LED on: echo "CMDULED,1" > /dev/ttyUSB0  
@@ -472,7 +472,7 @@ The **HSV** Color Model is used for the WS2812B RGB LED.
 See: https://github.com/FastLED/FastLED/wiki/FastLED-HSV-Colors  
   
 ### Command "CMDWRDTIV"  
-WIP, Write the DTIV Preferences Value, for DTI Boards only.  
+WIP, Write the DTIV Preferences Value, for d.ti Boards only.  
   
 ### Transition Effect List  
 |Effect No.|Effect|
