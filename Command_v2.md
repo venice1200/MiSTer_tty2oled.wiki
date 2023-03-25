@@ -472,7 +472,7 @@ The **HSV** Color Model is used for the WS2812B RGB LED.
 See: https://github.com/FastLED/FastLED/wiki/FastLED-HSV-Colors  
   
 ### Command "CMDWRDTIV"  
-WIP, Write EEPROM Value, DTI Boards only.  
+WIP, Write the DTIV Preferences Value, for DTI Boards only.  
   
 ### Transition Effect List  
 |Effect No.|Effect|
