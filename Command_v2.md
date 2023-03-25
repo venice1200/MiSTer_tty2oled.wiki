@@ -23,7 +23,7 @@ For the examples it's assumed that the MiSTer's Interface for tty2oled is **/dev
 |[CMDDOFF](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmddoff)|Switch Display off|  
 |[CMDDON](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmddon)|Power Display on|  
 |[CMDDUPD](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmddupd)|Update Display Content|  
-|[CMDENOTA](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdenota)|Enable Over The Air Update on the ESP32|  
+|[CMDENOTA](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdenota)|Enable Over The Air Update on the ESP32 -Deprecated-|  
 |[CMDGEO](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdgeo)|Show Geometric Figures|  
 |[CMDHWINF](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdhwinf)|Send this command to receive Infos about Hardware and Software|  
 |[CMDNULL](https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#command-cmdnull)|Null Command for testing|  
