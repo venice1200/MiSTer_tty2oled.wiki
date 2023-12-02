@@ -93,3 +93,10 @@ See https://github.com/venice1200/MiSTer_tty2oled/wiki/Build_GSC_Gimp
   
 **Technical Note:**  
 ~The SD Version uses an dedicated SPI Interface because of issues using an OLED and an SD Card together on one ESP32 SPI Interface.~  
+  
+**Sleepmode Note**  
+If you running tty2oled on the MiSTer System and you like to set the tty2oled script control "on-hold" use the **sleepmode**.  
+**Create** the file "/tmp/tty2oled_sleep" and the tty2oled Dameon goes to sleep.  
+**Remove** the file and the tty2oled Daemon goes back to work.  
+  
+
