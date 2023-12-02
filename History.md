@@ -21,6 +21,7 @@ Minor Updates and fixes..
   
 **2022-09-20**  
 💥 Adding **Sleepmode** to the tty2oled script Daemon 💥  
+See "How does it work" for details.  
   
 **2022-07-23**  
 💥 tty2oled **"ScreenSaver-Update 2"** 💥  
