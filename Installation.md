@@ -128,6 +128,9 @@ System/User INI File Options:
   "-1" **(default)** = Random Effect, "0" = no Effect, "1.." = the chosen Effect.  
   Available Effects: https://github.com/venice1200/MiSTer_tty2oled/wiki/Command_v2#transition-effect-list  
   
+* Option `SLEEPMODEDELAY="0..999"` (INI 2.7)  
+  Delay in [s] after the Sleepmodefile is deleted and the next picture is shown " **<= default:2** 
+  
 ### Testing/Optional
 * **OPTIONAL Option** `TTY2OLED_FW_TESTING="yes/no"`  
   You need to add this Option **manually** to your `/media/fat/tty2oled/tty2oled-user.ini` File!  
