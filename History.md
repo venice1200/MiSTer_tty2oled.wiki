@@ -14,6 +14,9 @@ We moved the files to another location which fixes the issue.
 Minor Updates and fixes..  
   
 **2022-10-15**  
+💥 Better SAM Support with new Variable SLEEPMODEDELAY 💥  
+  
+**2022-10-15**  
 💥 New Animated Screensaver **Flying Toasters** 💥  
   
 **2022-09-30**  
