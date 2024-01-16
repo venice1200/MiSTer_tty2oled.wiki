@@ -13,7 +13,7 @@ We moved the files to another location which fixes the issue.
 ### Updates  
 Minor Updates and fixes..  
   
-**2022-10-15**  
+**2023-12-06**  
 💥 Better SAM Support with new Variable **SLEEPMODEDELAY** 💥  
   
 **2022-10-15**  
