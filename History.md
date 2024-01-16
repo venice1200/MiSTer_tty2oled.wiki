@@ -15,6 +15,11 @@ Minor Updates and fixes..
   
 **2023-12-06**  
 💥 Better SAM Support with new Variable **SLEEPMODEDELAY** 💥  
+ 
+**2022-11/12**  
+💥 Add Support for ESP32-S3 💥  
+💥 Switched ESP32 Code from EEPROM to Preferences 💥  
+💥 Changed 8266 Rotation PIN to Prevent false Rotation 💥  
   
 **2022-10-15**  
 💥 New Animated Screensaver **Flying Toasters** 💥  
