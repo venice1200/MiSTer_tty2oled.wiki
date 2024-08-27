@@ -40,7 +40,7 @@ Other **UART Bridges**, depending on your Hardware, could be **FTDI232**, **CP21
 Another possibility for the device Name is `ttyACMx`.  
   
 Depeding on **your** hardware **you** have to make sure to use the right Interfaces for your Display  
-**and** other devices like **TapTo** https://tapto.wiki/Main_Page.  
+**and** other devices like [**TapTo**](https://tapto.wiki/Main_Page).  
   
 If you use **TapTo** I recommend to set the used ttyUSBx Interface  
 to a fixed value and disable the probing in the **tapto.ini** file.  
