@@ -39,11 +39,14 @@ The **CP2104 USB to UART Bridge** is the USB-Serial Chip on the ESP (TTGO-T8 her
 Other **UART Bridges**, depending on your Hardware, could be **FTDI232**, **CP2102** or **CH340**.  
 Another possibility for the device Name is `ttyACMx`.  
   
-If you run into trouble disconnect every usb device except the one at the USB Port with the lowest number.  
-Connect your first device and runs the commands above.  
-Repeat this step by step to get the correct ttyUSBx Interface for your tty2oled display.  
-Depeding on **your** hardware you need to make sure to use the right Interafce for your Display  
-and other devices like TapTo (https://tapto.wiki/Main_Page).  
+Depeding on **your** hardware **you** have to make sure to use the right Interfaces for your Display  
+**and** other devices like **TapTo** https://tapto.wiki/Main_Page.  
+  
+If you use **TapTo** I recommend to set the used ttyUSBx Interface  
+to a fixed value and disable the probing in the **tapto.ini** file.  
+`#serial interface set and probing disabled`  
+`reader="pn532_uart:/dev/ttyUSB1`  
+`probe_device=false~` 
   
 ## OLED Solder Points  
 Make sure you solder OLED Pin 1 😉 to GND and Pins 7-13 as well.  
