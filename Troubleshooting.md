@@ -42,11 +42,13 @@ Another possibility for the device Name is `ttyACMx`.
 Depeding on **your** hardware **you** have to make sure to use the right Interfaces for your Display  
 **and** other devices like [**TapTo**](https://tapto.wiki/Main_Page).  
   
-If you use **TapTo** I recommend to set the used ttyUSBx Interface  
+### TapTo Recommendation ###  
+If you use **TapTo**, I recommend to set the used ttyUSBx Interface  
 to a fixed value and disable the probing in the **tapto.ini** file.  
 `#serial interface set and probing disabled`  
 `reader="pn532_uart:/dev/ttyUSB1`  
-`probe_device=false~` 
+`probe_device=false~`  
+If you don't do this your tty2oled Display can be confused by the TapTo probing mechanism.  
   
 ## OLED Solder Points  
 Make sure you solder OLED Pin 1 😉 to GND and Pins 7-13 as well.  
