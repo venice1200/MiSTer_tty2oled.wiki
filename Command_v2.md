@@ -238,6 +238,7 @@ Command: echo "CMDPNOTE,n,o,d,p,n1,o1,d1,p1,n2,o2,d2,p2,.." > /dev/ttyUSB[x]
 Examples:  
 CMDPNOTE,C,7,150,50,A,7,80,50,A,7,80,50,A,7,80,50,A,7,120,50  
 CMDPNOTE,C,7,150,50,A,8,80,250,C,7,150,50,A,8,80,50  
+CMDPNOTE,C,7,100,50,C,7,100,50,C,7,100,50,A,7,150,30  
 
   
 ### Command "CMDPTONE"  
