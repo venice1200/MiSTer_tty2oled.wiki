@@ -28,7 +28,7 @@ Later the timed loop was replaced by an `inotifywait -e modify "/tmp/CORENAME"` 
 (Fixed in Linux kernel update at 2021/07/11)
   
 ### Possible Enhancements
-~~Use an second serial port to free up the MCU's programmer port.~~ **No need because of the coming WLAN Update Feature**  
+~~Use an second serial port to free up the MCU's programmer port. **No need because of the coming WLAN Update Feature**~~  
 ~~Use an ESP32 with an SD Micro Slot for the Pictures~~ **Done**.  
 ~~Webserver for Logo Upload~~  **No longer needed because of the new USB-Version**  
 ~~Auto-Sync of Logos over Network  (Update Script?!)~~ **Done**  
