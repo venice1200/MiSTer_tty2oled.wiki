@@ -4,6 +4,7 @@ Drop me an PM from the MiSTer-FPGA or Circuit-Board Forum with the Subject "Card
   
 📯 Card's arrived:  
 
+* 2025-05-30 from Honolulu/Hawaii 🌺  
 * 2024-12-31 from Austin-Texas/USA 🇺🇸  
 * 2024-11-17 from Chartres de Bretagne/FR 🇫🇷  
 * 2024-09-21 from Pöcking/DE 🇩🇪  
