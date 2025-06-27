@@ -19,45 +19,6 @@ The new **USB-Version** sends the Picture-Data or the Corename to the ESP (see b
 At the end of the main loop the script waits for the next change of `/tmp/CORENAME` and re-starts the loop.  
 Every loop the Corename is checked **but data are sent only if the Corename has changed**.  
   
-### Arduino (Standard Version) --Deprecated--
-The Arduino receives the transferred Corename.  
-If the Corename is within a list of known Names the corresponding picture is shown.  
-If the Corename is unknown just the Corename is shown.  
-The used font for the Text can be changed within the Arduino Code.  
-See the [list of fonts](https://github.com/olikraus/u8g2/wiki/fntlistall) for all in the Library included fonts.  
-**To prevent Display flickering the Text or Picture is only updated if the received Corename has changed.**  
-
-**Known Corenames**  
-The following Corenames are identified and an dedicated or generic Picture is shown.  
-**Arcade:**  
-asteroid, atetris, atetrisc, centiped, centiped3, dkong, dkongdks, dkong3, dkong3b, frogger,  
-llander, mooncrgx ,mpatrol, pong, pooyan, popeye, sbrkout, zaxxon  
-**Computers:**  
-AcornAtom, AO486, APPLE-I, Apple-II, ARCHIE, AtariST, ATARI800, C64, Minimig, MSX, PET2001, VIC20  
-**Console:**  
-ATARI2600, ATARI5200, ATARI7800, AtariLynx, Astrocade, ChannelF, Coleco, GAMEBOY, GBA, Genesis,  
-MEGACD, NEOGEO, NES, ODYSSEY, Playstation, SMS, SNES, TGFX16, VECTREX  
-**Other:**  
-CHESS, MEMTEST, MENU (Menu Logo fading in with an particle effect), QWERTZ (**first transmission**).  
-  
-**Tip:** Check the Arduino Code of the Standard Version for Supported Corenames.  
-  
-### Arduino (SD Version)
-The SD Version supports the **live** download of Pictures from SD Card. No need to keep the Pictures in Code.  
-You need an Arduino compatible Hardware plus/with an SD Slot/Breakout.  
-I use an ESP32 TTGO-T8 v1.7.1 with an integrated SD Slot.  
-The SD Card must be formatted with FAT or FAT32.  
-If the SD Card was found an SD-Card Icon is shown on the Startup Screen.  
-The Arduino Sketch searches for the XBM converted pictures in the root folder of the SD Card.  
-The Pictures must have the size of 256x64 Pixel for the used SSD1322 Display.  
-The filename must be the same as the **name of the core** plus **.xbm** as extension.  
-**Example:** The Arcade Lunar Lander has the corename `llander` means the filename needs to be `llander.xbm`.  
-The Arduino receives the transferred Corename and checks the SD Card for an corresponding file.  
-If the file is found it's loaded and shown on the Display.  
-If the file **or** the SD card is not found just the Corename is shown as Text.  
-With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
-▶️ Just get all files from [XBM Folder](https://github.com/venice1200/MiSTer_tty2oled_Pictures/tree/main/Pictures/XBM) and copy them to your SD Card.  
-  
 ### Arduino (USB Version) 
 Github User **ojaksch** created an **tty2oled** version which sends the Picture-Data via USB-Serial from the MiSTer to the ESP.  
 I took the **Magic** out of his Version and built the new USB-Version.  
@@ -100,4 +61,42 @@ If you running tty2oled on the MiSTer System and you like to set the tty2oled sc
 **Create** the file "/tmp/tty2oled_sleep" and the tty2oled Dameon goes to sleep.  
 **Remove** the file and the tty2oled Daemon goes back to work.  
   
+### Arduino (SD Version)
+The SD Version supports the **live** download of Pictures from SD Card. No need to keep the Pictures in Code.  
+You need an Arduino compatible Hardware plus/with an SD Slot/Breakout.  
+I use an ESP32 TTGO-T8 v1.7.1 with an integrated SD Slot.  
+The SD Card must be formatted with FAT or FAT32.  
+If the SD Card was found an SD-Card Icon is shown on the Startup Screen.  
+The Arduino Sketch searches for the XBM converted pictures in the root folder of the SD Card.  
+The Pictures must have the size of 256x64 Pixel for the used SSD1322 Display.  
+The filename must be the same as the **name of the core** plus **.xbm** as extension.  
+**Example:** The Arcade Lunar Lander has the corename `llander` means the filename needs to be `llander.xbm`.  
+The Arduino receives the transferred Corename and checks the SD Card for an corresponding file.  
+If the file is found it's loaded and shown on the Display.  
+If the file **or** the SD card is not found just the Corename is shown as Text.  
+With the SD Card it's easy to add or update the Pictures by adding or changing the files on the SD Card.  
+▶️ Just get all files from [XBM Folder](https://github.com/venice1200/MiSTer_tty2oled_Pictures/tree/main/Pictures/XBM) and copy them to your SD Card.  
 
+### Arduino (Standard Version) --Deprecated--
+The Arduino receives the transferred Corename.  
+If the Corename is within a list of known Names the corresponding picture is shown.  
+If the Corename is unknown just the Corename is shown.  
+The used font for the Text can be changed within the Arduino Code.  
+See the [list of fonts](https://github.com/olikraus/u8g2/wiki/fntlistall) for all in the Library included fonts.  
+**To prevent Display flickering the Text or Picture is only updated if the received Corename has changed.**  
+
+**Known Corenames**  
+The following Corenames are identified and an dedicated or generic Picture is shown.  
+**Arcade:**  
+asteroid, atetris, atetrisc, centiped, centiped3, dkong, dkongdks, dkong3, dkong3b, frogger,  
+llander, mooncrgx ,mpatrol, pong, pooyan, popeye, sbrkout, zaxxon  
+**Computers:**  
+AcornAtom, AO486, APPLE-I, Apple-II, ARCHIE, AtariST, ATARI800, C64, Minimig, MSX, PET2001, VIC20  
+**Console:**  
+ATARI2600, ATARI5200, ATARI7800, AtariLynx, Astrocade, ChannelF, Coleco, GAMEBOY, GBA, Genesis,  
+MEGACD, NEOGEO, NES, ODYSSEY, Playstation, SMS, SNES, TGFX16, VECTREX  
+**Other:**  
+CHESS, MEMTEST, MENU (Menu Logo fading in with an particle effect), QWERTZ (**first transmission**).  
+  
+**Tip:** Check the Arduino Code of the Standard Version for Supported Corenames.  
+  
