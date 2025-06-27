@@ -65,7 +65,7 @@ You need to copy the XBM/GSC Pictures to the MiSTer into the folder `/media/fat/
 If the Corename has changed the `tty2oled.sh` script checks at first the folder `/media/fat/tty2oled/pics/[XBM/GSC] `.  
 If the folder doesn't exist it's assumed that the SD-Version is used and only the Corename is sent.  
 If the folder exists the script searches for an corresponding GSC/XBM file in `/media/fat/tty2oled/pics/[XBM/GSC]`.  
-#### Personal/Private Pictures
+#### Personal/Private Pictures  
 For your Personal Pictures use the folder `/media/fat/tty2oled/pics_pri`.  
 Pictures in this folder are used with priority.  
   
@@ -95,7 +95,7 @@ See https://github.com/venice1200/MiSTer_tty2oled/wiki/Build_GSC_Gimp
 **Technical Note:**  
 ~The SD Version uses an dedicated SPI Interface because of issues using an OLED and an SD Card together on one ESP32 SPI Interface.~  
   
-**Sleepmode Note**  
+#### Sleepmode Note  
 If you running tty2oled on the MiSTer System and you like to set the tty2oled script control "on-hold" use the **sleepmode**.  
 **Create** the file "/tmp/tty2oled_sleep" and the tty2oled Dameon goes to sleep.  
 **Remove** the file and the tty2oled Daemon goes back to work.  
