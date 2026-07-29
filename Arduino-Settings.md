@@ -1,3 +1,21 @@
+### Currently (07/2026) the below information are a bit outdated.  
+Please use the **[testing](https://github.com/venice1200/MiSTer_tty2oled/tree/main/Testing/MiSTer_SSD1322_USB_Testing)** sketch for self compiling.  
+This is the most compatible source for current libraries and device packages.  
+  
+I used the Arduino IDE 2.3.10 together with...  
+**Downloadable libs/package from the Arduino IDE**  
+ESP32 Package 3.3.11  
+FastLed 3.10.5  
+U8g2_for_Adafruit_GFX 1.8.0  
+Adafruit GFX 1.12.6  
+Bounce2 2.71  
+ESP32Time 2.0.6  
+**Manual installed libs**  
+MIC184 https://github.com/venice1200/MIC184_Temperature_Sensor  
+SSD1322_for_Adafruit_GFX https://github.com/venice1200/SSD1322_for_Adafruit_GFX  
+  
+***
+**Outdated**  [text](url)
 I am using actually (09/2021) the Arduino v1.8.16 with the ESP32 Package v2.0.1.  
 See [Installation instructions using Arduino IDE Boards Manager](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html) for how to add ESP32 Support to your Arduino IDE.  
 
